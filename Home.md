@@ -6,7 +6,8 @@ The Centurion was made of almost entirely TTL MSI logic on a handful of PC board
 
 More information about the computer and the company who built it is available below:
 
-* [Company](Company)
-* [Hardware](Company)
+* [Company](Company) - History
+* [Hardware](Hardware) - Schematics, CPU architecture
 * [Software](Software)
-* [Peripherals](Peripherals)
+* [Peripherals](Peripherals) - Drives, printers, terminals
+* [Emulators](Emulators) - Several open source emulators exist
