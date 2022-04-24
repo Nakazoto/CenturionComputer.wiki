@@ -3,7 +3,7 @@
 **[Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company)**
 
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
-* [OpCodes](https://github.com/Nakazoto/CenturionComputer/wiki/OpCodes)
+* [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
 * CPU6 Board
 * DSK/AUT and DSKII Boards
 * CMD Board
