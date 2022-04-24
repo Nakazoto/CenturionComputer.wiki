@@ -1,1 +1,0 @@
-Page about the DIAG board.
