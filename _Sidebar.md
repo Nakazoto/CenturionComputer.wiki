@@ -11,7 +11,7 @@
 * MUX Board
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * FFC Board
-* Backplane
+* [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
