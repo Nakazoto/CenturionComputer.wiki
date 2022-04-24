@@ -67,22 +67,22 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 2E | 0010 1110 | ?? |  | Memory mapping? |
 | 2F | 0010 1111 | ?? |  | DMA? |
 | | | | | |
-| 30 | 0011 0000 | XXX | XX | XXXX |
-| 31 | 0011 0001 | XXX | XX | XXXX |
-| 32 | 0011 0010 | XXX | XX | XXXX |
-| 33 | 0011 0011 | XXX | XX | XXXX |
-| 34 | 0011 0100 | XXX | XX | XXXX |
-| 35 | 0011 0101 | XXX | XX | XXXX |
-| 36 | 0011 0110 | XXX | XX | XXXX |
-| 37 | 0011 0111 | XXX | XX | XXXX |
-| 38 | 0011 1000 | XXX | XX | XXXX |
-| 39 | 0011 1001 | XXX | XX | XXXX |
-| 3A | 0011 1010 | XXX | XX | XXXX |
-| 3B | 0011 1011 | XXX | XX | XXXX |
-| 3C | 0011 1100 | XXX | XX | XXXX |
-| 3D | 0011 1101 | XXX | XX | XXXX |
-| 3E | 0011 1110 | XXX | XX | XXXX |
-| 3F | 0011 1111 | XXX | XX | XXXX |
+| 30 | 0011 0000 | INC | _X | Increment full word of explicit register |
+| 31 | 0011 0001 | DEC | _X | Decrement full word of explicit register |
+| 32 | 0011 0010 | CLR | _X | Clear full word of explicit register |
+| 33 | 0011 0011 | NOT | _X | Invert full word of explicit register |
+| 34 | 0011 0100 | LSL | _X | Shift full word of explicit register left |
+| 35 | 0011 0101 | LSR | _X | Shift full word of explicit register right |
+| 36 | 0011 0110 | RRC | _X | Rotate full word of explicit register right |
+| 37 | 0011 0111 | RLC | _X | Rotate full word of explicit register left |
+| 38 | 0011 1000 | INC | AX | Increment full word of implicit AX register |
+| 39 | 0011 1001 | DEC | AX | Decrement full word of implicit AX register |
+| 3A | 0011 1010 | CLR | AX | Clear full word of implicit AX register |
+| 3B | 0011 1011 | NOT | AX | Invert full word of implicit AX register |
+| 3C | 0011 1100 | LSL | AX | Shift full word of implicit AX register left |
+| 3D | 0011 1101 | LSR | AX | Shift full word of implicit AX register right |
+| 3E | 0011 1110 | INC | RT | Increment full word of implicit RT register |
+| 3F | 0011 1111 | XXX | RT | Decrement full word of implicit RT register |
 | | | | | |
 | 40 | 0100 0000 | XXX | XX | XXXX |
 | 41 | 0100 0001 | XXX | XX | XXXX |
