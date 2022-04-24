@@ -16,6 +16,6 @@
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
-* Printer
+* [Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
 
 **[Emulators](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators)**
