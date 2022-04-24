@@ -60,3 +60,9 @@ This schematic was reverse engineered by tracing out each individual line on the
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/DIAG_Card_Schematic_v1.5.png)
 
+
+# Notable ICs
+
+Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
+
+MM2716 - 16,384 bit (2,048 x 8) UV Eraseable PROM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/MM2716.pdf)
