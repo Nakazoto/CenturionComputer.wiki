@@ -52,3 +52,11 @@ Test 0F: Blank?
 
 
 # Test 0A - Test Operation System
+
+
+# Schematic
+
+This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/DIAG_Card_Schematic_v1.5.png)
+
