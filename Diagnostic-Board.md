@@ -78,9 +78,9 @@ This schematic was reverse engineered by tracing out each individual line on the
 
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
 
-MM2716 - 16,384 bit (2,048 x 8) UV Eraseable PROM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/MM2716.pdf)
-D2114 - 1,024 x 4 Static RAM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/2114.pdf)
-DS8835 - Quad TRI-State Buss Transceiver - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/DS8835N.pdf)
-AM25LS2521 - Eight-bit Equal-to Comparator - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/AM25LS2521.pdf)
-74LS85 - 4-bit Magnitude Comparator - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/74LS85.pdf)
-TIL311 - Hexadecimal Display with Logic - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/TIL311.pdf)
+* MM2716 - 16,384 bit (2,048 x 8) UV Eraseable PROM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/MM2716.pdf)
+* D2114 - 1,024 x 4 Static RAM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/2114.pdf)
+* DS8835 - Quad TRI-State Buss Transceiver - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/DS8835N.pdf)
+* AM25LS2521 - Eight-bit Equal-to Comparator - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/AM25LS2521.pdf)
+* 74LS85 - 4-bit Magnitude Comparator - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/74LS85.pdf)
+* TIL311 - Hexadecimal Display with Logic - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/TIL311.pdf)
