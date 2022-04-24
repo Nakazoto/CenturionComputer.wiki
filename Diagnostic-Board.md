@@ -4,6 +4,8 @@ The diagnostic board is a custom board built by Centurion technicians to make tr
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/DIAG_F.jpg)
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/DIAG_B.jpg)
+
 # Diagnostic Tests
 The Diagnostic Board features up to 16 tests, though we have only been able to confirm operation of 13 of these. The Diagnostic board features two hexadecimal LED displays to display the current test selected, error codes, or indicate a pass/fail condition. The four decimal points on the hexadecimal displays give information about the test.
 
