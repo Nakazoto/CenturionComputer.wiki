@@ -12,6 +12,7 @@
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * FFC Board
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
+* Front Panel
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
