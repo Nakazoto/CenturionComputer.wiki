@@ -17,38 +17,40 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | Hex | Binary | Code | Address | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 00 | 0000 0000 | HLT | | Halts the CPU |
-| 01 | 0000 0001 | XXX | XX | XXXX |
-| 02 | 0000 0010 | XXX | XX | XXXX |
-| 03 | 0000 0011 | XXX | XX | XXXX |
-| 04 | 0000 0100 | XXX | XX | XXXX |
-| 05 | 0000 0101 | XXX | XX | XXXX |
-| 06 | 0000 0110 | XXX | XX | XXXX |
-| 07 | 0000 0111 | XXX | XX | XXXX |
-| 08 | 0000 1000 | XXX | XX | XXXX |
-| 09 | 0000 1001 | XXX | XX | XXXX |
-| 0A | 0000 1010 | XXX | XX | XXXX |
-| 0B | 0000 1011 | XXX | XX | XXXX |
-| 0C | 0000 1100 | XXX | XX | XXXX |
-| 0D | 0000 1101 | XXX | XX | XXXX |
-| 0E | 0000 1110 | XXX | XX | XXXX |
-| 0F | 0000 1111 | XXX | XX | XXXX |
+| 01 | 0000 0001 | NOP | | No Operation |
+| 02 | 0000 0010 | FSN | | Set the Sign Flag |
+| 03 | 0000 0011 | FCN | | Clear the Sign Flag |
+| 04 | 0000 0100 | FSI | | Set the Interrupt Flag |
+| 05 | 0000 0101 | FCI | | Clear the Interrupt Flag |
+| 06 | 0000 0110 | FSC | | Set the Carry Flag |
+| 07 | 0000 0111 | FCC | | Clear the Carry Flag |
+| 08 | 0000 1000 | FCA | | Clear all Flags |
+| 09 | 0000 1001 | RET | | Return from Function |
+| 0A | 0000 1010 | RETI | | Return from Interrupt |
+| 0B | 0000 1011 | ?? | |  |
+| 0C | 0000 1100 | ?? | |  |
+| 0D | 0000 1101 | ?? | |  |
+| 0E | 0000 1110 | DLY | | Delay 4.5 ms |
+| 0F | 0000 1111 | ?? | |  |
 | | | | | |
-| 11 | 0001 0001 | XXX | XX | XXXX |
-| 12 | 0001 0010 | XXX | XX | XXXX |
-| 13 | 0001 0011 | XXX | XX | XXXX |
-| 14 | 0001 0100 | XXX | XX | XXXX |
-| 15 | 0001 0101 | XXX | XX | XXXX |
-| 16 | 0001 0110 | XXX | XX | XXXX |
-| 17 | 0001 0111 | XXX | XX | XXXX |
-| 18 | 0001 1000 | XXX | XX | XXXX |
-| 19 | 0001 1001 | XXX | XX | XXXX |
-| 1A | 0001 1010 | XXX | XX | XXXX |
-| 1B | 0001 1011 | XXX | XX | XXXX |
-| 1C | 0001 1100 | XXX | XX | XXXX |
-| 1D | 0001 1101 | XXX | XX | XXXX |
-| 1E | 0001 1110 | XXX | XX | XXXX |
-| 1F | 0001 1111 | XXX | XX | XXXX |
+| 10 | 0001 0000 | BCS | PC+N | Branch if |
+| 11 | 0001 0001 | BCC | PC+N | XXXX |
+| 12 | 0001 0010 | BNS | PC+N | XXXX |
+| 13 | 0001 0011 | BNC | PC+N | XXXX |
+| 14 | 0001 0100 | BZS | PC+N | XXXX |
+| 15 | 0001 0101 | BZC | PC+N | XXXX |
+| 16 | 0001 0110 | BLT | PC+N | XXXX |
+| 17 | 0001 0111 | BGE | PC+N | XXXX |
+| 18 | 0001 1000 | BGT | PC+N | XXXX |
+| 19 | 0001 1001 | BLE | PC+N | XXXX |
+| 1A | 0001 1010 | BS1 | PC+N | XXXX |
+| 1B | 0001 1011 | BS2 | PC+N | XXXX |
+| 1C | 0001 1100 | BS3 | PC+N | XXXX |
+| 1D | 0001 1101 | BS4 | PC+N | XXXX |
+| 1E | 0001 1110 | ?? |  |  |
+| 1F | 0001 1111 | ?? |  |  |
 | | | | | |
+| 20 | 0010 0000 | XXX | XX | XXXX |
 | 21 | 0010 0001 | XXX | XX | XXXX |
 | 22 | 0010 0010 | XXX | XX | XXXX |
 | 23 | 0010 0011 | XXX | XX | XXXX |
@@ -65,6 +67,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 2E | 0010 1110 | XXX | XX | XXXX |
 | 2F | 0010 1111 | XXX | XX | XXXX |
 | | | | | |
+| 30 | 0011 0000 | XXX | XX | XXXX |
 | 31 | 0011 0001 | XXX | XX | XXXX |
 | 32 | 0011 0010 | XXX | XX | XXXX |
 | 33 | 0011 0011 | XXX | XX | XXXX |
@@ -81,6 +84,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 3E | 0011 1110 | XXX | XX | XXXX |
 | 3F | 0011 1111 | XXX | XX | XXXX |
 | | | | | |
+| 40 | 0100 0000 | XXX | XX | XXXX |
 | 41 | 0100 0001 | XXX | XX | XXXX |
 | 42 | 0100 0010 | XXX | XX | XXXX |
 | 43 | 0100 0011 | XXX | XX | XXXX |
@@ -97,6 +101,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 4E | 0100 1110 | XXX | XX | XXXX |
 | 4F | 0100 1111 | XXX | XX | XXXX |
 | | | | | |
+| 50 | 0101 0000 | XXX | XX | XXXX |
 | 51 | 0101 0001 | XXX | XX | XXXX |
 | 52 | 0101 0010 | XXX | XX | XXXX |
 | 53 | 0101 0011 | XXX | XX | XXXX |
@@ -113,6 +118,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 5E | 0101 1110 | XXX | XX | XXXX |
 | 5F | 0101 1111 | XXX | XX | XXXX |
 | | | | | |
+| 60 | 0110 0000 | XXX | XX | XXXX |
 | 61 | 0110 0001 | XXX | XX | XXXX |
 | 62 | 0110 0010 | XXX | XX | XXXX |
 | 63 | 0110 0011 | XXX | XX | XXXX |
@@ -129,6 +135,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 6E | 0110 1110 | XXX | XX | XXXX |
 | 6F | 0110 1111 | XXX | XX | XXXX |
 | | | | | |
+| 70 | 0111 0000 | XXX | XX | XXXX |
 | 71 | 0111 0001 | XXX | XX | XXXX |
 | 72 | 0111 0010 | XXX | XX | XXXX |
 | 73 | 0111 0011 | XXX | XX | XXXX |
@@ -162,6 +169,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 8E | 1000 1110 | XXX | XX | XXXX |
 | 8F | 1000 1111 | XXX | XX | XXXX |
 | | | | | |
+| 90 | 1001 0000 | XXX | XX | XXXX |
 | 91 | 1001 0001 | XXX | XX | XXXX |
 | 92 | 1001 0010 | XXX | XX | XXXX |
 | 93 | 1001 0011 | XXX | XX | XXXX |
@@ -178,6 +186,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 9E | 1001 1110 | XXX | XX | XXXX |
 | 9F | 1001 1111 | XXX | XX | XXXX |
 | | | | | |
+| A0 | 1010 0000 | XXX | XX | XXXX |
 | A1 | 1010 0001 | XXX | XX | XXXX |
 | A2 | 1010 0010 | XXX | XX | XXXX |
 | A3 | 1010 0011 | XXX | XX | XXXX |
@@ -194,6 +203,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | AE | 1010 1110 | XXX | XX | XXXX |
 | AF | 1010 1111 | XXX | XX | XXXX |
 | | | | | |
+| B0 | 1011 0000 | XXX | XX | XXXX |
 | B1 | 1011 0001 | XXX | XX | XXXX |
 | B2 | 1011 0010 | XXX | XX | XXXX |
 | B3 | 1011 0011 | XXX | XX | XXXX |
@@ -210,6 +220,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | BE | 1011 1110 | XXX | XX | XXXX |
 | BF | 1011 1111 | XXX | XX | XXXX |
 | | | | | |
+| C0 | 1100 0000 | XXX | XX | XXXX |
 | C1 | 1100 0001 | XXX | XX | XXXX |
 | C2 | 1100 0010 | XXX | XX | XXXX |
 | C3 | 1100 0011 | XXX | XX | XXXX |
@@ -226,6 +237,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | CE | 1100 1110 | XXX | XX | XXXX |
 | CF | 1100 1111 | XXX | XX | XXXX |
 | | | | | |
+| D0 | 1101 0000 | XXX | XX | XXXX |
 | D1 | 1101 0001 | XXX | XX | XXXX |
 | D2 | 1101 0010 | XXX | XX | XXXX |
 | D3 | 1101 0011 | XXX | XX | XXXX |
@@ -242,6 +254,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | DE | 1101 1110 | XXX | XX | XXXX |
 | DF | 1101 1111 | XXX | XX | XXXX |
 | | | | | |
+| E0 | 1110 0000 | XXX | XX | XXXX |
 | E1 | 1110 0001 | XXX | XX | XXXX |
 | E2 | 1110 0010 | XXX | XX | XXXX |
 | E3 | 1110 0011 | XXX | XX | XXXX |
@@ -258,6 +271,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | EE | 1110 1110 | XXX | XX | XXXX |
 | EF | 1110 1111 | XXX | XX | XXXX |
 | | | | | |
+| F0 | 1111 0000 | XXX | XX | XXXX |
 | F1 | 1111 0001 | XXX | XX | XXXX |
 | F2 | 1111 0010 | XXX | XX | XXXX |
 | F3 | 1111 0011 | XXX | XX | XXXX |
