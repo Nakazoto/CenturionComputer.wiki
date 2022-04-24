@@ -30,4 +30,5 @@ The only peripheral card we have come across is the Printer card, used to interf
 * MUX Board
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * FFC Board
+* [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
