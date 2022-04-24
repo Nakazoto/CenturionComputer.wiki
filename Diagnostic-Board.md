@@ -7,26 +7,46 @@ The diagnostic board is a custom board built by Centurion technicians to make tr
 # Diagnostic Tests
 The Diagnostic Board features up to 16 tests, though we have only been able to confirm operation of 13 of these. The Diagnostic board features two hexadecimal LED displays to display the current test selected, error codes, or indicate a pass/fail condition. The four decimal points on the hexadecimal displays give information about the test.
 
-Bottom Right only: Test running
-Bottom Left and Bottom Right: Test passed
-Top Right and Bottom Right: Test failed
+* Bottom Right only: Test running
+
+* Bottom Left and Bottom Right: Test passed
+
+* Top Right and Bottom Right: Test failed
+
+**Tests**
 
 Test 00: Blank
+
 Test 01: DMA Register Read/Write Test
+
 Test 02: Basic Memory Test (Writes corresponding address value to memory location)
+
 Test 03: DMA Related Test?
+
 Test 04: MUX Transmit Test (Continuously write U on terminal)
+
 Test 05: MUX Receive Test (Echoes back whatever is typed and shows parity errors on hexadecimal display)
+
 Test 06: MUX Receive Interrupt Test (Same as Test 05 but utilizes daisy chain interrupt, card must be placed next to CPU card)
+
 Test 07: Hawk Drive Test
+
 Test 08: Hawk Drive Test
+
 Test 09: Hawk Drive Test
+
 Test 0A: TOS - Test Operating System (See below for more details)
+
 Test 0B: Copy of Bootstrap ROM (Only includes support for Hawk and Finch drives)
+
 Test 0C: DIAG Board Self Test (1C if checksum fails, 2C if RAM fails, all LEDs on if passes)
+
 Test 0D: Auxiliary Tests (See below for more details)
+
 Test 0E: Blank?
+
 Test 0F: Blank?
+
 
 # Test 0D - Auxiliary Tests
 
