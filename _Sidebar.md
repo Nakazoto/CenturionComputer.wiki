@@ -9,12 +9,13 @@
 * CMD Board
 * MEM Board
 * MUX Board
-* PRT Board
+* [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * FFC Board
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
+* Printer
 
 **[Emulators](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators)**
