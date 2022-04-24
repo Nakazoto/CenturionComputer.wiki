@@ -3,7 +3,15 @@
 **[Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company)**
 
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
-* [Diagnostic Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
+* [OpCodes](https://github.com/Nakazoto/CenturionComputer/wiki/OpCodes)
+* CPU6 Board
+* DSK/AUT and DSKII Boards
+* CMD Board
+* MEM Board
+* MUX Board
+* PRT Board
+* FFC Board
+* [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 
