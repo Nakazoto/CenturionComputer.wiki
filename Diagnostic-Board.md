@@ -15,38 +15,24 @@ The Diagnostic Board features up to 16 tests, though we have only been able to c
 
 **Tests**
 
-Test 00: Blank
-
-Test 01: DMA Register Read/Write Test
-
-Test 02: Basic Memory Test (Writes corresponding address value to memory location)
-
-Test 03: DMA Related Test?
-
-Test 04: MUX Transmit Test (Continuously write U on terminal)
-
-Test 05: MUX Receive Test (Echoes back whatever is typed and shows parity errors on hexadecimal display)
-
-Test 06: MUX Receive Interrupt Test (Same as Test 05 but utilizes daisy chain interrupt, card must be placed next to CPU card)
-
-Test 07: Hawk Drive Test
-
-Test 08: Hawk Drive Test
-
-Test 09: Hawk Drive Test
-
-Test 0A: TOS - Test Operating System (See below for more details)
-
-Test 0B: Copy of Bootstrap ROM (Only includes support for Hawk and Finch drives)
-
-Test 0C: DIAG Board Self Test (1C if checksum fails, 2C if RAM fails, all LEDs on if passes)
-
-Test 0D: Auxiliary Tests (See below for more details)
-
-Test 0E: Blank?
-
-Test 0F: Blank?
-
+| Test # | Test | Notes |
+| ------------- | ------------- | ------------- |
+| 00 | Blank | |
+| 01 | DMA Register Read/Write Test | |
+| 02 | Basic Memory Test | Writes corresponding address value to memory location |
+| 03 | DMA Related Test? | |
+| 04 | MUX Transmit Test | Continuously write U on terminal |
+| 05 | MUX Receive Test | Echoes back whatever is typed and shows parity errors on hexadecimal display |
+| 06 | MUX Receive Interrupt Test | Same as Test 05 but utilizes daisy chain interrupt, card must be placed next to CPU card |
+| 07 | Hawk Drive Test | |
+| 08 | Hawk Drive Test | |
+| 09 | Hawk Drive Test | |
+| 0A | TOS - Test Operating System | See below for more details |
+| 0B | Copy of Bootstrap ROM | Only includes support for Hawk and Finch drives |
+| 0C | DIAG Board Self Test | 1C if checksum fails, 2C if RAM fails, all LEDs on if passes |
+| 0D | Auxiliary Tests | See below for more details |
+| 0E | Blank? | |
+| 0F | Blank? | |
 
 # Test 0D - Auxiliary Tests
 These are higher level tests that are displayed in a Menu on the data terminal and selected/run using the keyboard.
