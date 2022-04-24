@@ -31,4 +31,5 @@ The only peripheral card we have come across is the Printer card, used to interf
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * FFC Board
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
+* Front Panel
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
