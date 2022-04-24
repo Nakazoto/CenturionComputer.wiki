@@ -135,22 +135,22 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 6E | 0110 1110 | ?? | | |
 | 6F | 0110 1111 | ?? | | |
 | | | | | |
-| 70 | 0111 0000 | XXX | XX | XXXX |
-| 71 | 0111 0001 | XXX | XX | XXXX |
-| 72 | 0111 0010 | XXX | XX | XXXX |
-| 73 | 0111 0011 | XXX | XX | XXXX |
-| 74 | 0111 0100 | XXX | XX | XXXX |
-| 75 | 0111 0101 | XXX | XX | XXXX |
-| 76 | 0111 0110 | XXX | XX | XXXX |
-| 77 | 0111 0111 | XXX | XX | XXXX |
-| 78 | 0111 1000 | XXX | XX | XXXX |
-| 79 | 0111 1001 | XXX | XX | XXXX |
-| 7A | 0111 1010 | XXX | XX | XXXX |
-| 7B | 0111 1011 | XXX | XX | XXXX |
-| 7C | 0111 1100 | XXX | XX | XXXX |
-| 7D | 0111 1101 | XXX | XX | XXXX |
-| 7E | 0111 1110 | XXX | XX | XXXX |
-| 7F | 0111 1111 | XXX | XX | XXXX |
+| 70 | 0111 0000 | JUMP | #D | Jump to immediate address|
+| 71 | 0111 0001 | JUMP | A | Jump to direct address |
+| 72 | 0111 0010 | JUMP | [A] | Jump to indirect address |
+| 73 | 0111 0011 | JUMP | PC+N | Jump to direct Program Counter offset by N address |
+| 74 | 0111 0100 | JUMP | [PC+N] | Jump to indirect Program Counter offset by N address |
+| 75 | 0111 0101 | JUMP | _[R]_ | Jump to indexed mode register |
+| 76 | 0111 0110 | SYSCALL | | Call interrupt level 15 |
+| 77 | 0111 0111 | ?? | | |
+| 78 | 0111 1000 | CALL | #D | Call immediate address |
+| 79 | 0111 1001 | CALL | A | Call direct address |
+| 7A | 0111 1010 | CALL | [A] | Call indirect address |
+| 7B | 0111 1011 | CALL | PC+N | Call direct Program Counter offset by N address |
+| 7C | 0111 1100 | CALL | [PC+N] | Call indirect Program Counter offset by N address |
+| 7D | 0111 1101 | CALL | _[R]_ | Call indexed mode register |
+| 7E | 0111 1110 | ?? | | Memory banking? |
+| 7F | 0111 1111 | ?? | | Memory banking? |
 | | | | | |
 | 80 | 1000 0000 | XXX | XX | XXXX |
 | 81 | 1000 0001 | XXX | XX | XXXX |
