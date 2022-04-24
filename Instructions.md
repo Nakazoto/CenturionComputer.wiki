@@ -152,39 +152,39 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 7E | 0111 1110 | ?? | | Memory banking? |
 | 7F | 0111 1111 | ?? | | Memory banking? |
 | | | | | |
-| 80 | 1000 0000 | XXX | XX | XXXX |
-| 81 | 1000 0001 | XXX | XX | XXXX |
-| 82 | 1000 0010 | XXX | XX | XXXX |
-| 83 | 1000 0011 | XXX | XX | XXXX |
-| 84 | 1000 0100 | XXX | XX | XXXX |
-| 85 | 1000 0101 | XXX | XX | XXXX |
-| 86 | 1000 0110 | XXX | XX | XXXX |
-| 87 | 1000 0111 | XXX | XX | XXXX |
-| 88 | 1000 1000 | XXX | XX | XXXX |
-| 89 | 1000 1001 | XXX | XX | XXXX |
-| 8A | 1000 1010 | XXX | XX | XXXX |
-| 8B | 1000 1011 | XXX | XX | XXXX |
-| 8C | 1000 1100 | XXX | XX | XXXX |
-| 8D | 1000 1101 | XXX | XX | XXXX |
-| 8E | 1000 1110 | XXX | XX | XXXX |
-| 8F | 1000 1111 | XXX | XX | XXXX |
+| 80 | 1000 0000 | LD | AL, #Imm. | Load immediate address into byte of AL register |
+| 81 | 1000 0001 | LD | AL, Addr. | Load direct address into byte of AL register |
+| 82 | 1000 0010 | LD | AL, [Addr.] | Load indirect address into byte of AL register |
+| 83 | 1000 0011 | LD | AL, PC+N | Load direct Program Counter offset by N address into byte of AL register |
+| 84 | 1000 0100 | LD | AL, [PC+N] | Load indirect Program Counter offset by N address into byte of AL register |
+| 85 | 1000 0101 | LD | AL, _[R]_ | Load indexed register into byte of AL register |
+| 86 | 1000 0110 | ?? | | |
+| 87 | 1000 0111 | ?? | | |
+| 88 | 1000 1000 | LD | AL, [AX] | Load byte from memory address stored in AX into AL register |
+| 89 | 1000 1001 | LD | AL, [BX] | Load byte from memory address stored in BX into AL register |
+| 8A | 1000 1010 | LD | AL, [RT] | Load byte from memory address stored in RT into AL register |
+| 8B | 1000 1011 | LD | AL, [DX] | Load byte from memory address stored in DX into AL register |
+| 8C | 1000 1100 | LD | AL, [EX] | Load byte from memory address stored in EX into AL register |
+| 8D | 1000 1101 | LD | AL, [SP] | Load byte from memory address stored in SP into AL register |
+| 8E | 1000 1110 | ?? | | |
+| 8F | 1000 1111 | ?? | | |
 | | | | | |
-| 90 | 1001 0000 | XXX | XX | XXXX |
-| 91 | 1001 0001 | XXX | XX | XXXX |
-| 92 | 1001 0010 | XXX | XX | XXXX |
-| 93 | 1001 0011 | XXX | XX | XXXX |
-| 94 | 1001 0100 | XXX | XX | XXXX |
-| 95 | 1001 0101 | XXX | XX | XXXX |
-| 96 | 1001 0110 | XXX | XX | XXXX |
-| 97 | 1001 0111 | XXX | XX | XXXX |
-| 98 | 1001 1000 | XXX | XX | XXXX |
-| 99 | 1001 1001 | XXX | XX | XXXX |
-| 9A | 1001 1010 | XXX | XX | XXXX |
-| 9B | 1001 1011 | XXX | XX | XXXX |
-| 9C | 1001 1100 | XXX | XX | XXXX |
-| 9D | 1001 1101 | XXX | XX | XXXX |
-| 9E | 1001 1110 | XXX | XX | XXXX |
-| 9F | 1001 1111 | XXX | XX | XXXX |
+| 90 | 1001 0000 | LD | AX, #Imm. | Load immediate address into full word of AX register |
+| 91 | 1001 0001 | LD | AX, Addr. | Load direct address into full word of AX register |
+| 92 | 1001 0010 | LD | AX, [Addr.] | Load indirect address into full word of AX register |
+| 93 | 1001 0011 | LD | AX, PC+N | Load direct Program Counter offset by N address into full word of AX register |
+| 94 | 1001 0100 | LD | AX, [PC+N] | Load indirect Program Counter offset by N address into full word of AX register |
+| 95 | 1001 0101 | LD | AX, _[R]_ | Load indexed register into full word of AX register |
+| 96 | 1001 0110 | ?? | | |
+| 97 | 1001 0111 | ?? | | |
+| 98 | 1001 1000 | LD | AX, [AX] | Load word from memory address stored in AX into AX register |
+| 99 | 1001 1001 | LD | AX, [BX] | Load word from memory address stored in BX into AX register |
+| 9A | 1001 1010 | LD | AX, [RT] | Load word from memory address stored in RT into AX register |
+| 9B | 1001 1011 | LD | AX, [DX] | Load word from memory address stored in DX into AX register |
+| 9C | 1001 1100 | LD | AX, [EX] | Load word from memory address stored in EX into AX register |
+| 9D | 1001 1101 | LD | AX, [SP] | Load word from memory address stored in SP into AX register |
+| 9E | 1001 1110 | ?? | | |
+| 9F | 1001 1111 | ?? | | |
 | | | | | |
 | A0 | 1010 0000 | XXX | XX | XXXX |
 | A1 | 1010 0001 | XXX | XX | XXXX |
