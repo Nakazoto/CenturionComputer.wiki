@@ -84,56 +84,56 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 3E | 0011 1110 | INC | RT | Increment full word of implicit RT register |
 | 3F | 0011 1111 | XXX | RT | Decrement full word of implicit RT register |
 | | | | | |
-| 40 | 0100 0000 | XXX | XX | XXXX |
-| 41 | 0100 0001 | XXX | XX | XXXX |
-| 42 | 0100 0010 | XXX | XX | XXXX |
-| 43 | 0100 0011 | XXX | XX | XXXX |
-| 44 | 0100 0100 | XXX | XX | XXXX |
-| 45 | 0100 0101 | XXX | XX | XXXX |
-| 46 | 0100 0110 | XXX | XX | XXXX |
-| 47 | 0100 0111 | XXX | XX | XXXX |
-| 48 | 0100 1000 | XXX | XX | XXXX |
-| 49 | 0100 1001 | XXX | XX | XXXX |
-| 4A | 0100 1010 | XXX | XX | XXXX |
-| 4B | 0100 1011 | XXX | XX | XXXX |
-| 4C | 0100 1100 | XXX | XX | XXXX |
-| 4D | 0100 1101 | XXX | XX | XXXX |
-| 4E | 0100 1110 | XXX | XX | XXXX |
-| 4F | 0100 1111 | XXX | XX | XXXX |
+| 40 | 0100 0000 | ADD | _L/H, _L/H | Add bytes of two explicit registers (left plus right stored in left) |
+| 41 | 0100 0001 | SUB | _L/H, _L/H | Subtract bytes of two explicit registers (left minus right stored in left) |
+| 42 | 0100 0010 | AND | _L/H, _L/H | AND bytes of two explicit registers (left AND right stored in left) |
+| 43 | 0100 0011 | OR | _L/H, _L/H | OR bytes of two explicit registers (left OR right stored in left) |
+| 44 | 0100 0100 | XOR | _L/H, _L/H | XOR bytes of two explicit registers (left XOR right stored in left) |
+| 45 | 0100 0101 | MOV | _L/H, _L/H | Copy byte of one explicit register into other explicit register (right into left) |
+| 46 | 0100 0110 | ?? | | |
+| 47 | 0100 0111 | ?? | | Execute micro code? |
+| 48 | 0100 1000 | ADD | BL, AL | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
+| 49 | 0100 1001 | SUB | BL, AL | Subtract bytes of implicit AL and BL (AL minus BL stored in BL) |
+| 4A | 0100 1010 | AND | BL, AL | AND bytes of implicit AL and BL (AL AND BL stored in BL) |
+| 4B | 0100 1011 | OR | BL, AL | OR bytes of implicit AL and BL (AL OR BL stored in BL)|
+| 4C | 0100 1100 | XOR | BL, AL | XOR bytes of two implicit registers (AL XOR BL stored in BL) |
+| 4D | 0100 1101 | MOV | BL, AL | Copy byte of one implicit register into other explicit register (AL into BL) |
+| 4E | 0100 1110 | ?? | | |
+| 4F | 0100 1111 | ?? | | |
 | | | | | |
-| 50 | 0101 0000 | XXX | XX | XXXX |
-| 51 | 0101 0001 | XXX | XX | XXXX |
-| 52 | 0101 0010 | XXX | XX | XXXX |
-| 53 | 0101 0011 | XXX | XX | XXXX |
-| 54 | 0101 0100 | XXX | XX | XXXX |
-| 55 | 0101 0101 | XXX | XX | XXXX |
-| 56 | 0101 0110 | XXX | XX | XXXX |
-| 57 | 0101 0111 | XXX | XX | XXXX |
-| 58 | 0101 1000 | XXX | XX | XXXX |
-| 59 | 0101 1001 | XXX | XX | XXXX |
-| 5A | 0101 1010 | XXX | XX | XXXX |
-| 5B | 0101 1011 | XXX | XX | XXXX |
-| 5C | 0101 1100 | XXX | XX | XXXX |
-| 5D | 0101 1101 | XXX | XX | XXXX |
-| 5E | 0101 1110 | XXX | XX | XXXX |
-| 5F | 0101 1111 | XXX | XX | XXXX |
+| 50 | 0101 0000 | ADD | _X, _X | Add two explicit registers (left plus right stored in left) |
+| 51 | 0101 0001 | SUB | _X, _X | Subtract two explicit registers (left minus right stored in left) |
+| 52 | 0101 0010 | AND | _X, _X | AND two explicit registers (left AND right stored in left) |
+| 53 | 0101 0011 | OR | _X, _X | OR two explicit registers (left OR right stored in left) |
+| 54 | 0101 0100 | XOR | _X, _X | XOR two explicit registers (left XOR right stored in left) |
+| 55 | 0101 0101 | MOV | _X, _X | Copy one explicit register into other explicit register (right into left) |
+| 56 | 0101 0110 | ?? | | |
+| 57 | 0101 0111 | ?? | | |
+| 58 | 0101 1000 | ADD | BX, AX | Add implicit AX and BX (AX plus BX stored in BX) |
+| 59 | 0101 1001 | SUB | BX, AX | Subtract implicit AX and BX (AX minus BX stored in BX) |
+| 5A | 0101 1010 | AND | BX, AX | AND implicit AX and BX (AX AND BX stored in BX) |
+| 5B | 0101 1011 | OR | BX, AX | OR implicit AX and BX (AX OR BX stored in BX) |
+| 5C | 0101 1100 | MOV | DX, AX | Copy byte of one implicit register into other explicit register (AX into DX) |
+| 5D | 0101 1101 | MOV | BX, AX | Copy byte of one implicit register into other explicit register (AX into BX) |
+| 5E | 0101 1110 | MOV | EX, AX | Copy byte of one implicit register into other explicit register (AX into EX) |
+| 5F | 0101 1111 | MOV | SP, AX | Copy byte of one implicit register into other explicit register (AX into SP) |
 | | | | | |
-| 60 | 0110 0000 | XXX | XX | XXXX |
-| 61 | 0110 0001 | XXX | XX | XXXX |
-| 62 | 0110 0010 | XXX | XX | XXXX |
-| 63 | 0110 0011 | XXX | XX | XXXX |
-| 64 | 0110 0100 | XXX | XX | XXXX |
-| 65 | 0110 0101 | XXX | XX | XXXX |
-| 66 | 0110 0110 | XXX | XX | XXXX |
-| 67 | 0110 0111 | XXX | XX | XXXX |
-| 68 | 0110 1000 | XXX | XX | XXXX |
-| 69 | 0110 1001 | XXX | XX | XXXX |
-| 6A | 0110 1010 | XXX | XX | XXXX |
-| 6B | 0110 1011 | XXX | XX | XXXX |
-| 6C | 0110 1100 | XXX | XX | XXXX |
-| 6D | 0110 1101 | XXX | XX | XXXX |
-| 6E | 0110 1110 | XXX | XX | XXXX |
-| 6F | 0110 1111 | XXX | XX | XXXX |
+| 60 | 0110 0000 | LD | CX, #Imm. | Load immediate address into full word CX |
+| 61 | 0110 0001 | LD | CX, Addr. | Load direct address into full word CX |
+| 62 | 0110 0010 | LD | CX, [Addr.] | Load indirect address into full word CX |
+| 63 | 0110 0011 | LD | CX, PC+N | Load direct Program Counter offset by N address into full word CX |
+| 64 | 0110 0100 | LD | CX, [PC+N] | Load indirect Program Counter offset by N address into full word CX |
+| 65 | 0110 0101 | LD | CX, _[R]_ | Load indexed mode register into full word CX |
+| 66 | 0110 0110 | ?? | | |
+| 67 | 0110 0111 | ?? | | |
+| 68 | 0110 1000 | ST | CX, #Imm. | Store full word of CX into immediate address |
+| 69 | 0110 1001 | ST | CX, Addr. | Store full word of CX into direct address |
+| 6A | 0110 1010 | ST | CX, [Addr.] | Store full word of CX into indirect address |
+| 6B | 0110 1011 | ST | CX, PC+N | Store full word of CX into direct Program Counter offset by N address |
+| 6C | 0110 1100 | ST | CX, [PC+N] | Store full word of CX into indirect Program Counter offset by N address |
+| 6D | 0110 1101 | ST | CX, _[R]_ | Store full word of CX into indexed mode register |
+| 6E | 0110 1110 | ?? | | |
+| 6F | 0110 1111 | ?? | | |
 | | | | | |
 | 70 | 0111 0000 | XXX | XX | XXXX |
 | 71 | 0111 0001 | XXX | XX | XXXX |
