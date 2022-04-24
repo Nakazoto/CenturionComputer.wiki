@@ -33,39 +33,39 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 0E | 0000 1110 | DLY | | Delay 4.5 ms |
 | 0F | 0000 1111 | ?? | |  |
 | | | | | |
-| 10 | 0001 0000 | BCS | PC+N | Branch if |
-| 11 | 0001 0001 | BCC | PC+N | XXXX |
-| 12 | 0001 0010 | BNS | PC+N | XXXX |
-| 13 | 0001 0011 | BNC | PC+N | XXXX |
-| 14 | 0001 0100 | BZS | PC+N | XXXX |
-| 15 | 0001 0101 | BZC | PC+N | XXXX |
-| 16 | 0001 0110 | BLT | PC+N | XXXX |
-| 17 | 0001 0111 | BGE | PC+N | XXXX |
-| 18 | 0001 1000 | BGT | PC+N | XXXX |
-| 19 | 0001 1001 | BLE | PC+N | XXXX |
-| 1A | 0001 1010 | BS1 | PC+N | XXXX |
-| 1B | 0001 1011 | BS2 | PC+N | XXXX |
-| 1C | 0001 1100 | BS3 | PC+N | XXXX |
-| 1D | 0001 1101 | BS4 | PC+N | XXXX |
+| 10 | 0001 0000 | BCS | PC+N | Branch if Carry Set |
+| 11 | 0001 0001 | BCC | PC+N | Branch if Carry Clear |
+| 12 | 0001 0010 | BNS | PC+N | Branch if Negative Set |
+| 13 | 0001 0011 | BNC | PC+N | Branch if Negative Clear |
+| 14 | 0001 0100 | BZS | PC+N | Branch if Zero Set (Branch if Equal) |
+| 15 | 0001 0101 | BZC | PC+N | Branch if Zero Clear (Branch if Not Equal) |
+| 16 | 0001 0110 | BLT | PC+N | Branch if Less Than |
+| 17 | 0001 0111 | BGE | PC+N | Branch if Greater Than or Equal |
+| 18 | 0001 1000 | BGT | PC+N | Branch if Greater Than |
+| 19 | 0001 1001 | BLE | PC+N | Branch if Less Than or Equal |
+| 1A | 0001 1010 | BS1 | PC+N | Branch if Sense Switch 1 Set |
+| 1B | 0001 1011 | BS2 | PC+N | Branch if Sense Switch 2 Set |
+| 1C | 0001 1100 | BS3 | PC+N | Branch if Sense Switch 3 Set |
+| 1D | 0001 1101 | BS4 | PC+N | Branch if Sense Switch 4 Set |
 | 1E | 0001 1110 | ?? |  |  |
 | 1F | 0001 1111 | ?? |  |  |
 | | | | | |
-| 20 | 0010 0000 | XXX | XX | XXXX |
-| 21 | 0010 0001 | XXX | XX | XXXX |
-| 22 | 0010 0010 | XXX | XX | XXXX |
-| 23 | 0010 0011 | XXX | XX | XXXX |
-| 24 | 0010 0100 | XXX | XX | XXXX |
-| 25 | 0010 0101 | XXX | XX | XXXX |
-| 26 | 0010 0110 | XXX | XX | XXXX |
-| 27 | 0010 0111 | XXX | XX | XXXX |
-| 28 | 0010 1000 | XXX | XX | XXXX |
-| 29 | 0010 1001 | XXX | XX | XXXX |
-| 2A | 0010 1010 | XXX | XX | XXXX |
-| 2B | 0010 1011 | XXX | XX | XXXX |
-| 2C | 0010 1100 | XXX | XX | XXXX |
-| 2D | 0010 1101 | XXX | XX | XXXX |
-| 2E | 0010 1110 | XXX | XX | XXXX |
-| 2F | 0010 1111 | XXX | XX | XXXX |
+| 20 | 0010 0000 | INC | _L/H | Increment byte of explicit register |
+| 21 | 0010 0001 | DEC | _L/H | Decrement byte of explicit register |
+| 22 | 0010 0010 | CLR | _L/H | Clear byte of explicit register (22 32 = CPU ID) |
+| 23 | 0010 0011 | NOT | _L/H | Invert byte of explicit register |
+| 24 | 0010 0100 | LSL | _L/H | Shift byte of explicit register left |
+| 25 | 0010 0101 | LSR | _L/H | Shift byte of explicit register right |
+| 26 | 0010 0110 | RRC | _L/H | Rotate byte of explicit register right (wraps through carry) |
+| 27 | 0010 0111 | RLC | _L/H | Rotate byte of explicit register left (wraps through carry) |
+| 28 | 0010 1000 | INC | AL | Increment byte of implicit AL register |
+| 29 | 0010 1001 | DEC | AL | Decrement byte of implicit AL register |
+| 2A | 0010 1010 | CLR | AL | Clear byte of implicit AL register |
+| 2B | 0010 1011 | NOT | AL | Invert byte of implicit AL register |
+| 2C | 0010 1100 | LSL | AL | Shift byte of implicit AL register left |
+| 2D | 0010 1101 | LSR | AL | Shift byte of implicit AL register right |
+| 2E | 0010 1110 | ?? |  | Memory mapping? |
+| 2F | 0010 1111 | ?? |  | DMA? |
 | | | | | |
 | 30 | 0011 0000 | XXX | XX | XXXX |
 | 31 | 0011 0001 | XXX | XX | XXXX |
