@@ -13,9 +13,9 @@ The Diagnostic Board features up to 16 tests, though we have only been able to c
 
 * Top Right and Bottom Right: Test failed
 
-**Tests**
+To initiate a test, use the DIP switch to select the test, then press the button below the DIP switch.
 
-| Test # | Test | Notes |
+|  | Test | Notes |
 | ------------- | ------------- | ------------- |
 | 00 | Blank | |
 | 01 | DMA Register Read/Write Test | |
@@ -34,12 +34,37 @@ The Diagnostic Board features up to 16 tests, though we have only been able to c
 | 0E | Blank? | |
 | 0F | Blank? | |
 
+
 # Test 0D - Auxiliary Tests
-These are higher level tests that are displayed in a Menu on the data terminal and selected/run using the keyboard.
+These are higher level tests that are displayed in a Menu on the data terminal and selected/run using the keyboard. The Auxiliary Tests also use the hexadecimal displays to indicate pass/fail or show specific hex values, however they are used slightly differently than the previous tests.
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Photos/AUX_Tests.jpg)
 
+* Top Left and Bottom Right: Test running
 
+* Top Left, Bottom Left and Bottom Right: Test passed
 
+* Top Left, Top Right and Bottom Right: Test failed
+
+|  | Test | Notes |
+| ------------- | ------------- | ------------- |
+| 01 | CUP Instruction Test | |
+| 02 | CPU-6 Mapping RAM Test | Test may need to be run for a very long time |
+| 03 | ROM Self Test | |
+| 04 | CMD AUX Memory Test | |
+| 05 | CMD Seek Test | |
+| 06 | CMD Read Test | |
+| 07 | Floppy Command Buffer Test| |
+| 08 | Floppy Seek Test | |
+| 09 | Floppy Read Test | |
+| 0A | ROM Self Test | |
+| 0B | 01133 CMD AUX Memory Test | |
+| 0C | 01133 CMD Seek Test | |
+| 0D | 01133 CMD Read Test| |
+| 0E | Finch AUX Memory Test | |
+| 0F | Finch Seek Test | |
+| 10 | Finch Read Test | |
+| 11 | ROM Self Test | |
 
 
 # Schematic
@@ -54,3 +79,8 @@ This schematic was reverse engineered by tracing out each individual line on the
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
 
 MM2716 - 16,384 bit (2,048 x 8) UV Eraseable PROM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/MM2716.pdf)
+D2114 - 1,024 x 4 Static RAM - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/2114.pdf)
+DS8835 - Quad TRI-State Buss Transceiver - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/DS8835N.pdf)
+AM25LS2521 - Eight-bit Equal-to Comparator - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/AM25LS2521.pdf)
+74LS85 - 4-bit Magnitude Comparator - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/74LS85.pdf)
+TIL311 - Hexadecimal Display with Logic - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Datasheets/TIL311.pdf)
