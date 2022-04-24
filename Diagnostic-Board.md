@@ -49,9 +49,11 @@ Test 0F: Blank?
 
 
 # Test 0D - Auxiliary Tests
+These are higher level tests that are displayed in a Menu on the data terminal and selected/run using the keyboard.
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Photos/AUX_Tests.jpg)
 
 
-# Test 0A - Test Operation System
+
 
 
 # Schematic
