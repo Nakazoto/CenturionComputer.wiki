@@ -18,4 +18,3 @@ More information about the computer and the company who built it is available be
 * [Software](Software)
 * [Peripherals](Peripherals) - Drives, printers, terminals
 * [Emulators](Emulators) - Several open source emulators exist
-* [Discord Chat](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat) - Lot's of amazing details, stories, and intrigue! A must read!!
