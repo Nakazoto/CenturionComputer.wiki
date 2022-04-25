@@ -4,6 +4,7 @@ The microcode is a 56 bit mainly horizontal microcode controlled by AM2909 and A
 
 * constants are stored in the same field as the direct inputs to the sequencers;
 * The B Register Select field is used as inputs to an addressable latch, and possibly another input.
+* Control signals are encoded
 
 ## Microcode word format
 
