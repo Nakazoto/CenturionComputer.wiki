@@ -31,5 +31,5 @@ Bit 55 is MSB.
 | 51    | K3        |         |  Shift/Carry input to AM2901 mux S0     |         |
 | 52    | K3        |         |  Shift/Carry input to AM2901 mux S1     | Confirm K5 pin 12 to F6 pin 2 |
 | 53    | K3        |         |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12 |
-| 54    | K3        |         |  Sequencer 4-7 mux select S1/2          | Combines with bit 54 |
+| 54    | K3        |         |  Sequencer 4-7 mux select S1/2          | Combines with bit 32 |
 | 55    | K3        |         |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12 |
