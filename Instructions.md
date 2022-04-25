@@ -112,7 +112,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 58 | 0101 1000 | ADD | BX, AX | Add implicit AX and BX (AX plus BX stored in BX) |
 | 59 | 0101 1001 | SUB | BX, AX | Subtract implicit AX and BX (AX minus BX stored in BX) |
 | 5A | 0101 1010 | AND | BX, AX | AND implicit AX and BX (AX AND BX stored in BX) |
-| 5B | 0101 1011 | OR | BX, AX | OR implicit AX and BX (AX OR BX stored in BX) |
+| 5B | 0101 1011 | MOV | RT, AX | OR implicit AX and BX (AX OR BX stored in BX) |
 | 5C | 0101 1100 | MOV | DX, AX | Copy byte of one implicit register into other explicit register (AX into DX) |
 | 5D | 0101 1101 | MOV | BX, AX | Copy byte of one implicit register into other explicit register (AX into BX) |
 | 5E | 0101 1110 | MOV | EX, AX | Copy byte of one implicit register into other explicit register (AX into EX) |
