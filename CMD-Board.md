@@ -1,5 +1,9 @@
 # CMD Board
+The CMD board is the primary control board for the [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive). The CMD board uses the AM2900 series of chips along with microcode stored in a collection of ROMs, much like the [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board). In order to realize the level of chip density necessary to keep the CMD board contained to a single board, it uses a very complex Multiwire PCB design.
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CMD%20Board/CMD_F.JPG)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CMD%20Board/CMD_B.JPG)
 
 # Multwire Construction
 Multiwrie construction is essentially an early method of achieving essentially an 8 layer board. The Multiwire board starts with an already complex 4-layer board, featuring a ground and power plane, then an upper and lower copper plane, and then adds an additional four layers of enameled wire held in place by epoxy. This enables an incredible amount of chip density to be achieved, which is how the CMD board can only be a single board as opposed to the [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-Boards), which take up two full slots.
