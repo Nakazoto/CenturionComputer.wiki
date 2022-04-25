@@ -46,7 +46,7 @@ Bit 55 is MSB.
 | 1       | A clock enable? | nor gate at E8 controlling E14 74LS74 pin 1  |
 | 2       | Load MSR        | enable on J9 74LS378 |
 | 3       |                 | nor gate at E8       |
-| 4       | 
+| 4       |                 | Possibly ALU enable  |
 | 5       |
 | 6       |
 | 7       |
