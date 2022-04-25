@@ -1,6 +1,9 @@
 # Microcode
 
-The microcode is a 56 bit horizontal microcode controlled by AM2909 and AM2911 sequencers.
+The microcode is a 56 bit mainly horizontal microcode controlled by AM2909 and AM2911 sequencers. Vertical aspects of the microcode are:
+
+* constants are stored in the same field as the direct inputs to the sequencers
+* The B Register Select field is used as inputs to an addressable latch
 
 ## Microcode word format
 
@@ -26,10 +29,83 @@ Bit 55 is MSB.
 | 39-37 | H3        |         |  AM2901 I543 inputs                     | Confirm AM2901 pins 26, 28, 27 respectively from H5 pins 15, 5 and 2 |
 | 42-40 | F3        |         |  AM2901 I876 inputs                     |        |
 | 46-43 | F3        |         |  AM2901 B Register Select               | Confirm from F5 pins 9, 12, 15 and 5 to AM2901 pins 17-20. Note also used as input to F11 'LS259 addressable latch for CPU control. Possibly also for M13 'LS259 or some other input |
-| 47    | F3        |         |  AM2901 A Register Select bit 0         | A Register Select maybe used as input to M13        |
+| 47    | F3        |         |  AM2901 A Register Select bit 0         | A Register Select. Maybe used as input to M13        |
 | 50-48 | K3        |         |  AM2901 A Register Select bit 3-1       | Confirm K5 pins 19 and 6 to AM2901 pins 3 and 1 |
 | 51    | K3        |         |  Shift/Carry input to AM2901 mux S0     |         |
 | 52    | K3        |         |  Shift/Carry input to AM2901 mux S1     | Confirm K5 pin 12 to F6 pin 2 |
 | 53    | K3        |         |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12 |
 | 54    | K3        |         |  Sequencer 4-7 mux select S1/2          | Combines with bit 32 |
 | 55    | K3        |         |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12 |
+
+### Decoder enable lines
+
+**E7 74LS138**
+| Address | Function        | Notes |
+|---------|-----------------|-------|
+| 0       |
+| 1       | A clock enable? | nor gate at E8 controlling E14 74LS74 pin 1  |
+| 2       | Load MSR        | enable on J9 74LS378 |
+| 3       |                 | nor gate at E8       |
+| 4       | 
+| 5       |
+| 6       |
+| 7       |
+
+**H11 74LS138**
+| Address | Function           | Notes |
+|---------|--------------------|-------|
+| 0       | 
+| 1       |
+| 2       |
+| 3       | Load Work AR High  | Enables load on the high word of the work AR 'LS669s |
+| 4       |
+| 5       |
+| 6       | PROM enable?       | 6309 pin 15 possibly
+| 7       | 
+
+**K11 74LS138**
+| Address | Function           | Notes |
+|---------|--------------------|-------|
+| 0       | 
+| 1       |
+| 2       |
+| 3       | F11 'LS259 enable  | enables latching to start/stop bus operations?
+| 4       |
+| 5       |
+| 6       | Load Work AR Low?  | Enables load on the low word of the work AR 'LS669s (consistent with microcode) |
+| 7       | ?                  | DFF 2 preset for E15 'LS74
+
+**E6 74LS138**
+| Address | Function           | Notes |
+|---------|--------------------|-------|
+| 0       | 
+| 1       | Load MDR           | Load data register ('LS377 at C9)
+| 2       | Load RIR           | Load register index ('LS377 at C13)
+| 3       |
+| 4       | Load PTBR          | Load PT Base. Used with address lines for PT entry address
+| 5       | Load MAR           | Load Memory Address Register (outer 'LS669s) from work address register (inner 'LS669s)
+| 6       | Load Seq AR        | Load the sequencer AR. Likely only on the AM2909s
+| 7       |
+
+**D2 74LS139 (half) and D3 74LS138**
+
+Note that these addresses get decoded before storage in the pipeline register and may be clocked earlier in the machine cycle.
+
+| Address | Function           | Notes |
+|---------|--------------------|-------|
+| 0       |                    | Possibly enable on C11/12 'LS173 tristate ffs
+| 1       | Read Register      | Read the contents of the ISA register from D14 'LS374
+| 2       | Read Address High  | Read high byte of bus address before page lookup
+| 3       | 
+| 4       | Unused
+| 5       | Unused
+| 6       | Unused
+| 7       | Unused
+| 8       |                    | 
+| 9       | 
+| 10      |
+| 11      |                    | Enable on 'LS368 tristate inverter H14
+| 12      |
+| 13      | Constant           | Constant from microcode word (inverted)
+| 14      | 
+| 15      | 
