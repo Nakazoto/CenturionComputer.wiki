@@ -14,7 +14,7 @@
 * [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
-* Front Panel
+* [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
