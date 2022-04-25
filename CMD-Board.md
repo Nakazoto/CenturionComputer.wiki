@@ -12,8 +12,8 @@ Multiwrie construction is essentially an early method of achieving essentially a
 
 This did however come with some drawbacks. The Multiwire boards are incredibly fragile. Any flexing can cause the internal enameled wire to snap, essentially severing a trace. Not only does this cause failures or erratic behavior, the fault is incredibly difficult to trace down and troubleshoot, especially so without a full-fledged schematic for the CMD board. 
 
-#Basic Layout
+# Basic Layout
 
-#Schematic
+# Schematic
 
-#Notable ICs
+# Notable ICs
