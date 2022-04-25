@@ -9,7 +9,7 @@
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
 * [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-Boards)
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
-* FFC Board
+* [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
 * MEM Board
 * MUX Board
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
