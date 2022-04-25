@@ -18,15 +18,15 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 00 | 0000 0000 | HLT | | Halts the CPU |
 | 01 | 0000 0001 | NOP | | No Operation |
-| 02 | 0000 0010 | FSN | | Set the Sign Flag |
-| 03 | 0000 0011 | FCN | | Clear the Sign Flag |
-| 04 | 0000 0100 | FSI | | Set the Interrupt Flag |
-| 05 | 0000 0101 | FCI | | Clear the Interrupt Flag |
-| 06 | 0000 0110 | FSC | | Set the Carry Flag |
-| 07 | 0000 0111 | FCC | | Clear the Carry Flag |
-| 08 | 0000 1000 | FCA | | Clear all Flags |
+| 02 | 0000 0010 | FSF | | Set the overFlow Flag |
+| 03 | 0000 0011 | FCF | | Clear the overFlow Flag |
+| 04 | 0000 0100 | FSI | | Set the Interrupt Flag (unsure) |
+| 05 | 0000 0101 | FCI | | Clear the Interrupt Flag (unsure) |
+| 06 | 0000 0110 | FSL | | Set the Link/carry Flag |
+| 07 | 0000 0111 | FCL | | Clear the Link/carry Flag |
+| 08 | 0000 1000 | ?? | | Toggle? Invert Link? |
 | 09 | 0000 1001 | RET | | Return from Function |
-| 0A | 0000 1010 | RETI | | Return from Interrupt |
+| 0A | 0000 1010 | RETI | | Return from Interrupt (Unsure. Return if carry maybe?) |
 | 0B | 0000 1011 | ?? | |  |
 | 0C | 0000 1100 | ?? | |  |
 | 0D | 0000 1101 | ?? | |  |
