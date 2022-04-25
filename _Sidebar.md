@@ -7,7 +7,7 @@
 * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
-* DSK/AUT and DSKII Boards
+* [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-Boards)
 * CMD Board
 * FFC Board
 * MEM Board
