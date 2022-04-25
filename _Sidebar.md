@@ -11,7 +11,7 @@
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
 * [MEM Board](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board)
-* MUX Board
+* [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
 * Front Panel
