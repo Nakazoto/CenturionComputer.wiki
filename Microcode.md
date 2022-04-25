@@ -2,8 +2,8 @@
 
 The microcode is a 56 bit mainly horizontal microcode controlled by AM2909 and AM2911 sequencers. Vertical aspects of the microcode are:
 
-* constants are stored in the same field as the direct inputs to the sequencers
-* The B Register Select field is used as inputs to an addressable latch
+* constants are stored in the same field as the direct inputs to the sequencers;
+* The B Register Select field is used as inputs to an addressable latch, and possibly another input.
 
 ## Microcode word format
 
