@@ -104,7 +104,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 7       | Unused
 | 8       |                    | 
 | 9       | 
-| 10      |
+| 10      |                    | Possibly AM2907 !OE
 | 11      |                    | Enable on 'LS368 tristate inverter H14
 | 12      |
 | 13      | Constant           | Constant from microcode word (inverted)
