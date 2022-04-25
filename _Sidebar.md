@@ -20,6 +20,11 @@
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
+* [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
+* [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
+* [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive)
+* [CDC Finch Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive)
+* [Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Floppy-Drive)
 * [Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
 
 **[Emulators](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators)**
