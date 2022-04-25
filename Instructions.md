@@ -7,8 +7,8 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | AX | AH | AL |
 | BX | BH | BL |
 | RT | RH | RL | Return Register |
-| DX | BH | BL |
-| EX | EH | AL |
+| DX | DH | DL |
+| EX | EH | EL |
 | SP |  |  | Stack Pointer |
 | PC |  |  | Program Counter |
 | Extra? | | | Don't use? |
