@@ -1,5 +1,5 @@
 # Instructions
-This is a list of the available registers, OpCodes / Instructions, and what they mean. These were all reverse engineered by just looking at existing code and recognizing patterns. As such, this list may be incomplete or full of errors. Any resemblance to the mnemonics or syntax used by other processors, such as the 8086, is simply because we borrowed existing syntax where it seemed fit. The processor itself shares no design or architecture with any other existing processors we're aware of.
+This is a list of the available registers, OpCodes / Instructions, and what they mean. These were all reverse engineered by just looking at existing code and recognizing patterns. As such, this list may be incomplete or full of errors. Any resemblance to the mnemonics or syntax used by other processors, such as the 8086, is simply because we borrowed existing syntax where it seemed fit. The processor itself shares no design or architecture with any other documented existing processors we're aware of. It is based upon the CPU4 and CPU5 earlier Warrex designs, and apparently the CD 200 before that, but we have no documentation for those either.
 
 # Registers
 | Full Word | High Byte | Low Byte | Notes |
@@ -10,8 +10,9 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | DX | DH | DL |
 | EX | EH | EL |
 | SP |  |  | Stack Pointer |
-| PC |  |  | Program Counter |
 | Extra? | | | Don't use? |
+| PC |  |  | Program Counter |
+
 
 # Instructions
 | Hex | Binary | Code | Address | Notes |
@@ -20,18 +21,18 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 01 | 0000 0001 | NOP | | No Operation |
 | 02 | 0000 0010 | FSF | | Set the overFlow Flag |
 | 03 | 0000 0011 | FCF | | Clear the overFlow Flag |
-| 04 | 0000 0100 | FSI | | Set the Interrupt Flag (unsure) |
+| 04 | 0000 0100 | FSI | | Set the Interrupt Flag (unsure) (Enable interrupts) |
 | 05 | 0000 0101 | FCI | | Clear the Interrupt Flag (unsure) |
 | 06 | 0000 0110 | FSL | | Set the Link/carry Flag |
 | 07 | 0000 0111 | FCL | | Clear the Link/carry Flag |
 | 08 | 0000 1000 | ?? | | Toggle? Invert Link? |
 | 09 | 0000 1001 | RET | | Return from Function |
-| 0A | 0000 1010 | RETI | | Return from Interrupt (Unsure. Return if carry maybe?) |
+| 0A | 0000 1010 | RETI | | Switch to previous? context if carry clear, used for interrupt return |
 | 0B | 0000 1011 | ?? | |  |
 | 0C | 0000 1100 | ?? | |  |
 | 0D | 0000 1101 | ?? | |  |
 | 0E | 0000 1110 | DLY | | Delay 4.5 ms |
-| 0F | 0000 1111 | ?? | |  |
+| 0F | 0000 1111 | ?? | |  Return from Syscall or similar (pops a byte, then the new value of rt, then a byte, then the new ipl)|
 | | | | | |
 | 10 | 0001 0000 | BCS | PC+N | Branch if Carry Set |
 | 11 | 0001 0001 | BCC | PC+N | Branch if Carry Clear |
@@ -63,7 +64,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 2A | 0010 1010 | CLR | AL | Clear byte of implicit AL register |
 | 2B | 0010 1011 | NOT | AL | Invert byte of implicit AL register |
 | 2C | 0010 1100 | LSL | AL | Shift byte of implicit AL register left |
-| 2D | 0010 1101 | LSR | AL | Shift byte of implicit AL register right |
+| 2D | 0010 1101 | LSR | AL | Shift byte of implicit AL register right (may be ASR)|
 | 2E | 0010 1110 | ?? |  | Memory mapping? |
 | 2F | 0010 1111 | ?? |  | DMA? |
 | | | | | |
@@ -118,20 +119,20 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | 5E | 0101 1110 | MOV | EX, AX | Copy byte of one implicit register into other explicit register (AX into EX) |
 | 5F | 0101 1111 | MOV | SP, AX | Copy byte of one implicit register into other explicit register (AX into SP) |
 | | | | | |
-| 60 | 0110 0000 | LD | CX, #Imm. | Load immediate address into full word CX |
-| 61 | 0110 0001 | LD | CX, Addr. | Load direct address into full word CX |
-| 62 | 0110 0010 | LD | CX, [Addr.] | Load indirect address into full word CX |
-| 63 | 0110 0011 | LD | CX, PC+N | Load direct Program Counter offset by N address into full word CX |
-| 64 | 0110 0100 | LD | CX, [PC+N] | Load indirect Program Counter offset by N address into full word CX |
-| 65 | 0110 0101 | LD | CX, _[R]_ | Load indexed mode register into full word CX |
+| 60 | 0110 0000 | LD | RT, #Imm. | Load immediate address into full word RT |
+| 61 | 0110 0001 | LD | RT, Addr. | Load direct address into full word RT |
+| 62 | 0110 0010 | LD | RT, [Addr.] | Load indirect address into full word RT |
+| 63 | 0110 0011 | LD | RT, PC+N | Load direct Program Counter offset by N address into full word RT |
+| 64 | 0110 0100 | LD | RT, [PC+N] | Load indirect Program Counter offset by N address into full word RT |
+| 65 | 0110 0101 | LD | RT, _[R]_ | Load indexed mode register into full word RT |
 | 66 | 0110 0110 | ?? | | |
 | 67 | 0110 0111 | ?? | | |
-| 68 | 0110 1000 | ST | CX, #Imm. | Store full word of CX into immediate address |
-| 69 | 0110 1001 | ST | CX, Addr. | Store full word of CX into direct address |
-| 6A | 0110 1010 | ST | CX, [Addr.] | Store full word of CX into indirect address |
-| 6B | 0110 1011 | ST | CX, PC+N | Store full word of CX into direct Program Counter offset by N address |
-| 6C | 0110 1100 | ST | CX, [PC+N] | Store full word of CX into indirect Program Counter offset by N address |
-| 6D | 0110 1101 | ST | CX, _[R]_ | Store full word of CX into indexed mode register |
+| 68 | 0110 1000 | ?? | | |
+| 69 | 0110 1001 | ST | RT, Addr. | Store full word of RT into direct address |
+| 6A | 0110 1010 | ST | RT, [Addr.] | Store full word of RT into indirect address |
+| 6B | 0110 1011 | ST | RT, PC+N | Store full word of RT into direct Program Counter offset by N address |
+| 6C | 0110 1100 | ST | RT, [PC+N] | Store full word of RT into indirect Program Counter offset by N address |
+| 6D | 0110 1101 | ST | RT, _[R]_ | Store full word of RT into indexed mode register |
 | 6E | 0110 1110 | ?? | | |
 | 6F | 0110 1111 | ?? | | |
 | | | | | |
