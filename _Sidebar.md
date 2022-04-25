@@ -1,4 +1,5 @@
 **[Home](https://github.com/Nakazoto/CenturionComputer/wiki)**
+* [Discord Chat](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat)
 
 **[Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company)**
 
