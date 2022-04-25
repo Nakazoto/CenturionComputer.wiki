@@ -16,9 +16,12 @@ Multiwrie construction is essentially an early method of achieving essentially a
 
 This did however come with some drawbacks. The Multiwire boards are incredibly fragile. Any flexing can cause the internal enameled wire to snap, essentially severing a trace. Not only does this cause failures or erratic behavior, the fault is incredibly difficult to trace down and troubleshoot, especially so without a full-fledged schematic for the CPU6. 
 
-#Basic Layout
+# Basic Layout
+Basic layout information here.
 
-#Schematic
+# Schematic
+This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
 
-#Notable ICs
+# Notable ICs
+Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
 
