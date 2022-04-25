@@ -7,10 +7,10 @@
 * CPU6 Board
 * DSK/AUT and DSKII Boards
 * CMD Board
+* FFC Board
 * MEM Board
 * MUX Board
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
-* FFC Board
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
 * Front Panel
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
