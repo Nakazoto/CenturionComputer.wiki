@@ -2,9 +2,9 @@
 
 The microcode is a 56 bit mainly horizontal microcode controlled by AM2909 and AM2911 sequencers. Vertical aspects of the microcode are:
 
-* constants are stored in the same field as the direct inputs to the sequencers;
-* The B Register Select field is used as inputs to an addressable latch, and possibly another input.
-* Control signals are encoded
+* Constants are stored in the same field as the direct inputs to the sequencers;
+* The B Register Select field is used as inputs to an addressable latch, and possibly another input;
+* Control signals are encoded (technically vertical microcode as it needs further decoding).
 
 ## Microcode word format
 
@@ -97,7 +97,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 0       |                    | Possibly enable on C11/12 'LS173 tristate ffs
 | 1       | Read Register      | Read the contents of the ISA register from D14 'LS374
 | 2       | Read Address High  | Read high byte of bus address before page lookup
-| 3       | 
+| 3       |                    | Possibly delayed bus reset (confirm pin connections on D4 'LS174)
 | 4       | Unused
 | 5       | Unused
 | 6       | Unused
