@@ -10,9 +10,16 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | DX | DH | DL |
 | EX | EH | EL |
 | SP |  |  | Stack Pointer |
-| Extra? | | | Don't use? |
+| Extra? | | | Don't use? Flags/Context ?|
 | PC |  |  | Program Counter |
 
+# Contexts
+
+Each register and the flags appears to exist in 16 contexts and these contexts are mapped between 0x0000 and 0x00FF 16 bytes per context starting with context 0 and working upwards. The registers are stored in the memory in the order given above. Writing to the memory of another context updates the registers for that context. Writing to the memory for your own context appears to change the register value except for PC and the unknown extra register. Possibly PC is cached/reloaded on a context switch.
+
+The processor starts in context 0. Context 15 is used by what appears to be a syscall instruction, context 6 is used by the MUX interrupt test, context 1 is used programatically during MMU testing.
+
+Interrupts (or at least the one sample we have) are processed by a hardware triggered context switch, the execution of code in the new context, and then an 0x0A instruction.
 
 # Instructions
 | Hex | Binary | Code | Address | Notes |
