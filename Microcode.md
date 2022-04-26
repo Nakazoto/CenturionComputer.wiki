@@ -24,8 +24,8 @@ Bit 55 is MSB.
 | 28    | L3        |         |  Sequencer push or pop  (PUP)         |         |
 | 30-29 | L3        |         |  Sequencer 0-3 mux select (inverted)  |         |
 | 31    | L3        |         |  Sequencer 4-7 mux select S0 (inverted) | Confirm K6 pin 3 to L9 pin 10 |
-| 32    | H3        |         |  Sequencer 4-7 mux select S1/1          | Confirm J6 pin 5 from K5 pin 15. Combines with bit 54          |
-| 33    | H3        |         |  Case control                           | Confirm J13/K13 enable pins from H5 pin 16                     |
+| 32    | H3        | H5 pin 19 |  Sequencer 4-7 mux select S1/1          | Confirm J6 pin 5 from H5 pin 19. Combines with bit 54          |
+| 33    | H3        | H5 pin 16 |  Case control                           | Confirm J13/K13 enable pins from H5 pin 16                     |
 | 36-34 | H3        |         |  AM2901 I210 inputs                     |                                                                |
 | 39-37 | H3        |         |  AM2901 I543 inputs                     | Confirm AM2901 pins 26, 28, 27 respectively from H5 pins 15, 5 and 2 |
 | 42-40 | F3        |         |  AM2901 I876 inputs                     |        |
