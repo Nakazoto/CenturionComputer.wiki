@@ -34,9 +34,9 @@ Bit 55 is MSB.
 | 50-48 | K3        |         |  AM2901 A Register Select bit 3-1       | Confirm K5 pins 19 and 6 to AM2901 pins 3 and 1 |
 | 51    | K3        |         |  Shift/Carry input to AM2901 mux S0     |         |
 | 52    | K3        |         |  Shift/Carry input to AM2901 mux S1     | Confirm K5 pin 12 to F6 pin 2 |
-| 53    | K3        |         |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12 |
-| 54    | K3        |         |  Sequencer 4-7 mux select S1/2          | Combines with bit 32 |
-| 55    | K3        |         |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12 |
+| 53    | K3        | K5 pin 15 |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12. Check from K5 pin 15 |
+| 54    | K3        |           |  Sequencer 4-7 mux select S1/2          | Combines with bit 32 |
+| 55    | K3        | K5 pin 2  |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12. Check from K5 pin 2 |
 
 ### Decoder enable lines
 
