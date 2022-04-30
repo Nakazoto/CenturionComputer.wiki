@@ -52,8 +52,20 @@ HN = High Nibble; LN = Low Nibble
 
 | HB_HN | HB_LN | MB_HN | MB_LN | LB_HN | LB_LN | Note |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 0 | Op (0-F) |  |  |  |  | Control Instructions |
-| 1 | Op (0-F) | Displacement | Displacement |  |  | Branch Instructions |
+| 0 | Op (0-F) |  |  |  |  | Control Operations |
+||||||||
+| 1 | Op (0-F) | Displacement | Displacement |  |  | Branch Operations |
+||||||||
+| 2 | Op (0-7) | Source Reg. |  |  |  | Single Register Explicit Byte Operation |
+| 2 | Op (8-F) |  |  |  |  | Single Register Implicit Byte Operation |
+| 3 | Op (0-7) | Source Reg. |  |  |  | Single Register Explicit Word Operation |
+| 3 | Op (8-F) |  |  |  |  | Single Register Implicit Word Operation |
+||||||||
+| 4 | Op (0-7) | Source Reg. | Dest. Reg. |  |  | Double Register Explicit Byte Operation |
+| 4 | Op (8-F) |  |  |  |  | Double Register Implicit Byte Operation |
+| 5 | Op (0-7) | Source Reg. | Dest. Reg. |  |  | Double Register Explicit Word Operation |
+| 5 | Op (8-F) |  |  |  |  | Double Register Implicit Word Operation |
+||||||||
 
 
 
