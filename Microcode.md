@@ -74,13 +74,13 @@ Bit 55 is MSB.
 | 4       |
 | 5       |
 | 6       | Load Work AR Low?  | Enables load on the low word of the work AR 'LS669s (consistent with microcode) |
-| 7       | ?                  | DFF 2 preset for E15 'LS74
+| 7       | Load Data Register | 
 
 **E6 74LS138**
 | Address | Function           | Notes |
 |---------|--------------------|-------|
 | 0       | 
-| 1       | Load MDR           | Load data register ('LS377 at C9)
+| 1       | Load MXR           | Load data register used for Page Table Entry and loading into MWR/MAR ('LS377 at C9)
 | 2       | Load RIR           | Load register index ('LS377 at C13)
 | 3       |
 | 4       | Load PTBR          | Load PT Base. Used with address lines for PT entry address
@@ -105,7 +105,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 8       |                    | 
 | 9       | 
 | 10      |                    | Possibly AM2907 !OE
-| 11      |                    | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
+| 11      | Read Int Level     | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
 | 12      |
 | 13      | Constant           | Constant from microcode word (inverted)
 | 14      | 
