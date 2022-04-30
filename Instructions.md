@@ -44,6 +44,16 @@ Instructions are constructed a nibble at a time, like a Build a Bear. The high n
 | 0xF | B register store word operations |
 
 # Building an instruction
+Instructions can be either 1-byte, 2-byte or 3-byte depending on the type of instruction. This is a layout of how to build an instruction based on each individual nibble.
+
+HB = High Byte; MB = Mid Byte; LB = Low Byte
+
+HN = High Nibble; LN = Low Nibble
+
+| HB_HN | HB_LN | MB_HN | MB_LN | LB_HN | LB_LN | Note |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 0 | Op (0-F) |  |  |  |  | Control Instructions |
+| 1 | Op (0-F) | Displacement | Displacement |  |  | Branch Instructions |
 
 
 
