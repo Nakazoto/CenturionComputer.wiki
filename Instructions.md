@@ -2,16 +2,16 @@
 This is a list of the available registers, OpCodes / Instructions, and what they mean. These were all reverse engineered by just looking at existing code and recognizing patterns. As such, this list may be incomplete or full of errors. Any resemblance to the mnemonics or syntax used by other processors, such as the 8086, is simply because we borrowed existing syntax where it seemed fit. The processor itself shares no design or architecture with any other documented existing processors we're aware of. It is based upon the CPU4 and CPU5 earlier Warrex designs, and apparently the CD 200 before that, but we have no documentation for those either.
 
 # Registers
-| Full Word | High Byte | Low Byte | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| AX | AH | AL |
-| BX | BH | BL |
-| RT | RH | RL | Return Register |
-| DX | DH | DL |
-| EX | EH | EL |
-| SP |  |  | Stack Pointer |
-| Extra? | | | Don't use? Flags/Context ?|
-| PC |  |  | Program Counter |
+| Name | Full Word | High Byte | Low Byte | Usage | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| A | AW | AH | AL | Primary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
+| B | BW | BH | BL | Secondary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
+| X | XW |  |  | Primary Index | Can only do word operations (Not true for CPU6?) |
+| Y | YW | YH | YL | Secondary Index or Working Register | Index registers or working storage registers |
+| Z | ZW | ZH | ZL | Secondary Index or Working Register | Index registers or working storage registers |
+| S | SW | SH | SL | Stack Register | Global among all interrupt levels and used to maintain stack during subroutine exits and entries |
+| C |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
+| P |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt subroutine |
 
 # Contexts
 
