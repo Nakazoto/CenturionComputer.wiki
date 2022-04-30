@@ -86,7 +86,7 @@ Bit 55 is MSB.
 | 4       | Load PTBR          | Load PT Base. Used with address lines for PT entry address
 | 5       | Load MAR           | Load Memory Address Register (outer 'LS669s) from work address register (inner 'LS669s)
 | 6       | Load Seq AR        | Load the sequencer AR. Likely only on the AM2909s
-| 7       |
+| 7       | Load CC?           | Load CC based on CONST field in microcode?
 
 **D2 74S139 (half) and D3 74S138**
 
