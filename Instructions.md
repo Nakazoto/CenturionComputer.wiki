@@ -11,7 +11,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 | Z | ZW | ZH | ZL | Secondary Index or Working Register | Index registers or working storage registers |
 | S | SW | SH | SL | Stack Register | Global among all interrupt levels and used to maintain stack during subroutine exits and entries |
 | C |  |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
-| P |  |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt subroutine |
+| P |  |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt |
 
 # Contexts
 
