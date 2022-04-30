@@ -1,4 +1,20 @@
 # History
+
+The original system with the architecture was designed and built at Computer Development Inc. between 1968 and 1970 by Richard Pasternak. Pasternak had previously designed several other minicomputers including the Varian 520I and Micro Systems model 800/810. This appears to have been part of a contract with Eldorado Electrodata Inc. Deliveries began in August 1970. Shortly after the release of the CD-200 system Pasternak became a vice president of Eldorado Electrodata and the machine from that point onwards only appears to have been marketed and produced by Eldorado. Leigh Brite, the director of engineering at Eldorado also describes himself as having been involved in the design.
+
+The original processor was three boards that attached to a backplane bus with all the slots identical (unusual for the period). The bus is asynchronous to allow for different memory types and has a single address space for memory and I/O devices. 
+
+Unlike many vendors Eldorado actively marketed and sold hardware and boards to OEM vendors rather than only selling or leasing complete bundled systems as most minicomputer businesses did.
+
+On Dec 2nd 1975, somewhere after Eldorado's fall from grace after serious problems with their calculator line, the minicomputer division was sold to Anderson Jacobson, a business that started in acoustic couplers and modems and had extended to many other peripherals some of which seem to be the same as Eldorado and Warrex sold. From somewhat earlier in 1975 Anderson advertised a turnkey accounting minicomputer that looks remarkably similar to the EE/Warrex machines.
+
+Anderson Jacobson in turn sold the minicomputer rights to IPC and then on to Computer Development Inc. Whether that was the rights returning to Richard Pasternak is unknown.
+
+The relationship between CDI, Eldorado and Warrex (Centurion) remains a bit of a mystery.
+
+Warrex rebranded as Centurion and in turn were purchased by EDS.
+
+# CPU
 There were several different revisions of hardware used by Centurion throughout the years. 
 
 CPU:
