@@ -88,7 +88,7 @@ Bit 55 is MSB.
 | 6       | Load Seq AR        | Load the sequencer AR. Likely only on the AM2909s
 | 7       |
 
-**D2 74LS139 (half) and D3 74LS138**
+**D2 74S139 (half) and D3 74S138**
 
 Note that these addresses get decoded before storage in the pipeline register and may be clocked earlier in the machine cycle.
 
