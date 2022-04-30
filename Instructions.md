@@ -21,7 +21,35 @@ The processor starts in context 0. Context 15 is used by what appears to be a sy
 
 Interrupts (or at least the one sample we have) are processed by a hardware triggered context switch, the execution of code in the new context, and then an 0x0A instruction.
 
-# Instructions
+# Instruction Organization
+Instructions are constructed a nibble at a time, like a Build a Bear. The high nibble of the high byte determines what kind of operation is being executed. It should be noted that the lowest bit of the high nibble determines whether we are doing a byte operation or a word operation (excluding Control, Branch, X register and Jump operations). For example, 0x8 is 1000 in binary and is a byte operation. 0x9 is 1001 in binary and is a word operation. Both operation load the A register, but the low bit being either "0" or "1" is what determines whether we are loading a byte or word.
+
+| High nibble | Operation type|
+| ------------- | ------------- |
+| 0x0 | Control instructions |
+| 0x1 | Conditional branch instructions |
+| 0x2 | Single Register byte operations |
+| 0x3 | Single register word operations |
+| 0x4 | Double register byte operations |
+| 0x5 | Double register word operations |
+| 0x6 | X register memory reference operations |
+| 0x7 | Jump operations |
+| 0x8 | A register load byte operations |
+| 0x9 | A register load word operations |
+| 0xA | A register store byte operations |
+| 0xB | A register store word operations |
+| 0xC | B register load byte operations |
+| 0xD | B register load word operations |
+| 0xE | B register store byte operations |
+| 0xF | B register store word operations |
+
+# Building an instruction
+
+
+
+# Full Instruction List
+This is a full list of instructions in order of hexadecimal value. This is not the most effective way of looking up an instruction and is only included for completeness.
+
 | Hex | Binary | Code | Address | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 00 | 0000 0000 | HLT | | Halts the CPU |
