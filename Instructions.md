@@ -255,121 +255,121 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 8E | 1000 1110 | LDAL | [C] |  | Load byte from memory address stored in C into AL register |
 | 8F | 1000 1111 | LDAL | [P] |  | Load byte from memory address stored in P into AL register |
 | | | | | | |
-| 90 | 1001 0000 | LD | #Literal | #Literal | Load immediate address into full word of AX register |
-| 91 | 1001 0001 | LD | AX | Addr. | Load direct address into full word of AX register |
-| 92 | 1001 0010 | LD | AX | [Addr.] | Load indirect address into full word of AX register |
-| 93 | 1001 0011 | LD | AX | PC+N | Load direct Program Counter offset by N address into full word of AX register |
-| 94 | 1001 0100 | LD | AX | [PC+N] | Load indirect Program Counter offset by N address into full word of AX register |
-| 95 | 1001 0101 | LD | AX | _[R]_ | Load indexed register into full word of AX register |
+| 90 | 1001 0000 | LDAW | #Literal | #Literal | Load literal address into full word of AW register |
+| 91 | 1001 0001 | LDAW | Direct | Direct | Load direct address into full word of AW register |
+| 92 | 1001 0010 | LDAW | [Indirect] | [Indirect] | Load indirect address into full word of AW register |
+| 93 | 1001 0011 | LDAW | PC+N | | Load direct Program Counter offset by N address into full word of AW register |
+| 94 | 1001 0100 | LDAW | [PC+N] | | Load indirect Program Counter offset by N address into full word of AW register |
+| 95 | 1001 0101 | LDAW | _W, Mod. | Offset | Load indexed register into full word of AW register |
 | 96 | 1001 0110 | ?? | | | |
 | 97 | 1001 0111 | ?? | | | |
-| 98 | 1001 1000 | LD | AX | [AX] | Load word from memory address stored in AX into AX register |
-| 99 | 1001 1001 | LD | AX | [BX] | Load word from memory address stored in BX into AX register |
-| 9A | 1001 1010 | LD | AX | [RT] | Load word from memory address stored in RT into AX register |
-| 9B | 1001 1011 | LD | AX | [DX] | Load word from memory address stored in DX into AX register |
-| 9C | 1001 1100 | LD | AX | [EX] | Load word from memory address stored in EX into AX register |
-| 9D | 1001 1101 | LD | AX | [SP] | Load word from memory address stored in SP into AX register |
-| 9E | 1001 1110 | ?? | | | |
-| 9F | 1001 1111 | ?? | | | |
+| 98 | 1001 1000 | LDAW | [AW] |  | Load word from memory address stored in AW into AW register |
+| 99 | 1001 1001 | LDAW | [BW] |  | Load word from memory address stored in BW into AW register |
+| 9A | 1001 1010 | LDAW | [XW] |  | Load word from memory address stored in XW into AW register |
+| 9B | 1001 1011 | LDAW | [YW] |  | Load word from memory address stored in YW into AW register |
+| 9C | 1001 1100 | LDAW | [ZW] |  | Load word from memory address stored in ZW into AW register |
+| 9D | 1001 1101 | LDAW | [S] | | Load word from memory address stored in S into AW register |
+| 9E | 1001 1110 | LDAW | [C] | | Load word from memory address stored in C into AW register |
+| 9F | 1001 1111 | LDAW | [P] | | Load word from memory address stored in P into AW register |
 | | | | | | |
-| A0 | 1010 0000 | ?? | | | |
-| A1 | 1010 0001 | ST | AL | Addr. | Store byte of AL register into direct address |
-| A2 | 1010 0010 | ST | AL | [Addr.] | Store byte of AL register into indirect address |
-| A3 | 1010 0011 | ST | AL | PC+N | Store byte of AL register into direct Program Counter offset by N address |
-| A4 | 1010 0100 | ST | AL | [PC+N] | Store byte of AL register into indirect Program Counter offset by N address |
-| A5 | 1010 0101 | ST | AL | _[R]_ | Store byte of AL register into indexed register |
+| A0 | 1010 0000 | STAL? |#Literal | #Literal | Store byte of AL register into literal address (Not possible?) |
+| A1 | 1010 0001 | STAL | Direct | Direct | Store byte of AL register into direct address |
+| A2 | 1010 0010 | STAL | [Indirect] | [Indirect] | Store byte of AL register into indirect address |
+| A3 | 1010 0011 | STAL | PC+N | | Store byte of AL register into direct Program Counter offset by N address |
+| A4 | 1010 0100 | STAL | [PC+N] | | Store byte of AL register into indirect Program Counter offset by N address |
+| A5 | 1010 0101 | STAL | _W, Mod. | Offset | Store byte of AL register into indexed register |
 | A6 | 1010 0110 | ?? | | | |
 | A7 | 1010 0111 | ?? | | | |
-| A8 | 1010 1000 | ST | AL | [AX] | Store byte from AL register to memory address stored in AX |
-| A9 | 1010 1001 | ST | AL | [BX] | Store byte from AL register to memory address stored in BX |
-| AA | 1010 1010 | ST | AL | [RT] | Store byte from AL register to memory address stored in RT |
-| AB | 1010 1011 | ST | AL | [DX] | Store byte from AL register to memory address stored in DX |
-| AC | 1010 1100 | ST | AL | [EX] | Store byte from AL register to memory address stored in EX |
-| AD | 1010 1101 | ST | AL | [SP] | Store byte from AL register to memory address stored in SP |
-| AE | 1010 1110 | ?? | | | |
-| AF | 1010 1111 | ?? | | | |
+| A8 | 1010 1000 | STAL | [AW] | | Store byte from AW register to memory address stored in AW |
+| A9 | 1010 1001 | STAL | [BW] | | Store byte from AW register to memory address stored in BW |
+| AA | 1010 1010 | STAL | [XW] | | Store byte from AW register to memory address stored in XW |
+| AB | 1010 1011 | STAL | [YW] | | Store byte from AW register to memory address stored in YW |
+| AC | 1010 1100 | STAL | [ZW] | | Store byte from AW register to memory address stored in ZW |
+| AD | 1010 1101 | STAL | [S] | | Store byte from AW register to memory address stored in S |
+| AE | 1010 1110 | STAL | [C] | | Store byte from AW register to memory address stored in C |
+| AF | 1010 1111 | STAL | [P] | | Store byte from AW register to memory address stored in P |
 | | | | | | |
-| B0 | 1011 0000 | ?? | | | |
-| B1 | 1011 0001 | ST | AX | Addr. | Store AX register into direct address |
-| B2 | 1011 0010 | ST | AX | [Addr.] | Store AX register into indirect address |
-| B3 | 1011 0011 | ST | AX | PC+N | Store AX register into direct Program Counter offset by N address |
-| B4 | 1011 0100 | ST | AX | [PC+N] | Store AX register into indirect Program Counter offset by N address |
-| B5 | 1011 0101 | ST | AX | _[R]_ | Store AX register into indexed register |
+| B0 | 1011 0000 | STAW? |#Literal | #Literal | Store word of AW register into literal address (Not possible?) |
+| B1 | 1011 0001 | STAW | Direct | Direct | Store word of AW register into direct address |
+| B2 | 1011 0010 | STAW | [Indirect] | [Indirect] | Store word of AW register into indirect address |
+| B3 | 1011 0011 | STAW | PC+N | | Store word of AW register into direct Program Counter offset by N address |
+| B4 | 1011 0100 | STAW | [PC+N] | | Store word of AW register into indirect Program Counter offset by N address |
+| B5 | 1011 0101 | STAW | _W, Mod. | Offset | Store word of AW register into indexed register |
 | B6 | 1011 0110 | ?? | | | |
 | B7 | 1011 0111 | ?? | | | |
-| B8 | 1011 1000 | ST | AX | [AX] | Store word from AX register to memory address stored in AX |
-| B9 | 1011 1001 | ST | AX | [BX] | Store word from AX register to memory address stored in BX |
-| BA | 1011 1010 | ST | AX | [RT] | Store word from AX register to memory address stored in RT |
-| BB | 1011 1011 | ST | AX | [DX] | Store word from AX register to memory address stored in DX |
-| BC | 1011 1100 | ST | AX | [EX] | Store word from AX register to memory address stored in EX |
-| BD | 1011 1101 | ST | AX | [SP] | Store word from AX register to memory address stored in SP |
-| BE | 1011 1110 | ?? | | | |
-| BF | 1011 1111 | ?? | | | |
+| B8 | 1011 1000 | STAW | [AW] | | Store word from AW register to memory address stored in AW |
+| B9 | 1011 1001 | STAW | [BW] | | Store word from AW register to memory address stored in BW |
+| BA | 1011 1010 | STAW | [XW] | | Store word from AW register to memory address stored in XW |
+| BB | 1011 1011 | STAW | [YW] | | Store word from AW register to memory address stored in YW |
+| BC | 1011 1100 | STAW | [ZW] | | Store word from AW register to memory address stored in ZW |
+| BD | 1011 1101 | STAW | [S] | | Store word from AW register to memory address stored in S |
+| BE | 1011 1110 | STAW | [C] | | Store word from AW register to memory address stored in C |
+| BF | 1011 1111 | STAW | [P] | | Store word from AW register to memory address stored in P |
 | | | | | | |
-| C0 | 1100 0000 | LD | BL | #Imm. | Load immediate address into byte of BL register |
-| C1 | 1100 0001 | LD | BL | Addr. | Load direct address into byte of BL register |
-| C2 | 1100 0010 | LD | BL | [Addr.] | Load indirect address into byte of BL register |
-| C3 | 1100 0011 | LD | BL | PC+N | Load direct Program Counter offset by N address into byte of BL register |
-| C4 | 1100 0100 | LD | BL | [PC+N] | Load indirect Program Counter offset by N address into byte of BL register |
-| C5 | 1100 0101 | LD | BL | _[R]_| Load indexed register into byte of BL register |
+| C0 | 1100 0000 | LDBL | #Literal | #Literal | Load literal address into byte of BL register |
+| C1 | 1100 0001 | LDBL | Direct | Direct | Load direct address into byte of BL register |
+| C2 | 1100 0010 | LDBL | [Indirect] | [Indirect] | Load indirect address into byte of BL register |
+| C3 | 1100 0011 | LDBL | PC+N |  | Load direct Program Counter offset by N address into byte of BL register |
+| C4 | 1100 0100 | LDBL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of BL register |
+| C5 | 1100 0101 | LDBL | _W, Mod. | Offset | Load indexed register into byte of BL register |
 | C6 | 1100 0110 | ?? | | | |
 | C7 | 1100 0111 | ?? | | | |
-| C8 | 1100 1000 | LD | BL | [AX] | Load byte from memory address stored in AX into BL register |
-| C9 | 1100 1001 | LD | BL | [BX] | Load byte from memory address stored in BX into BL register |
-| CA | 1100 1010 | LD | BL | [RT] | Load byte from memory address stored in RT into BL register |
-| CB | 1100 1011 | LD | BL | [DX] | Load byte from memory address stored in DX into BL register |
-| CC | 1100 1100 | LD | BL | [EX] | Load byte from memory address stored in EX into BL register |
-| CD | 1100 1101 | LD | BL | [SP] | Load byte from memory address stored in SP into BL register |
-| CE | 1100 1110 | ?? | | | |
-| CF | 1100 1111 | ?? | | | |
+| C8 | 1100 1000 | LDBL | [AW] |  | Load byte from memory address stored in AW into BL register |
+| C9 | 1100 1001 | LDBL | [BW] |  | Load byte from memory address stored in BW into BL register |
+| CA | 1100 1010 | LDBL | [XW] |  | Load byte from memory address stored in XW into BL register |
+| CB | 1100 1011 | LDBL | [YW] |  | Load byte from memory address stored in YW into BL register |
+| CC | 1100 1100 | LDBL | [ZW] |  | Load byte from memory address stored in ZW into BL register |
+| CD | 1100 1101 | LDBL | [S] |  | Load byte from memory address stored in S into BL register |
+| CE | 1100 1110 | LDBL | [C] |  | Load byte from memory address stored in C into BL register |
+| CF | 1100 1111 | LDBL | [P] |  | Load byte from memory address stored in P into BL register |
 | | | | | | |
-| D0 | 1101 0000 | LD | BX | #Imm. | Load immediate address into full word of BX register |
-| D1 | 1101 0001 | LD | BX | Addr. | Load direct address into full word of BX register |
-| D2 | 1101 0010 | LD | BX | [Addr.] | Load indirect address into full word of BX register |
-| D3 | 1101 0011 | LD | BX | PC+N | Load direct Program Counter offset by N address into full word of BX register |
-| D4 | 1101 0100 | LD | BX | [PC+N] | Load indirect Program Counter offset by N address into full word of BX register |
-| D5 | 1101 0101 | LD | BX | _[R]_ | Load indexed register into full word of AX register |
+| D0 | 1101 0000 | LDBW | #Literal | #Literal | Load literal address into full word of BW register |
+| D1 | 1101 0001 | LDBW | Direct | Direct | Load direct address into full word of BW register |
+| D2 | 1101 0010 | LDBW | [Indirect] | [Indirect] | Load indirect address into full word of BW register |
+| D3 | 1101 0011 | LDBW | PC+N | | Load direct Program Counter offset by N address into full word of BW register |
+| D4 | 1101 0100 | LDBW | [PC+N] | | Load indirect Program Counter offset by N address into full word of BW register |
+| D5 | 1101 0101 | LDBW | _W, Mod. | Offset | Load indexed register into full word of BW register |
 | D6 | 1101 0110 | ?? | | | |
 | D7 | 1101 0111 | ?? | | | |
-| D8 | 1101 1000 | LD | BX | [AX] | Load word from memory address stored in AX into BX register |
-| D9 | 1101 1001 | LD | BX | [BX] | Load word from memory address stored in BX into BX register |
-| DA | 1101 1010 | LD | BX | [RT] | Load word from memory address stored in RT into BX register |
-| DB | 1101 1011 | LD | BX | [DX] | Load word from memory address stored in DX into BX register |
-| DC | 1101 1100 | LD | BX | [EX] | Load word from memory address stored in EX into BX register |
-| DD | 1101 1101 | LD | BX | [SP] | Load word from memory address stored in SP into BX register |
-| DE | 1101 1110 | ?? | | | |
-| DF | 1101 1111 | ?? | | | |
+| D8 | 1101 1000 | LDBW | [AW] |  | Load word from memory address stored in AW into BW register |
+| D9 | 1101 1001 | LDBW | [BW] |  | Load word from memory address stored in BW into BW register |
+| DA | 1101 1010 | LDBW | [XW] |  | Load word from memory address stored in XW into BW register |
+| DB | 1101 1011 | LDBW | [YW] |  | Load word from memory address stored in YW into BW register |
+| DC | 1101 1100 | LDBW | [ZW] |  | Load word from memory address stored in ZW into BW register |
+| DD | 1101 1101 | LDBW | [S] | | Load word from memory address stored in S into BW register |
+| DE | 1101 1110 | LDBW | [C] | | Load word from memory address stored in C into BW register |
+| DF | 1101 1111 | LDBW | [P] | | Load word from memory address stored in P into BW register |
 | | | | | | |
-| E0 | 1110 0000 | ?? | | | |
-| E1 | 1110 0001 | ST | BL | Addr. | Store byte of BL register into direct address |
-| E2 | 1110 0010 | ST | BL | [Addr.] | Store byte of BL register into indirect address |
-| E3 | 1110 0011 | ST | BL | PC+N | Store byte of BL register into direct Program Counter offset by N address |
-| E4 | 1110 0100 | ST | BL | [PC+N] | Store byte of BL register into indirect Program Counter offset by N address |
-| E5 | 1110 0101 | ST | BL | _[R]_ | Store byte of BL register into indexed register |
+| E0 | 1110 0000 | STBL? |#Literal | #Literal | Store byte of BL register into literal address (Not possible?) |
+| E1 | 1110 0001 | STBL | Direct | Direct | Store byte of BL register into direct address |
+| E2 | 1110 0010 | STBL | [Indirect] | [Indirect] | Store byte of BL register into indirect address |
+| E3 | 1110 0011 | STBL | PC+N | | Store byte of BL register into direct Program Counter offset by N address |
+| E4 | 1110 0100 | STBL | [PC+N] | | Store byte of BL register into indirect Program Counter offset by N address |
+| E5 | 1110 0101 | STBL | _W, Mod. | Offset | Store byte of BL register into indexed register |
 | E6 | 1110 0110 | ?? | | | |
 | E7 | 1110 0111 | ?? | | | |
-| E8 | 1110 1000 | ST | BL | [AX] | Store byte from BL register to memory address stored in AX |
-| E9 | 1110 1001 | ST | BL | [BX] | Store byte from BL register to memory address stored in BX |
-| EA | 1110 1010 | ST | BL | [RT] | Store byte from BL register to memory address stored in RT |
-| EB | 1110 1011 | ST | BL | [DX] | Store byte from BL register to memory address stored in DX |
-| EC | 1110 1100 | ST | BL | [EX] | Store byte from BL register to memory address stored in EX |
-| ED | 1110 1101 | ST | BL | [SP] | Store byte from BL register to memory address stored in SP |
-| EE | 1110 1110 | ?? | | | |
-| EF | 1110 1111 | ?? | | | |
+| E8 | 1110 1000 | STBL | [AW] | | Store byte from BL register to memory address stored in AW |
+| E9 | 1110 1001 | STBL | [BW] | | Store byte from BL register to memory address stored in BW |
+| EA | 1110 1010 | STBL | [XW] | | Store byte from BL register to memory address stored in XW |
+| EB | 1110 1011 | STBL | [YW] | | Store byte from BL register to memory address stored in YW |
+| EC | 1110 1100 | STBL | [ZW] | | Store byte from BL register to memory address stored in ZW |
+| ED | 1110 1101 | STBL | [S] | | Store byte from BL register to memory address stored in S |
+| EE | 1110 1110 | STBL | [C] | | Store byte from BL register to memory address stored in C |
+| EF | 1110 1111 | STBL | [P] | | Store byte from BL register to memory address stored in P |
 | | | | | | |
-| F0 | 1111 0000 | ?? | | | |
-| F1 | 1111 0001 | ST | BX | Addr. | Store BX register into direct address |
-| F2 | 1111 0010 | ST | BX | [Addr.] | Store BX register into indirect address |
-| F3 | 1111 0011 | ST | BX | PC+N | Store BX register into direct Program Counter offset by N address |
-| F4 | 1111 0100 | ST | BX | [PC+N] | Store BX register into indirect Program Counter offset by N address |
-| F5 | 1111 0101 | ST | BX | _[R]_ | Store BX register into indexed register |
+| F0 | 1111 0000 | STBW ? |#Literal | #Literal | Store word of BW register into literal address (Not possible?) |
+| F1 | 1111 0001 | STBW | Direct | Direct | Store word of BW register into direct address |
+| F2 | 1111 0010 | STBW | [Indirect] | [Indirect] | Store word of BW register into indirect address |
+| F3 | 1111 0011 | STBW | PC+N | | Store word of BW register into direct Program Counter offset by N address |
+| F4 | 1111 0100 | STBW | [PC+N] | | Store word of BW register into indirect Program Counter offset by N address |
+| F5 | 1111 0101 | STBW | _W, Mod. | Offset | Store word of BW register into indexed register |
 | F6 | 1111 0110 | ?? | | | |
 | F7 | 1111 0111 | ?? | | | |
-| F8 | 1111 1000 | ST | BX | [AX] | Store word from BX register to memory address stored in AX |
-| F9 | 1111 1001 | ST | BX | [BX] | Store word from BX register to memory address stored in BX |
-| FA | 1111 1010 | ST | BX | [RT] | Store word from BX register to memory address stored in RT |
-| FB | 1111 1011 | ST | BX | [DX] | Store word from BX register to memory address stored in DX |
-| FC | 1111 1100 | ST | BX | [EX] | Store word from BX register to memory address stored in EX |
-| FD | 1111 1101 | ST | BX | [SP] | Store word from BX register to memory address stored in SP |
-| FE | 1111 1110 | ?? | | | |
-| FF | 1111 1111 | ?? | | | |
+| F8 | 1111 1000 | STBW | [AW] | | Store word from BW register to memory address stored in AW |
+| F9 | 1111 1001 | STBW | [BW] | | Store word from BW register to memory address stored in BW |
+| FA | 1111 1010 | STBW | [XW] | | Store word from BW register to memory address stored in XW |
+| FB | 1111 1011 | STBW | [YW] | | Store word from BW register to memory address stored in YW |
+| FC | 1111 1100 | STBW | [ZW] | | Store word from BW register to memory address stored in ZW |
+| FD | 1111 1101 | STBW | [S] | | Store word from BW register to memory address stored in S |
+| FE | 1111 1110 | STBW | [C] | | Store word from BW register to memory address stored in C |
+| FF | 1111 1111 | STBW | [P] | | Store word from BW register to memory address stored in P |
