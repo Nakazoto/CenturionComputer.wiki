@@ -204,20 +204,20 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 5E | 0101 1110 | XAZW | | | Transfer word of implicit AL into ZL |
 | 5F | 0101 1111 | XASW | | | Transfer word of implicit AL into SL |
 | | | | | | |
-| 60 | 0110 0000 | LD | RT | #Imm. | Load immediate address into full word RT |
-| 61 | 0110 0001 | LD | RT | Addr. | Load direct address into full word RT |
-| 62 | 0110 0010 | LD | RT | [Addr.] | Load indirect address into full word RT |
-| 63 | 0110 0011 | LD | RT | PC+N | Load direct Program Counter offset by N address into full word RT |
-| 64 | 0110 0100 | LD | RT | [PC+N] | Load indirect Program Counter offset by N address into full word RT |
-| 65 | 0110 0101 | LD | RT | _[R]_ | Load indexed mode register into full word RT |
+| 60 | 0110 0000 | LDXW | #Literal | #Literal | Load immediate address into full word RT |
+| 61 | 0110 0001 | LDXW | Direct | Direct | Load direct address into full word RT |
+| 62 | 0110 0010 | LDXW | [Indirect] | [Indirect] | Load indirect address into full word RT |
+| 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word RT |
+| 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word RT |
+| 65 | 0110 0101 | LDXW | _W, Mod. | Offset | Load indexed mode register into full word RT |
 | 66 | 0110 0110 | ?? | | | |
 | 67 | 0110 0111 | ?? | | | |
-| 68 | 0110 1000 | ?? | | | |
-| 69 | 0110 1001 | ST | RT | Addr. | Store full word of RT into direct address |
-| 6A | 0110 1010 | ST | RT | [Addr.] | Store full word of RT into indirect address |
-| 6B | 0110 1011 | ST | RT | PC+N | Store full word of RT into direct Program Counter offset by N address |
-| 6C | 0110 1100 | ST | RT | [PC+N] | Store full word of RT into indirect Program Counter offset by N address |
-| 6D | 0110 1101 | ST | RT | _[R]_ | Store full word of RT into indexed mode register |
+| 68 | 0110 1000 | STXW | ?? | | |
+| 69 | 0110 1001 | STXW | ?? | | Store full word of RT into direct address |
+| 6A | 0110 1010 | STXW | ?? | | Store full word of RT into indirect address |
+| 6B | 0110 1011 | STXW | ?? | | Store full word of RT into direct Program Counter offset by N address |
+| 6C | 0110 1100 | STXW | ?? | | Store full word of RT into indirect Program Counter offset by N address |
+| 6D | 0110 1101 | STXW | ?? | | Store full word of RT into indexed mode register |
 | 6E | 0110 1110 | ?? | | | |
 | 6F | 0110 1111 | ?? | | | |
 | | | | | | |
