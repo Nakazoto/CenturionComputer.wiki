@@ -6,10 +6,14 @@ There are eight registers available, though care should be taken with some regis
 
 Each register is addressed by its nibble. For word operations, use the Leftmost nibble. For byte operations, the nibble corresponds to the high byte or low byte.
 
-Ex.: AW = 0, AH = 0, AL = 1
+Ex.: 
+
+AW = 0, AH = 0, AL = 1
+
+BW = 2, BH = 2, BL = 3
 
 | Name | Byte | Full Word | High Byte | Low Byte | Usage | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | A | 01 | AW | AH | AL | Primary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
 | B | 23 | BW | BH | BL | Secondary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
 | X | 45 | XW |  |  | Primary Index | Can only do word operations (Not true for CPU6?) |
