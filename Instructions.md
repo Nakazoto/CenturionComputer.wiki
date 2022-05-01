@@ -52,7 +52,7 @@ HB = High Byte; MB = Mid Byte; LB = Low Byte
 
 HN = High Nibble; LN = Low Nibble
 
-| HB_HN | HB_LN | MB_HN | MB_LN | LB_HN | LB_LN | Note |
+| HB_HN &nbsp; | HB_LN &nbsp; | MB_HN | MB_LN | LB_HN | LB_LN | Note |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 0 | Op (0-F) |  |  |  |  | Control Operations |
 ||||||||
