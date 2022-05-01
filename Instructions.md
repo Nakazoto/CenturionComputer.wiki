@@ -43,8 +43,10 @@ Instructions are constructed a nibble at a time, like a Build a Bear. The high n
 | 0xE | B register store byte operations |
 | 0xF | B register store word operations |
 
-# Building an instruction
-Instructions can be either 1-byte, 2-byte or 3-byte depending on the type of instruction. This is a layout of how to build an instruction based on each individual nibble.
+# Addressing Modes
+Instructions can be either 1-byte, 2-byte or 3-byte depending on the type of instruction. The second or third byte (if present) are related to addressing, or directing the instruction as to which location in memory to act upon. Addressing can be either implicit or explicit. Implicit means that no addressing is specified, and that specific instruction operates on only one specific location. Explicit means the programmer must state which location they will perform the operation on.
+
+In the chart below, the addressing mode and what is expected at each nibble of each operation is shown.
 
 HB = High Byte; MB = Mid Byte; LB = Low Byte
 
@@ -70,11 +72,28 @@ HN = High Nibble; LN = Low Nibble
 | Op (6-F) | 0 | Literal | Literal | Literal | Literal | Literal Memory Address Word Operation |
 | Op (6-F) | 1 | Direct | Direct | Direct | Direct | Direct Memory Address Operation |
 | Op (6-F) | 2 | Indirect | Indirect | Indirect | Indirect | Indirect Memory Address Operation |
-| Op (6-F) | 3 | Displacement | Displacement |  |  | Relative to Current Location Memory Address Operation |
-| Op (6-F) | 4 | Displacement | Displacement |  |  | Indirect Relative to Current Location Memory Address Operation |
-| Op (6-F) | 5 | Register | Modifier | Displacement | Displacement | Indexed Addressing (Modifier Table Below) |
+| Op (6-F) | 3 | Displace | Displace |  |  | Relative to Current Location Memory Address Operation |
+| Op (6-F) | 4 | Displace | Displace |  |  | Indirect Relative to Current Location Memory Address Operation |
+| Op (6-F) | 5 | Register | Modifier | Displace | Displace | Indexed Addressing (Modifier Table Below) |
 | Op (6-F) | 8-F |  |  |  |   | Implicit Indexing (8 - F => A - P Reg.) |
 
+| Modifier | Note |
+| ------------- | ------------- |
+| 0 | Index |
+| 1 | Index; Index returned, incremented by ^ |
+| 2 | Decrement and Index |
+|  |  |
+| 4 | Index indirect |
+| 5 | Index indirect; Index returned, incremented by ^ |
+| 6 | Decrement and index indirect |
+|  |  |
+| 8 | Index with displacement |
+| 9 | Index with displacement; Index returned, incremented by ^ |
+| A | Decrement and index with displacement |
+|  |  |
+| C | Index with displacement indirect |
+| D | Index with displacement indirect, Index returned, incremented by ^ |
+| E | Decrement and index with displacement indirect |
 
 # Full Instruction List
 This is a full list of instructions in order of hexadecimal value. This is not the most effective way of looking up an instruction and is only included for completeness.
