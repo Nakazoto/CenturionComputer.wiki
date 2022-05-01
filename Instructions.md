@@ -221,41 +221,41 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 6E | 0110 1110 | ?? | | | |
 | 6F | 0110 1111 | ?? | | | |
 | | | | | | |
-| 70 | 0111 0000 | JUMP | #D | | Jump to immediate address|
-| 71 | 0111 0001 | JUMP | A | | Jump to direct address |
-| 72 | 0111 0010 | JUMP | [A] | | Jump to indirect address |
-| 73 | 0111 0011 | JUMP | PC+N | | Jump to direct Program Counter offset by N address |
-| 74 | 0111 0100 | JUMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
-| 75 | 0111 0101 | JUMP | _[R]_ | | Jump to indexed mode register |
+| 70 | 0111 0000 | JMP | #Literal | #Literal | Jump to literal address (Not possible?) |
+| 71 | 0111 0001 | JMP | Direct  | Direct  | Jump to direct address |
+| 72 | 0111 0010 | JMP | [Indirect] | [Indirect] | Jump to indirect address |
+| 73 | 0111 0011 | JMP | PC+N | | Jump to direct Program Counter offset by N address |
+| 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
+| 75 | 0111 0101 | JMP | _W, Mod. | Offset | Jump to indexed mode register |
 | 76 | 0111 0110 | SYSCALL | | | Call interrupt level 15 |
 | 77 | 0111 0111 | ?? | | | |
-| 78 | 0111 1000 | CALL | #D | | Call immediate address |
-| 79 | 0111 1001 | CALL | A | | Call direct address |
-| 7A | 0111 1010 | CALL | [A] | | Call indirect address |
-| 7B | 0111 1011 | CALL | PC+N | | Call direct Program Counter offset by N address |
-| 7C | 0111 1100 | CALL | [PC+N] | | Call indirect Program Counter offset by N address |
-| 7D | 0111 1101 | CALL | _[R]_ | | Call indexed mode register |
+| 78 | 0111 1000 | JSR | #Literal | #Literal | Jump to subroutine at literal address (Not possible?) |
+| 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
+| 7A | 0111 1010 | JSR | [Indirect] | [Indirect] | Jump to subroutine at indirect address |
+| 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
+| 7C | 0111 1100 | JSR | [PC+N] | | Jump to subroutine at indirect Program Counter offset by N address |
+| 7D | 0111 1101 | JSR | _W, Mod. | Offset | Jump to subroutine at indexed mode register |
 | 7E | 0111 1110 | ?? | | | Memory banking? |
 | 7F | 0111 1111 | ?? | | | Memory banking? |
 | | | | | | |
-| 80 | 1000 0000 | LD | AL | #Imm. | Load immediate address into byte of AL register |
-| 81 | 1000 0001 | LD | AL | Addr. | Load direct address into byte of AL register |
-| 82 | 1000 0010 | LD | AL | [Addr.] | Load indirect address into byte of AL register |
-| 83 | 1000 0011 | LD | AL | PC+N | Load direct Program Counter offset by N address into byte of AL register |
-| 84 | 1000 0100 | LD | AL | [PC+N] | Load indirect Program Counter offset by N address into byte of AL register |
-| 85 | 1000 0101 | LD | AL | _[R]_ | Load indexed register into byte of AL register |
+| 80 | 1000 0000 | LDAL | #Literal | #Literal | Load literal address into byte of AL register |
+| 81 | 1000 0001 | LDAL | Direct | Direct | Load direct address into byte of AL register |
+| 82 | 1000 0010 | LDAL | [Indirect] | [Indirect] | Load indirect address into byte of AL register |
+| 83 | 1000 0011 | LDAL | PC+N |  | Load direct Program Counter offset by N address into byte of AL register |
+| 84 | 1000 0100 | LDAL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of AL register |
+| 85 | 1000 0101 | LDAL | _W, Mod. | Offset | Load indexed register into byte of AL register |
 | 86 | 1000 0110 | ?? | | | |
 | 87 | 1000 0111 | ?? | | | |
-| 88 | 1000 1000 | LD | AL | [AX] | Load byte from memory address stored in AX into AL register |
-| 89 | 1000 1001 | LD | AL | [BX] | Load byte from memory address stored in BX into AL register |
-| 8A | 1000 1010 | LD | AL | [RT] | Load byte from memory address stored in RT into AL register |
-| 8B | 1000 1011 | LD | AL | [DX] | Load byte from memory address stored in DX into AL register |
-| 8C | 1000 1100 | LD | AL | [EX] | Load byte from memory address stored in EX into AL register |
-| 8D | 1000 1101 | LD | AL | [SP] | Load byte from memory address stored in SP into AL register |
-| 8E | 1000 1110 | ?? | | | |
-| 8F | 1000 1111 | ?? | | | |
+| 88 | 1000 1000 | LDAL | [AW] |  | Load byte from memory address stored in AW into AL register |
+| 89 | 1000 1001 | LDAL | [BW] |  | Load byte from memory address stored in BW into AL register |
+| 8A | 1000 1010 | LDAL | [XW] |  | Load byte from memory address stored in XW into AL register |
+| 8B | 1000 1011 | LDAL | [YW] |  | Load byte from memory address stored in YW into AL register |
+| 8C | 1000 1100 | LDAL | [ZW] |  | Load byte from memory address stored in ZW into AL register |
+| 8D | 1000 1101 | LDAL | [S] |  | Load byte from memory address stored in S into AL register |
+| 8E | 1000 1110 | LDAL | [C] |  | Load byte from memory address stored in C into AL register |
+| 8F | 1000 1111 | LDAL | [P] |  | Load byte from memory address stored in P into AL register |
 | | | | | | |
-| 90 | 1001 0000 | LD | AX | #Imm. | Load immediate address into full word of AX register |
+| 90 | 1001 0000 | LD | #Literal | #Literal | Load immediate address into full word of AX register |
 | 91 | 1001 0001 | LD | AX | Addr. | Load direct address into full word of AX register |
 | 92 | 1001 0010 | LD | AX | [Addr.] | Load indirect address into full word of AX register |
 | 93 | 1001 0011 | LD | AX | PC+N | Load direct Program Counter offset by N address into full word of AX register |
