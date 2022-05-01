@@ -66,7 +66,14 @@ HN = High Nibble; LN = Low Nibble
 | 5 | Op (0-7) | Source Reg. | Dest. Reg. |  |  | Double Register Explicit Word Operation |
 | 5 | Op (8-F) |  |  |  |  | Double Register Implicit Word Operation |
 ||||||||
-
+| Op (6-F) | 0 | Literal | Literal |  |  | Literal Memory Address Byte Operation |
+| Op (6-F) | 0 | Literal | Literal | Literal | Literal | Literal Memory Address Word Operation |
+| Op (6-F) | 1 | Direct | Direct | Direct | Direct | Direct Memory Address Operation |
+| Op (6-F) | 2 | Indirect | Indirect | Indirect | Indirect | Indirect Memory Address Operation |
+| Op (6-F) | 3 | Displacement | Displacement |  |  | Relative to Current Location Memory Address Operation |
+| Op (6-F) | 4 | Displacement | Displacement |  |  | Indirect Relative to Current Location Memory Address Operation |
+| Op (6-F) | 5 | Register | Modifier | Displacement | Displacement | Indexed Addressing (Modifier Table Below) |
+| Op (6-F) | 8-F |  |  |  |   | Implicit Indexing (8 - F => A - P Reg.) |
 
 
 # Full Instruction List
