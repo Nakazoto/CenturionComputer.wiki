@@ -10,4 +10,4 @@ This is a collection of all the ROMs that have been pulled from the computer and
 | CPU6 | K3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU-AM27S191-L5) |
 | CPU6 | L3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU-AM27S191-L6) |
 | CPU6 | M3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU-AM27S191-L7) |
-| CPU6 | M3 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/ROMs/CPU-6309) |
+| CPU6 | B13 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/ROMs/CPU-6309) |
