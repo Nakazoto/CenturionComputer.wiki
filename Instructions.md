@@ -100,7 +100,7 @@ This is a full list of instructions in order of hexadecimal value. Depending on 
 
 Note: Despite saying "completeness" in the previous sentence, this list is very much so incomplete and a constant work in progress. If something seems incredibly strange or broken, it most likely is.
 
-| Hex | Binary | Code | Address Byte | Address Byte | Notes |
+| Hex | Binary | OpCode Byte | Address Byte | Address Byte | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 00 | 0000 0000 | HLT | | | Halts the CPU |
 | 01 | 0000 0001 | NOP | | | No Operation |
