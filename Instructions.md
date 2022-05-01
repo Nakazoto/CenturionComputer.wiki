@@ -98,6 +98,8 @@ HN = High Nibble; LN = Low Nibble
 # Full Instruction List
 This is a full list of instructions in order of hexadecimal value. Depending on the operation, this may not be the most effective way of looking up an instruction but is included for completeness.
 
+Note: Despite saying "completeness" in the previous sentence, this list is very much so incomplete and a constant work in progress. If something seems incredibly strange or broken, it most likely is.
+
 | Hex | Binary | Code | Address Byte | Address Byte | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 00 | 0000 0000 | HLT | | | Halts the CPU |
@@ -134,39 +136,39 @@ This is a full list of instructions in order of hexadecimal value. Depending on 
 | 1E | 0001 1110 | BTM? | | | Branch on TTY Mark (Changed for CPU6?) |
 | 1F | 0001 1111 | BEP? | | | Branch on Even Parity (Changed for CPU6?) |
 | | | | | | |
-| 20 | 0010 0000 | INC | _L/H | | Increment byte of explicit register |
-| 21 | 0010 0001 | DEC | _L/H | | Decrement byte of explicit register |
-| 22 | 0010 0010 | CLR | _L/H | | Clear byte of explicit register (22 32 = CPU ID) |
-| 23 | 0010 0011 | NOT | _L/H | | Invert byte of explicit register |
-| 24 | 0010 0100 | LSL | _L/H | | Shift byte of explicit register left |
-| 25 | 0010 0101 | LSR | _L/H | | Shift byte of explicit register right |
-| 26 | 0010 0110 | RRC | _L/H | | Rotate byte of explicit register right (wraps through carry) |
-| 27 | 0010 0111 | RLC | _L/H | | Rotate byte of explicit register left (wraps through carry) |
-| 28 | 0010 1000 | INC | AL | | Increment byte of implicit AL register |
-| 29 | 0010 1001 | DEC | AL | | Decrement byte of implicit AL register |
-| 2A | 0010 1010 | CLR | AL | | Clear byte of implicit AL register |
-| 2B | 0010 1011 | NOT | AL | | Invert byte of implicit AL register |
-| 2C | 0010 1100 | LSL | AL | | Shift byte of implicit AL register left |
-| 2D | 0010 1101 | LSR | AL | | Shift byte of implicit AL register right (may be ASR)|
-| 2E | 0010 1110 | ?? |  | | Memory mapping? |
-| 2F | 0010 1111 | ?? |  | | DMA? |
+| 20 | 0010 0000 | INR | _H/L | | Increment byte of explicit register |
+| 21 | 0010 0001 | DCR | _H/L | | Decrement byte of explicit register |
+| 22 | 0010 0010 | CLR | _H/L | | Clear byte of explicit register (22 32 = CPU ID) |
+| 23 | 0010 0011 | IVR | _H/L | | Invert byte of explicit register |
+| 24 | 0010 0100 | SRR | _H/L | | Shift byte of explicit register right |
+| 25 | 0010 0101 | SLR | _H/L | | Shift byte of explicit register left |
+| 26 | 0010 0110 | RRR | _H/L | | Rotate byte of explicit register right (wraps through carry) |
+| 27 | 0010 0111 | RLR | _H/L | | Rotate byte of explicit register left (wraps through carry) |
+| 28 | 0010 1000 | INAL | | | Increment byte of implicit AL register |
+| 29 | 0010 1001 | DCAL | | | Decrement byte of implicit AL register |
+| 2A | 0010 1010 | CLAL | | | Clear byte of implicit AL register |
+| 2B | 0010 1011 | IVAL | | | Invert byte of implicit AL register |
+| 2C | 0010 1100 | SRAL | | | Shift byte of implicit AL register left |
+| 2D | 0010 1101 | SLAL | | | Shift byte of implicit AL register right |
+| 2E | 0010 1110 | ?? | | | Memory mapping? |
+| 2F | 0010 1111 | ?? | | | DMA? |
 | | | | | | |
-| 30 | 0011 0000 | INC | _X | | Increment full word of explicit register |
-| 31 | 0011 0001 | DEC | _X | | Decrement full word of explicit register |
-| 32 | 0011 0010 | CLR | _X | | Clear full word of explicit register |
-| 33 | 0011 0011 | NOT | _X | | Invert full word of explicit register |
-| 34 | 0011 0100 | LSL | _X | | Shift full word of explicit register left |
-| 35 | 0011 0101 | LSR | _X | | Shift full word of explicit register right |
-| 36 | 0011 0110 | RRC | _X | | Rotate full word of explicit register right |
-| 37 | 0011 0111 | RLC | _X | | Rotate full word of explicit register left |
-| 38 | 0011 1000 | INC | AX | | Increment full word of implicit AX register |
-| 39 | 0011 1001 | DEC | AX | | Decrement full word of implicit AX register |
-| 3A | 0011 1010 | CLR | AX | | Clear full word of implicit AX register |
-| 3B | 0011 1011 | NOT | AX | | Invert full word of implicit AX register |
-| 3C | 0011 1100 | LSL | AX | | Shift full word of implicit AX register left |
-| 3D | 0011 1101 | LSR | AX | | Shift full word of implicit AX register right |
-| 3E | 0011 1110 | INC | RT | | Increment full word of implicit RT register |
-| 3F | 0011 1111 | XXX | RT | | Decrement full word of implicit RT register |
+| 30 | 0011 0000 | INR | _W | | Increment word of explicit register |
+| 31 | 0011 0001 | DCR | _W | | Decrement word of explicit register |
+| 32 | 0011 0010 | CLR | _W | | Clear word of explicit register (22 32 = CPU ID) |
+| 33 | 0011 0011 | IVR | _W | | Invert word of explicit register |
+| 34 | 0011 0100 | SRR | _W | | Shift word of explicit register right |
+| 35 | 0011 0101 | SLR | _W | | Shift word of explicit register left |
+| 36 | 0011 0110 | RRR | _W | | Rotate word of explicit register right (wraps through carry) |
+| 37 | 0011 0111 | RLR | _W | | Rotate word of explicit register left (wraps through carry) |
+| 38 | 0011 1000 | INAW | | | Increment word of implicit AW register |
+| 39 | 0011 1001 | DCAW | | | Decrement word of implicit AW register |
+| 3A | 0011 1010 | CLAW | | | Clear word of implicit AW register |
+| 3B | 0011 1011 | IVAW | | | Invert word of implicit AW register |
+| 3C | 0011 1100 | SRAW | | | Shift word of implicit AW register left |
+| 3D | 0011 1101 | SLAW | | | Shift word of implicit AW register right |
+| 3E | 0011 1110 | INX? | | | Increment word of implicit X register? Memory mapping? |
+| 3F | 0011 1111 | DCX? | | | Decrement word of implicit X register? DMA? |
 | | | | | | |
 | 40 | 0100 0000 | ADD | _L/H | _L/H | Add bytes of two explicit registers (left plus right stored in left) |
 | 41 | 0100 0001 | SUB | _L/H | _L/H | Subtract bytes of two explicit registers (left minus right stored in left) |
