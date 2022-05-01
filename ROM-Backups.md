@@ -1,6 +1,5 @@
 # ROM Backups
 This is a collection of all the ROMs that have been pulled from the computer and had their data backed up.
-Right click "Link" and "Save as" to download proper binary file.
 
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
