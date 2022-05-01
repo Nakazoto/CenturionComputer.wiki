@@ -167,42 +167,42 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 3B | 0011 1011 | IVAW | | | Invert word of implicit AW register |
 | 3C | 0011 1100 | SRAW | | | Shift word of implicit AW register left |
 | 3D | 0011 1101 | SLAW | | | Shift word of implicit AW register right |
-| 3E | 0011 1110 | INX? | | | Increment word of implicit X register? Memory mapping? |
-| 3F | 0011 1111 | DCX? | | | Decrement word of implicit X register? DMA? |
+| 3E | 0011 1110 | INX | | | Increment word of implicit X register |
+| 3F | 0011 1111 | DCX | | | Decrement word of implicit X register |
 | | | | | | |
-| 40 | 0100 0000 | ADD | _L/H | _L/H | Add bytes of two explicit registers (left plus right stored in left) |
-| 41 | 0100 0001 | SUB | _L/H | _L/H | Subtract bytes of two explicit registers (left minus right stored in left) |
-| 42 | 0100 0010 | AND | _L/H | _L/H | AND bytes of two explicit registers (left AND right stored in left) |
-| 43 | 0100 0011 | OR | _L/H | _L/H | OR bytes of two explicit registers (left OR right stored in left) |
-| 44 | 0100 0100 | XOR | _L/H | _L/H | XOR bytes of two explicit registers (left XOR right stored in left) |
-| 45 | 0100 0101 | MOV | _L/H | _L/H | Copy byte of one explicit register into other explicit register (right into left) |
+| 40 | 0100 0000 | ADD | _H/L | _H/L | Add bytes of two explicit registers (left plus right stored in left) |
+| 41 | 0100 0001 | SUB | _H/L | _H/L | Subtract bytes of two explicit registers (left minus right stored in left) |
+| 42 | 0100 0010 | AND | _H/L | _H/L | AND bytes of two explicit registers (left AND right stored in left) |
+| 43 | 0100 0011 | ORI | _H/L | _H/L | OR bytes of two explicit registers (left OR right stored in left) |
+| 44 | 0100 0100 | ORE | _H/L | _H/L | XOR bytes of two explicit registers (left XOR right stored in left) |
+| 45 | 0100 0101 | XFR | _H/L | _H/L | Copy byte of one explicit register into other explicit register (right into left) |
 | 46 | 0100 0110 | ?? | | | |
 | 47 | 0100 0111 | ?? | | | Execute micro code? |
-| 48 | 0100 1000 | ADD | BL | AL | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
-| 49 | 0100 1001 | SUB | BL | AL | Subtract bytes of implicit AL and BL (AL minus BL stored in BL) |
-| 4A | 0100 1010 | AND | BL | AL | AND bytes of implicit AL and BL (AL AND BL stored in BL) |
-| 4B | 0100 1011 | OR | BL | AL | OR bytes of implicit AL and BL (AL OR BL stored in BL)|
-| 4C | 0100 1100 | XOR | BL | AL | XOR bytes of two implicit registers (AL XOR BL stored in BL) |
-| 4D | 0100 1101 | MOV | BL | AL | Copy byte of one implicit register into other explicit register (AL into BL) |
-| 4E | 0100 1110 | ?? | | | |
-| 4F | 0100 1111 | ?? | | | |
+| 48 | 0100 1000 | AABL | | | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
+| 49 | 0100 1001 | SABL | | | Subtract bytes of implicit AL and BL (AL minus BL stored in BL) |
+| 4A | 0100 1010 | NABL | | | AND bytes of implicit AL and BL (AL AND BL stored in BL) |
+| 4B | 0100 1011 | XAXL | | | Transfer byte of implicit AL into XL |
+| 4C | 0100 1100 | XAYL | | | Transfer byte of implicit AL into YL |
+| 4D | 0100 1101 | XABL | | | Transfer byte of implicit AL into BL |
+| 4E | 0100 1110 | XAZL | | | Transfer byte of implicit AL into ZL |
+| 4F | 0100 1111 | XASL | | | Transfer byte of implicit AL into SL |
 | | | | | | |
-| 50 | 0101 0000 | ADD | _X | _X | Add two explicit registers (left plus right stored in left) |
-| 51 | 0101 0001 | SUB | _X | _X | Subtract two explicit registers (left minus right stored in left) |
-| 52 | 0101 0010 | AND | _X | _X | AND two explicit registers (left AND right stored in left) |
-| 53 | 0101 0011 | OR | _X | _X | OR two explicit registers (left OR right stored in left) |
-| 54 | 0101 0100 | XOR | _X | _X | XOR two explicit registers (left XOR right stored in left) |
-| 55 | 0101 0101 | MOV | _X | _X | Copy one explicit register into other explicit register (right into left) |
+| 50 | 0101 0000 | ADD | _W | _W | Add word of two explicit registers (left plus right stored in left) |
+| 51 | 0101 0001 | SUB | _W | _W | Subtract word of two explicit registers (left minus right stored in left) |
+| 52 | 0101 0010 | AND | _W | _W | AND word of two explicit registers (left AND right stored in left) |
+| 53 | 0101 0011 | ORI | _W | _W | OR word of two explicit registers (left OR right stored in left) |
+| 54 | 0101 0100 | ORE | _W | _W | XOR word of two explicit registers (left XOR right stored in left) |
+| 55 | 0101 0101 | XFR | _W | _W | Copy word of one explicit register into other explicit register (right into left) |
 | 56 | 0101 0110 | ?? | | | |
-| 57 | 0101 0111 | ?? | | | |
-| 58 | 0101 1000 | ADD | BX | AX | Add implicit AX and BX (AX plus BX stored in BX) |
-| 59 | 0101 1001 | SUB | BX | AX | Subtract implicit AX and BX (AX minus BX stored in BX) |
-| 5A | 0101 1010 | AND | BX | AX | AND implicit AX and BX (AX AND BX stored in BX) |
-| 5B | 0101 1011 | MOV | RT | AX | Copy byte of one implicit register into other explicit register (AX into RT) |
-| 5C | 0101 1100 | MOV | DX | AX | Copy byte of one implicit register into other explicit register (AX into DX) |
-| 5D | 0101 1101 | MOV | BX | AX | Copy byte of one implicit register into other explicit register (AX into BX) |
-| 5E | 0101 1110 | MOV | EX | AX | Copy byte of one implicit register into other explicit register (AX into EX) |
-| 5F | 0101 1111 | MOV | SP | AX | Copy byte of one implicit register into other explicit register (AX into SP) |
+| 57 | 0101 0111 | ?? | | | Execute micro code? |
+| 58 | 0101 1000 | AABW | | | Add word of implicit AL and BL (AL plus BL stored in BL) |
+| 59 | 0101 1001 | SABW | | | Subtract word of implicit AL and BL (AL minus BL stored in BL) |
+| 5A | 0101 1010 | NABW | | | AND word of implicit AL and BL (AL AND BL stored in BL) |
+| 5B | 0101 1011 | XAXW | | | Transfer word of implicit AL into XL |
+| 5C | 0101 1100 | XAYW | | | Transfer word of implicit AL into YL |
+| 5D | 0101 1101 | XABW | | | Transfer word of implicit AL into BL |
+| 5E | 0101 1110 | XAZW | | | Transfer word of implicit AL into ZL |
+| 5F | 0101 1111 | XASW | | | Transfer word of implicit AL into SL |
 | | | | | | |
 | 60 | 0110 0000 | LD | RT | #Imm. | Load immediate address into full word RT |
 | 61 | 0110 0001 | LD | RT | Addr. | Load direct address into full word RT |
