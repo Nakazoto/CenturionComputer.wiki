@@ -2,16 +2,22 @@
 This is a list of the available registers, OpCodes / Instructions, and what they mean. These were all reverse engineered by just looking at existing code and recognizing patterns. As such, this list may be incomplete or full of errors. Any resemblance to the mnemonics or syntax used by other processors, such as the 8086, is simply because we borrowed existing syntax where it seemed fit. The processor itself shares no design or architecture with any other documented existing processors we're aware of. It is based upon the CPU4 and CPU5 earlier Warrex designs, and apparently the CD 200 before that, but we have no documentation for those either.
 
 # Registers
-| Name | Full Word | High Byte | Low Byte | Usage | Notes |
+There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. 
+
+Each register is addressed by its nibble. For word operations, use the Leftmost nibble. For byte operations, the nibble corresponds to the high byte or low byte.
+
+Ex.: AW = 0, AH = 0, AL = 1
+
+| Name | Byte | Full Word | High Byte | Low Byte | Usage | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| A | AW | AH | AL | Primary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
-| B | BW | BH | BL | Secondary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
-| X | XW |  |  | Primary Index | Can only do word operations (Not true for CPU6?) |
-| Y | YW | YH | YL | Secondary Index or Working Register | Index registers or working storage registers |
-| Z | ZW | ZH | ZL | Secondary Index or Working Register | Index registers or working storage registers |
-| S | SW | SH | SL | Stack Register | Global among all interrupt levels and used to maintain stack during subroutine exits and entries |
-| C |  |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
-| P |  |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt |
+| A | 01 | AW | AH | AL | Primary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
+| B | 23 | BW | BH | BL | Secondary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
+| X | 45 | XW |  |  | Primary Index | Can only do word operations (Not true for CPU6?) |
+| Y | 67 | YW | YH | YL | Secondary Index or Working Register | Index registers or working storage registers |
+| Z | 89 | ZW | ZH | ZL | Secondary Index or Working Register | Index registers or working storage registers |
+| S | AB | SW | SH | SL | Stack Register | Global among all interrupt levels and used to maintain stack during subroutine exits and entries |
+| C | CD |  |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
+| P | EF |  |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt |
 
 # Contexts
 
@@ -170,12 +176,12 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 3E | 0011 1110 | INX | | | Increment word of implicit X register |
 | 3F | 0011 1111 | DCX | | | Decrement word of implicit X register |
 | | | | | | |
-| 40 | 0100 0000 | ADD | _H/L | _H/L | Add bytes of two explicit registers (left plus right stored in left) |
-| 41 | 0100 0001 | SUB | _H/L | _H/L | Subtract bytes of two explicit registers (left minus right stored in left) |
-| 42 | 0100 0010 | AND | _H/L | _H/L | AND bytes of two explicit registers (left AND right stored in left) |
-| 43 | 0100 0011 | ORI | _H/L | _H/L | OR bytes of two explicit registers (left OR right stored in left) |
-| 44 | 0100 0100 | ORE | _H/L | _H/L | XOR bytes of two explicit registers (left XOR right stored in left) |
-| 45 | 0100 0101 | XFR | _H/L | _H/L | Copy byte of one explicit register into other explicit register (right into left) |
+| 40 | 0100 0000 | ADD | _H/L, _H/L | | Add bytes of two explicit registers (left plus right stored in left) |
+| 41 | 0100 0001 | SUB | _H/L, _H/L | | Subtract bytes of two explicit registers (left minus right stored in left) |
+| 42 | 0100 0010 | AND | _H/L, _H/L | | AND bytes of two explicit registers (left AND right stored in left) |
+| 43 | 0100 0011 | ORI | _H/L, _H/L | | OR bytes of two explicit registers (left OR right stored in left) |
+| 44 | 0100 0100 | ORE | _H/L, _H/L | | XOR bytes of two explicit registers (left XOR right stored in left) |
+| 45 | 0100 0101 | XFR | _H/L, _H/L | | Copy byte of one explicit register into other explicit register (right into left) |
 | 46 | 0100 0110 | ?? | | | |
 | 47 | 0100 0111 | ?? | | | Execute micro code? |
 | 48 | 0100 1000 | AABL | | | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
@@ -187,12 +193,12 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 4E | 0100 1110 | XAZL | | | Transfer byte of implicit AL into ZL |
 | 4F | 0100 1111 | XASL | | | Transfer byte of implicit AL into SL |
 | | | | | | |
-| 50 | 0101 0000 | ADD | _W | _W | Add word of two explicit registers (left plus right stored in left) |
-| 51 | 0101 0001 | SUB | _W | _W | Subtract word of two explicit registers (left minus right stored in left) |
-| 52 | 0101 0010 | AND | _W | _W | AND word of two explicit registers (left AND right stored in left) |
-| 53 | 0101 0011 | ORI | _W | _W | OR word of two explicit registers (left OR right stored in left) |
-| 54 | 0101 0100 | ORE | _W | _W | XOR word of two explicit registers (left XOR right stored in left) |
-| 55 | 0101 0101 | XFR | _W | _W | Copy word of one explicit register into other explicit register (right into left) |
+| 50 | 0101 0000 | ADD | _W, _W | | Add word of two explicit registers (left plus right stored in left) |
+| 51 | 0101 0001 | SUB | _W, _W | | Subtract word of two explicit registers (left minus right stored in left) |
+| 52 | 0101 0010 | AND | _W, _W | | AND word of two explicit registers (left AND right stored in left) |
+| 53 | 0101 0011 | ORI | _W, _W | | OR word of two explicit registers (left OR right stored in left) |
+| 54 | 0101 0100 | ORE | _W, _W | | XOR word of two explicit registers (left XOR right stored in left) |
+| 55 | 0101 0101 | XFR | _W, _W | | Copy word of one explicit register into other explicit register (right into left) |
 | 56 | 0101 0110 | ?? | | | |
 | 57 | 0101 0111 | ?? | | | Execute micro code? |
 | 58 | 0101 1000 | AABW | | | Add word of implicit AL and BL (AL plus BL stored in BL) |
