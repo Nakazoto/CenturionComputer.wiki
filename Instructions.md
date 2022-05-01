@@ -212,12 +212,12 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 65 | 0110 0101 | LDXW | _W, Mod. | Offset | Load indexed mode register into full word RT |
 | 66 | 0110 0110 | ?? | | | |
 | 67 | 0110 0111 | ?? | | | |
-| 68 | 0110 1000 | STXW | ?? | | |
-| 69 | 0110 1001 | STXW | ?? | | Store full word of RT into direct address |
-| 6A | 0110 1010 | STXW | ?? | | Store full word of RT into indirect address |
-| 6B | 0110 1011 | STXW | ?? | | Store full word of RT into direct Program Counter offset by N address |
-| 6C | 0110 1100 | STXW | ?? | | Store full word of RT into indirect Program Counter offset by N address |
-| 6D | 0110 1101 | STXW | ?? | | Store full word of RT into indexed mode register |
+| 68 | 0110 1000 | STXW? | #Literal | #Literal | Store word of XW register into literal address (Not possible?) |
+| 69 | 0110 1001 | STXW | Direct | Direct | Store word of XW register into direct address |
+| 6A | 0110 1010 | STXW | [Indirect] | [Indirect] | Store word of XW register into indirect address |
+| 6B | 0110 1011 | STXW | PC+N | | Store word of XW register into direct Program Counter offset by N address |
+| 6C | 0110 1100 | STXW | [PC+N] | | Store word of XW register into indirect Program Counter offset by N address |
+| 6D | 0110 1101 | STXW | _W, Mod. | Offset | Store word of XW register into indexed register |
 | 6E | 0110 1110 | ?? | | | |
 | 6F | 0110 1111 | ?? | | | |
 | | | | | | |
@@ -289,7 +289,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | AE | 1010 1110 | STAL | [C] | | Store byte from AW register to memory address stored in C |
 | AF | 1010 1111 | STAL | [P] | | Store byte from AW register to memory address stored in P |
 | | | | | | |
-| B0 | 1011 0000 | STAW? |#Literal | #Literal | Store word of AW register into literal address (Not possible?) |
+| B0 | 1011 0000 | STAW? | #Literal | #Literal | Store word of AW register into literal address (Not possible?) |
 | B1 | 1011 0001 | STAW | Direct | Direct | Store word of AW register into direct address |
 | B2 | 1011 0010 | STAW | [Indirect] | [Indirect] | Store word of AW register into indirect address |
 | B3 | 1011 0011 | STAW | PC+N | | Store word of AW register into direct Program Counter offset by N address |
