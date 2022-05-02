@@ -1,0 +1,1 @@
+Information here on how the memory is laid out.
