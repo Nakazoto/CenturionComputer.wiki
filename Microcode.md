@@ -96,8 +96,8 @@ Note that these addresses get decoded before storage in the pipeline register an
 |---------|--------------------|-------|
 | 0       |                    | Possibly enable on C11/12 'LS173 tristate ffs
 | 1       | Read Register      | Read the contents of the ISA register from D14 'LS374
-| 2       | Read Address High  | Read high byte of bus address before page lookup
-| 3       |                    | Possibly delayed bus reset (confirm pin connections on D4 'LS174)
+| 2       | Read Address High  | Read high byte of bus address before page lookup (real PC)
+| 3       |                    | Possibly Read low byte of bus address
 | 4       | Unused
 | 5       | Unused
 | 6       | Unused
