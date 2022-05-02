@@ -20,7 +20,9 @@ This did however come with some drawbacks. The Multiwire boards are incredibly f
 Basic layout information here.
 
 # Schematic
-This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
+This schematic was reverse engineered through the incredible effort of sjsoftware based solely on pictures and an uncanny level of intuition. Right click and open in a new tab or download for the full resolution version.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6schematic_0501.png)
 
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
