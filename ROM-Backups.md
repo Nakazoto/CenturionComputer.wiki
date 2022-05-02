@@ -2,7 +2,7 @@
 This is a collection of all the ROMs that have been pulled from the computer and had their data backed up.
 
 # CPU6
-The CPU6 contains 8 ROMs total that are all part of the microcode used to emulate the CPU4 Architecture.
+The CPU6 contains 8 ROMs in total that are all part of the microcode used to emulate the CPU4 Architecture.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/CPU6_ROM_Loc.jpg)
 
@@ -18,12 +18,33 @@ The CPU6 contains 8 ROMs total that are all part of the microcode used to emulat
 | CPU6 | B13 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU-6309.BIN) |
 
 # CMD
+The CMD board contains 11 ROMs in total that make up the microcode for interfacing with the [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive). 
+It should be noted that these ROM files look very suspect. It is highly likely that some or all of the ROM files are bad or corrupt in some way.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/CMD_ROM_Loc.jpg)
+
+| Board | Location | Usage | IC | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| CMD | A7 | Microcode | TBP18S030 | Link |
+| CMD | B2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L1) |
+| CMD | B3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L2) |
+| CMD | C2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L3) |
+| CMD | C3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L4) |
+| CMD | D2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L5) |
+| CMD | D3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L6) |
+| CMD | E2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L7) |
+| CMD | E3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L8) |
+| CMD | F12 | Microcode | 6309 | Link |
+| CMD | H15 | Microcode | TBP18S030 | Link |
+
+# FFC
+
 
 
 # DSK / AUT
-The only ROM on the DSK/AUT board is the MM1702 Ceramic EPROM in the center of the board that contains the bootstrap code for CPU4 systems.
+The only ROM on the DSK/AUT board is the MM1702 Ceramic EPROM in the center of the board that contains the bootstrap code for CPU4 systems. The DSK/AUT and DSKII board work in tandem to interface with the [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive).
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/DSK1_F.JPG)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/DSK_ROM_Loc.jpg)
 
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -39,3 +60,13 @@ The only ROM on the backplane is the TBP18S42 (or 6349) mask ROM that contains t
 | BPN | N/A | Bootstrap | TBP18S42 (6349) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/BPN-TBP18S42N) |
 
 # DIAG
+The DIAG board has four ROMs that hold the code for the diagnostic tests as well as the Test Operating System (TOS). ROM F1 contains all the standard tests that show through the hex displays as well as TOS. ROMs F2, F3 and F4 contain all the Auxiliary Tests (0D) that are run through the terminal.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/DIAG_ROM_Loc.jpg)
+
+| Board | Location | Usage | IC | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| DIAG | F1 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F1_Rev_1.0.BIN) |
+| DIAG | F2 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F2_Rev_1.0.BIN) |
+| DIAG | F3 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F3_Rev_1.0.BIN) |
+| DIAG | F4 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F4_1133CMD.BIN) |
