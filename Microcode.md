@@ -80,7 +80,7 @@ Bit 55 is MSB.
 | Address | Function           | Notes |
 |---------|--------------------|-------|
 | 0       | 
-| 1       | Load MXR           | Load data register used for Page Table Entry and loading into MWR/MAR ('LS377 at C9)
+| 1       | Load MXR           | Load data register used for updating lots of things ('LS377 at C9)
 | 2       | Load RIR           | Load register index ('LS377 at C13)
 | 3       |
 | 4       | Load PTBR          | Load PT Base. Used with address lines for PT entry address
