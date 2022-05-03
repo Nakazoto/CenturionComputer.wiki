@@ -26,3 +26,8 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | DIAG Board | F106 | Unblank hex displays |
 | | | |
 | PRT Board | F0E0 - F0EF | Printer Related |
+
+# Current Map
+This is our best estimation of the full memory map currently. This could be wildly incorrect and is most definitely missing a lot, but it's a solid start.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MemoryMap.png)
