@@ -29,5 +29,4 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 
 # Current Map
 This is our best estimation of the full memory map currently. This could be wildly incorrect and is most definitely missing a lot, but it's a solid start. Right click and open in a new tab or download for the full resolution version.
-
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MemoryMap.png)
