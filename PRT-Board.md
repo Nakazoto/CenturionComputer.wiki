@@ -1,9 +1,11 @@
 # Printer Board
 The Printer Board is a board designed to interface with multiple different printer interfaces. The board featured here is set up to interface with the Centronics 100 standard. However, through the use of several on board wire jumpers, the board could be modified to support different parallel or serial interfaces. Refer to the [Printer Peripheral](https://github.com/Nakazoto/CenturionComputer/wiki/Printer) page for more information on the printer this board is set up to interface with.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/PRT_F.JPG)
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/PRT_B.JPG)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/HiRes%20Photos/PRT_HiRes_Scan_Front.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/HiRes%20Photos/PRT_HiRes_Scan_Back.jpg)
 
 # Schematic
 This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
