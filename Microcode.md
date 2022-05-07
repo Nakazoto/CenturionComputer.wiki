@@ -48,10 +48,10 @@ Bit 55 is MSB.
 | 1       | A clock enable? | nor gate at E8 controlling E14 74LS74 pin 1  |
 | 2       | Load MSR        | enable on J9 74LS378 |
 | 3       |                 | nor gate at E8       |
-| 4       | no enables      | pin 3 on E7 is grounded  |
-| 5       | no enables      | pin 3 on E7 is grounded  |
-| 6       | no enables      | pin 3 on E7 is grounded  |
-| 7       | no enables      | pin 3 on E7 is grounded  |
+| 4       | unused          | pin 3 on E7 is grounded  |
+| 5       | unused          | pin 3 on E7 is grounded  |
+| 6       | unused          | pin 3 on E7 is grounded  |
+| 7       | unused          | pin 3 on E7 is grounded  |
 
 **H11 74LS138**
 | Address | Function           | Notes |
@@ -95,19 +95,19 @@ Note that these addresses get decoded before storage in the pipeline register an
 
 | Address | Function           | Notes |
 |---------|--------------------|-------|
-| 0       |                    | Possibly enable on C11/12 'LS173 tristate ffs
+| 0       | Read Swapped       | Possibly enable on C11/12 'LS173 tristate ffs
 | 1       | Read Register      | Read the contents of the ISA register from D14 'LS374
 | 2       | Read Address High  | Read high byte of bus address before page lookup (real PC)
-| 3       |                    | Possibly Read low byte of bus address
+| 3       | Read Address Low   | Possibly Read low byte of bus address
 | 4       | Unused
 | 5       | Unused
 | 6       | Unused
 | 7       | Unused
-| 8       |                    | 
-| 9       | 
-| 10      |                    | Possibly AM2907 !OE
-| 11      | Read Int Level     | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
-| 12      |
+| 8       | Read Page          | 
+| 9       | Read SW1           | Read sense switches and ??
+| 10      | Read Data Bus      | Possibly AM2907 !OE
+| 11      | Read Int Level?    | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
+| 12      | Read SW2           | Read sense switches and ??
 | 13      | Constant           | Constant from microcode word (inverted)
 | 14      | Unused
 | 15      | Unused
