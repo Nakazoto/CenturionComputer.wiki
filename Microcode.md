@@ -16,7 +16,7 @@ Bit 55 is MSB.
 | 6-4   | E3        |         |  E6 Decoder Input                    |          |
 | 7     | E3        |         |  K11 Decoder Input bit 0?            | From E5 pin 15 to K11 pin 1 to be confirmed                         |
 | 9-8   | J3        |         |  K11 Decoder Input bit 1-2?          | From J5 pins 16 and 19 to K11 pins 2 and 3 to be confirmed          |
-| 12-9  | J3        |         |  H11 Decoder Input                   | Pin 3 on decoder traced. Confirm pins 1 and 2 from J5 pins 6 and 9  |
+| 12-10 | J3        |         |  H11 Decoder Input                   | Pin 3 on decoder traced. Confirm pins 1 and 2 from J5 pins 6 and 9  |
 | 15-13 | J3        |         |  E7 Decoder Input                    | Pin 2 on decoder traced. Confirm pins 1 and 3 from J5 pins 15 and 2 |
 | 23-16 | M3        |         |  Low 8 bits of sequencer direct input, constant input to data bus (inverted) | D2/D3 address 13 enables constant |
 | 26-24 | L3        |         |  High 3 bits of sequencer direct input |        |
@@ -47,10 +47,10 @@ Bit 55 is MSB.
 | 1       | A clock enable? | nor gate at E8 controlling E14 74LS74 pin 1  |
 | 2       | Load MSR        | enable on J9 74LS378 |
 | 3       |                 | nor gate at E8       |
-| 4       |                 | Possibly ALU enable  |
-| 5       |
-| 6       |
-| 7       |
+| 4       | no enables      | pin 3 on E7 is grounded  |
+| 5       | no enables      | pin 3 on E7 is grounded  |
+| 6       | no enables      | pin 3 on E7 is grounded  |
+| 7       | no enables      | pin 3 on E7 is grounded  |
 
 **H11 74LS138**
 | Address | Function           | Notes |
@@ -108,5 +108,5 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 11      | Read Int Level     | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
 | 12      |
 | 13      | Constant           | Constant from microcode word (inverted)
-| 14      | 
-| 15      | 
+| 14      | Unused
+| 15      | Unused
