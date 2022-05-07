@@ -2,9 +2,11 @@
 
 The diagnostic board is a custom board built by Centurion technicians to make troubleshooting systems on site easier. It was designed to be compatible with CPU5 and CPU6 systems, as well as be capable of being expanded for future CPU7+ systems. However, the company went bankrupt before any further revisions could me made. As such, only one revision exists. The board documented here is serial number P02.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/DIAG_F.jpg)
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/DIAG_B.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/HiRes%20Photos/DIAG_HiRes_Scan_Front.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/HiRes%20Photos/DIAG_HiRes_Scan_Back.jpg)
 
 # Diagnostic Tests
 The Diagnostic Board features up to 16 tests, though we have only been able to confirm operation of 13 of these. The Diagnostic board features two hexadecimal LED displays to display the current test selected, error codes, or indicate a pass/fail condition. The four decimal points on the hexadecimal displays give information about the test.
