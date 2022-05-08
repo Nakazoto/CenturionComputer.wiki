@@ -103,11 +103,11 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 5       | Unused
 | 6       | Unused
 | 7       | Unused
-| 8       | Read Page          | 
-| 9       | Read SW1           | Read sense switches and ??
-| 10      | Read Data Bus      | Possibly AM2907 !OE
+| 8       | Read Page          | Read the page address (top 7 bits of paged address + card select line)
+| 9       | Read SW1           | Read sense switches (1-4?) and front panel (?) signals
+| 10      | Read Data Bus      | AM2907s
 | 11      | Read Int Level?    | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
-| 12      | Read SW2           | Read sense switches and ??
+| 12      | Read SW2           | Read sense switches (5-8?) and backplane signals
 | 13      | Constant           | Constant from microcode word (inverted)
 | 14      | Unused
 | 15      | Unused
