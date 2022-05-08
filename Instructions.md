@@ -4,7 +4,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 # Registers
 There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. 
 
-Each register is addressed by its nibble. For word operations, use the Leftmost nibble. For byte operations, the nibble corresponds to the high byte or low byte.
+Each register is addressed by its nibble. For word operations, use the Leftmost nibble (using the Rightmost nibble for register read operations will result in the low byte being repeated in the read). For byte operations, the nibble corresponds to the high byte or low byte.
 
 Ex.: 
 
@@ -27,7 +27,7 @@ BW = 2, BH = 2, BL = 3
 
 Each register and the flags appears to exist in 16 contexts and these contexts are mapped between 0x0000 and 0x00FF 16 bytes per context starting with context 0 and working upwards. The registers are stored in the memory in the order given above. Writing to the memory of another context updates the registers for that context. Writing to the memory for your own context appears to change the register value except for PC and the unknown extra register. Possibly PC is cached/reloaded on a context switch.
 
-The processor starts in context 0. Context 15 is used by what appears to be a syscall instruction, context 6 is used by the MUX interrupt test, context 1 is used programatically during MMU testing.
+The processor starts in context 0. Context 15 is used by what appears to be a syscall instruction, context 6 is used by the MUX interrupt test, context 1 is used programmatically during MMU testing.
 
 Interrupts (or at least the one sample we have) are processed by a hardware triggered context switch, the execution of code in the new context, and then an 0x0A instruction.
 
@@ -146,14 +146,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 1E | 0001 1110 | BTM? | | | Branch on TTY Mark (Changed for CPU6?) |
 | 1F | 0001 1111 | BEP? | | | Branch on Even Parity (Changed for CPU6?) |
 | | | | | | |
-| 20 | 0010 0000 | INR | _H/L | | Increment byte of explicit register |
-| 21 | 0010 0001 | DCR | _H/L | | Decrement byte of explicit register |
-| 22 | 0010 0010 | CLR | _H/L | | Clear byte of explicit register (22 32 = CPU ID) |
-| 23 | 0010 0011 | IVR | _H/L | | Invert byte of explicit register |
-| 24 | 0010 0100 | SRR | _H/L | | Shift byte of explicit register right |
-| 25 | 0010 0101 | SLR | _H/L | | Shift byte of explicit register left |
-| 26 | 0010 0110 | RRR | _H/L | | Rotate byte of explicit register right (wraps through carry) |
-| 27 | 0010 0111 | RLR | _H/L | | Rotate byte of explicit register left (wraps through carry) |
+| 20 | 0010 0000 | INR | Byte Register in high nibble, unsigned constant in low nibble | | Increment byte of explicit register by 1 + constant |
+| 21 | 0010 0001 | DCR | Byte Register in high nibble, unsigned constant in low nibble | | Decrement byte of explicit register by 1 + constant |
+| 22 | 0010 0010 | CLR | Byte Register in high nibble, unsigned constant in low nibble | | Clear byte of explicit register to constant |
+| 23 | 0010 0011 | IVR | Byte Register in high nibble, unsigned constant in low nibble | | Invert byte of explicit register, constant 1 is negate |
+| 24 | 0010 0100 | SRR | Byte Register in high nibble, unsigned constant in low nibble | | Arithmetic Shift byte of explicit register right by 1 + constant |
+| 25 | 0010 0101 | SLR | Byte Register in high nibble, unsigned constant in low nibble | | Shift byte of explicit register left by 1 + constant |
+| 26 | 0010 0110 | RRR | Byte Register in high nibble, unsigned constant in low nibble | | Rotate byte of explicit register right by 1 + constant (wraps through carry) |
+| 27 | 0010 0111 | RLR | Byte Register in high nibble, unsigned constant in low nibble | | Rotate byte of explicit register left by 1 + constant (wraps through carry) |
 | 28 | 0010 1000 | INAL | | | Increment byte of implicit AL register |
 | 29 | 0010 1001 | DCAL | | | Decrement byte of implicit AL register |
 | 2A | 0010 1010 | CLAL | | | Clear byte of implicit AL register |
@@ -163,14 +163,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 2E | 0010 1110 | ?? | | | Memory mapping? |
 | 2F | 0010 1111 | ?? | | | DMA? |
 | | | | | | |
-| 30 | 0011 0000 | INR | _W | | Increment word of explicit register |
-| 31 | 0011 0001 | DCR | _W | | Decrement word of explicit register |
-| 32 | 0011 0010 | CLR | _W | | Clear word of explicit register (22 32 = CPU ID) |
-| 33 | 0011 0011 | IVR | _W | | Invert word of explicit register |
-| 34 | 0011 0100 | SRR | _W | | Shift word of explicit register right |
-| 35 | 0011 0101 | SLR | _W | | Shift word of explicit register left |
-| 36 | 0011 0110 | RRR | _W | | Rotate word of explicit register right (wraps through carry) |
-| 37 | 0011 0111 | RLR | _W | | Rotate word of explicit register left (wraps through carry) |
+| 30 | 0011 0000 | INR | Word Register in high nibble, unsigned constant in low nibble | | Increment word of explicit register by 1 + constant |
+| 31 | 0011 0001 | DCR | Word Register in high nibble, unsigned constant in low nibble| | Decrement word of explicit register by 1 + constant |
+| 32 | 0011 0010 | CLR | Word Register in high nibble, unsigned constant in low nibble| | Clear word of explicit register to constant |
+| 33 | 0011 0011 | IVR | Word Register in high nibble, unsigned constant in low nibble| | Invert word of explicit register, constant 1 is negate |
+| 34 | 0011 0100 | SRR | Word Register in high nibble, unsigned constant in low nibble| | Arithmetic Shift word of explicit register right by 1 + constant |
+| 35 | 0011 0101 | SLR | Word Register in high nibble, unsigned constant in low nibble| | Shift word of explicit register left by 1 + constant |
+| 36 | 0011 0110 | RRR | Word Register in high nibble, unsigned constant in low nibble| | Rotate word of explicit register right (wraps through carry) by 1 + constant |
+| 37 | 0011 0111 | RLR | Word Register in high nibble, unsigned constant in low nibble| | Rotate word of explicit register left (wraps through carry) by 1 + constant |
 | 38 | 0011 1000 | INAW | | | Increment word of implicit AW register |
 | 39 | 0011 1001 | DCAW | | | Decrement word of implicit AW register |
 | 3A | 0011 1010 | CLAW | | | Clear word of implicit AW register |
@@ -180,12 +180,12 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 3E | 0011 1110 | INX | | | Increment word of implicit X register |
 | 3F | 0011 1111 | DCX | | | Decrement word of implicit X register |
 | | | | | | |
-| 40 | 0100 0000 | ADD | _H/L, _H/L | | Add bytes of two explicit registers (left plus right stored in left) |
-| 41 | 0100 0001 | SUB | _H/L, _H/L | | Subtract bytes of two explicit registers (left minus right stored in left) |
-| 42 | 0100 0010 | AND | _H/L, _H/L | | AND bytes of two explicit registers (left AND right stored in left) |
-| 43 | 0100 0011 | ORI | _H/L, _H/L | | OR bytes of two explicit registers (left OR right stored in left) |
-| 44 | 0100 0100 | ORE | _H/L, _H/L | | XOR bytes of two explicit registers (left XOR right stored in left) |
-| 45 | 0100 0101 | XFR | _H/L, _H/L | | Copy byte of one explicit register into other explicit register (right into left) |
+| 40 | 0100 0000 | ADD | Byte register, Byte register | | Add bytes of two explicit registers (left plus right stored in left) |
+| 41 | 0100 0001 | SUB | Byte register, Byte register | | Subtract bytes of two explicit registers (left minus right stored in left) |
+| 42 | 0100 0010 | AND | Byte register, Byte register | | AND bytes of two explicit registers (left AND right stored in left) |
+| 43 | 0100 0011 | ORI | Byte register, Byte register | | OR bytes of two explicit registers (left OR right stored in left) |
+| 44 | 0100 0100 | ORE | Byte register, Byte register | | XOR bytes of two explicit registers (left XOR right stored in left) |
+| 45 | 0100 0101 | XFR | Byte register, Byte register | | Copy byte of one explicit register into other explicit register (right into left) |
 | 46 | 0100 0110 | ?? | | | |
 | 47 | 0100 0111 | ?? | | | Execute micro code? |
 | 48 | 0100 1000 | AABL | | | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
@@ -197,29 +197,29 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 4E | 0100 1110 | XAZL | | | Transfer byte of implicit AL into ZL |
 | 4F | 0100 1111 | XASL | | | Transfer byte of implicit AL into SL |
 | | | | | | |
-| 50 | 0101 0000 | ADD | _W, _W | | Add word of two explicit registers (left plus right stored in left) |
-| 51 | 0101 0001 | SUB | _W, _W | | Subtract word of two explicit registers (left minus right stored in left) |
-| 52 | 0101 0010 | AND | _W, _W | | AND word of two explicit registers (left AND right stored in left) |
-| 53 | 0101 0011 | ORI | _W, _W | | OR word of two explicit registers (left OR right stored in left) |
-| 54 | 0101 0100 | ORE | _W, _W | | XOR word of two explicit registers (left XOR right stored in left) |
-| 55 | 0101 0101 | XFR | _W, _W | | Copy word of one explicit register into other explicit register (right into left) |
+| 50 | 0101 0000 | ADD | Word Register, Word Register | | Add word of two explicit registers (left plus right stored in left) |
+| 51 | 0101 0001 | SUB | Word Register, Word Register | | Subtract word of two explicit registers (left minus right stored in left) |
+| 52 | 0101 0010 | AND | Word Register, Word Register | | AND word of two explicit registers (left AND right stored in left) |
+| 53 | 0101 0011 | ORI | Word Register, Word Register | | OR word of two explicit registers (left OR right stored in left) |
+| 54 | 0101 0100 | ORE | Word Register, Word Register | | XOR word of two explicit registers (left XOR right stored in left) |
+| 55 | 0101 0101 | XFR | Word Register, Word Register | | Copy word of one explicit register into other explicit register (right into left) |
 | 56 | 0101 0110 | ?? | | | |
 | 57 | 0101 0111 | ?? | | | Execute micro code? |
-| 58 | 0101 1000 | AABW | | | Add word of implicit AL and BL (AL plus BL stored in BL) |
-| 59 | 0101 1001 | SABW | | | Subtract word of implicit AL and BL (AL minus BL stored in BL) |
-| 5A | 0101 1010 | NABW | | | AND word of implicit AL and BL (AL AND BL stored in BL) |
-| 5B | 0101 1011 | XAXW | | | Transfer word of implicit AL into XL |
-| 5C | 0101 1100 | XAYW | | | Transfer word of implicit AL into YL |
-| 5D | 0101 1101 | XABW | | | Transfer word of implicit AL into BL |
-| 5E | 0101 1110 | XAZW | | | Transfer word of implicit AL into ZL |
-| 5F | 0101 1111 | XASW | | | Transfer word of implicit AL into SL |
+| 58 | 0101 1000 | AABW | | | Add word of implicit AW and BW (AW plus BW stored in BW) |
+| 59 | 0101 1001 | SABW | | | Subtract word of implicit AW and BW (AW minus BW stored in BW) |
+| 5A | 0101 1010 | NABW | | | AND word of implicit AW and BW (AW AND BW stored in BW) |
+| 5B | 0101 1011 | XAXW | | | Transfer word of implicit AW into XW |
+| 5C | 0101 1100 | XAYW | | | Transfer word of implicit AW into YW |
+| 5D | 0101 1101 | XABW | | | Transfer word of implicit AW into BW |
+| 5E | 0101 1110 | XAZW | | | Transfer word of implicit AW into ZW |
+| 5F | 0101 1111 | XASW | | | Transfer word of implicit AW into SW |
 | | | | | | |
 | 60 | 0110 0000 | LDXW | #Literal | #Literal | Load immediate address into full word RT |
 | 61 | 0110 0001 | LDXW | Direct | Direct | Load direct address into full word RT |
 | 62 | 0110 0010 | LDXW | [Indirect] | [Indirect] | Load indirect address into full word RT |
 | 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word RT |
 | 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word RT |
-| 65 | 0110 0101 | LDXW | _W, Mod. | Offset | Load indexed mode register into full word RT |
+| 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word RT |
 | 66 | 0110 0110 | ?? | | | |
 | 67 | 0110 0111 | ?? | | | |
 | 68 | 0110 1000 | STXW? | #Literal | #Literal | Store word of XW register into literal address (Not possible?) |
@@ -227,7 +227,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 6A | 0110 1010 | STXW | [Indirect] | [Indirect] | Store word of XW register into indirect address |
 | 6B | 0110 1011 | STXW | PC+N | | Store word of XW register into direct Program Counter offset by N address |
 | 6C | 0110 1100 | STXW | [PC+N] | | Store word of XW register into indirect Program Counter offset by N address |
-| 6D | 0110 1101 | STXW | _W, Mod. | Offset | Store word of XW register into indexed register |
+| 6D | 0110 1101 | STXW | Word Register, Mod. | Offset | Store word of XW register into indexed register |
 | 6E | 0110 1110 | ?? | | | |
 | 6F | 0110 1111 | ?? | | | |
 | | | | | | |
@@ -236,7 +236,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 72 | 0111 0010 | JMP | [Indirect] | [Indirect] | Jump to indirect address |
 | 73 | 0111 0011 | JMP | PC+N | | Jump to direct Program Counter offset by N address |
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
-| 75 | 0111 0101 | JMP | _W, Mod. | Offset | Jump to indexed mode register |
+| 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
 | 76 | 0111 0110 | SYSCALL | | | Call interrupt level 15 |
 | 77 | 0111 0111 | ?? | | | |
 | 78 | 0111 1000 | JSR | #Literal | #Literal | Jump to subroutine at literal address (Not possible?) |
@@ -244,7 +244,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 7A | 0111 1010 | JSR | [Indirect] | [Indirect] | Jump to subroutine at indirect address |
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
 | 7C | 0111 1100 | JSR | [PC+N] | | Jump to subroutine at indirect Program Counter offset by N address |
-| 7D | 0111 1101 | JSR | _W, Mod. | Offset | Jump to subroutine at indexed mode register |
+| 7D | 0111 1101 | JSR | Word Register, Mod. | Offset | Jump to subroutine at indexed mode register |
 | 7E | 0111 1110 | ?? | | | Memory banking? |
 | 7F | 0111 1111 | ?? | | | Memory banking? |
 | | | | | | |
@@ -253,7 +253,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 82 | 1000 0010 | LDAL | [Indirect] | [Indirect] | Load indirect address into byte of AL register |
 | 83 | 1000 0011 | LDAL | PC+N |  | Load direct Program Counter offset by N address into byte of AL register |
 | 84 | 1000 0100 | LDAL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of AL register |
-| 85 | 1000 0101 | LDAL | _W, Mod. | Offset | Load indexed register into byte of AL register |
+| 85 | 1000 0101 | LDAL | Word Register, Mod. | Offset | Load indexed register into byte of AL register |
 | 86 | 1000 0110 | ?? | | | |
 | 87 | 1000 0111 | ?? | | | |
 | 88 | 1000 1000 | LDAL | [AW] |  | Load byte from memory address stored in AW into AL register |
@@ -270,7 +270,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 92 | 1001 0010 | LDAW | [Indirect] | [Indirect] | Load indirect address into full word of AW register |
 | 93 | 1001 0011 | LDAW | PC+N | | Load direct Program Counter offset by N address into full word of AW register |
 | 94 | 1001 0100 | LDAW | [PC+N] | | Load indirect Program Counter offset by N address into full word of AW register |
-| 95 | 1001 0101 | LDAW | _W, Mod. | Offset | Load indexed register into full word of AW register |
+| 95 | 1001 0101 | LDAW | Word Register, Mod. | Offset | Load indexed register into full word of AW register |
 | 96 | 1001 0110 | ?? | | | |
 | 97 | 1001 0111 | ?? | | | |
 | 98 | 1001 1000 | LDAW | [AW] |  | Load word from memory address stored in AW into AW register |
@@ -287,7 +287,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | A2 | 1010 0010 | STAL | [Indirect] | [Indirect] | Store byte of AL register into indirect address |
 | A3 | 1010 0011 | STAL | PC+N | | Store byte of AL register into direct Program Counter offset by N address |
 | A4 | 1010 0100 | STAL | [PC+N] | | Store byte of AL register into indirect Program Counter offset by N address |
-| A5 | 1010 0101 | STAL | _W, Mod. | Offset | Store byte of AL register into indexed register |
+| A5 | 1010 0101 | STAL | Word Register, Mod. | Offset | Store byte of AL register into indexed register |
 | A6 | 1010 0110 | ?? | | | |
 | A7 | 1010 0111 | ?? | | | |
 | A8 | 1010 1000 | STAL | [AW] | | Store byte from AW register to memory address stored in AW |
@@ -304,7 +304,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | B2 | 1011 0010 | STAW | [Indirect] | [Indirect] | Store word of AW register into indirect address |
 | B3 | 1011 0011 | STAW | PC+N | | Store word of AW register into direct Program Counter offset by N address |
 | B4 | 1011 0100 | STAW | [PC+N] | | Store word of AW register into indirect Program Counter offset by N address |
-| B5 | 1011 0101 | STAW | _W, Mod. | Offset | Store word of AW register into indexed register |
+| B5 | 1011 0101 | STAW | Word Register, Mod. | Offset | Store word of AW register into indexed register |
 | B6 | 1011 0110 | ?? | | | |
 | B7 | 1011 0111 | ?? | | | |
 | B8 | 1011 1000 | STAW | [AW] | | Store word from AW register to memory address stored in AW |
@@ -321,7 +321,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | C2 | 1100 0010 | LDBL | [Indirect] | [Indirect] | Load indirect address into byte of BL register |
 | C3 | 1100 0011 | LDBL | PC+N |  | Load direct Program Counter offset by N address into byte of BL register |
 | C4 | 1100 0100 | LDBL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of BL register |
-| C5 | 1100 0101 | LDBL | _W, Mod. | Offset | Load indexed register into byte of BL register |
+| C5 | 1100 0101 | LDBL | Word Register, Mod. | Offset | Load indexed register into byte of BL register |
 | C6 | 1100 0110 | ?? | | | |
 | C7 | 1100 0111 | ?? | | | |
 | C8 | 1100 1000 | LDBL | [AW] |  | Load byte from memory address stored in AW into BL register |
@@ -338,7 +338,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | D2 | 1101 0010 | LDBW | [Indirect] | [Indirect] | Load indirect address into full word of BW register |
 | D3 | 1101 0011 | LDBW | PC+N | | Load direct Program Counter offset by N address into full word of BW register |
 | D4 | 1101 0100 | LDBW | [PC+N] | | Load indirect Program Counter offset by N address into full word of BW register |
-| D5 | 1101 0101 | LDBW | _W, Mod. | Offset | Load indexed register into full word of BW register |
+| D5 | 1101 0101 | LDBW | Word Register, Mod. | Offset | Load indexed register into full word of BW register |
 | D6 | 1101 0110 | ?? | | | |
 | D7 | 1101 0111 | ?? | | | |
 | D8 | 1101 1000 | LDBW | [AW] |  | Load word from memory address stored in AW into BW register |
@@ -355,7 +355,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | E2 | 1110 0010 | STBL | [Indirect] | [Indirect] | Store byte of BL register into indirect address |
 | E3 | 1110 0011 | STBL | PC+N | | Store byte of BL register into direct Program Counter offset by N address |
 | E4 | 1110 0100 | STBL | [PC+N] | | Store byte of BL register into indirect Program Counter offset by N address |
-| E5 | 1110 0101 | STBL | _W, Mod. | Offset | Store byte of BL register into indexed register |
+| E5 | 1110 0101 | STBL | Word Register, Mod. | Offset | Store byte of BL register into indexed register |
 | E6 | 1110 0110 | ?? | | | |
 | E7 | 1110 0111 | ?? | | | |
 | E8 | 1110 1000 | STBL | [AW] | | Store byte from BL register to memory address stored in AW |
@@ -372,7 +372,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | F2 | 1111 0010 | STBW | [Indirect] | [Indirect] | Store word of BW register into indirect address |
 | F3 | 1111 0011 | STBW | PC+N | | Store word of BW register into direct Program Counter offset by N address |
 | F4 | 1111 0100 | STBW | [PC+N] | | Store word of BW register into indirect Program Counter offset by N address |
-| F5 | 1111 0101 | STBW | _W, Mod. | Offset | Store word of BW register into indexed register |
+| F5 | 1111 0101 | STBW | Word Register, Mod. | Offset | Store word of BW register into indexed register |
 | F6 | 1111 0110 | ?? | | | |
 | F7 | 1111 0111 | ?? | | | |
 | F8 | 1111 1000 | STBW | [AW] | | Store word from BW register to memory address stored in AW |
