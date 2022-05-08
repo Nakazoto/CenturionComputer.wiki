@@ -31,7 +31,7 @@ Additionally, the CPU6 uses the AM2900 architecture in conjunction with some pre
 Basic layout information here.
 
 # Schematic
-This schematic was reverse engineered through the incredible effort of sjsoftware based solely on pictures and an uncanny level of intuition. Right click and open in a new tab or download for the full resolution version.
+This schematic was reverse engineered through the incredible effort of sjsoftware based solely on pictures and an uncanny level of intuition. Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6schematic_0501.png)
 
