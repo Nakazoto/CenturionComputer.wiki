@@ -95,10 +95,10 @@ Note that these addresses get decoded before storage in the pipeline register an
 
 | Address | Function           | Notes |
 |---------|--------------------|-------|
-| 0       | Read Swapped       | Possibly enable on C11/12 'LS173 tristate ffs
+| 0       | Read Swapped       | Enable on C11/12 'LS173 tristate ffs
 | 1       | Read Register      | Read the contents of the ISA register from D14 'LS374
-| 2       | Read Address High  | Read high byte of bus address before page lookup (real PC)
-| 3       | Read Address Low   | Possibly Read low byte of bus address
+| 2       | Read Address High  | Read high byte of bus address before page lookup (real PC). Note bits 12-15 inverted
+| 3       | Read Address Low   | Read low byte of bus address
 | 4       | Unused
 | 5       | Unused
 | 6       | Unused
@@ -106,7 +106,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 8       | Read Page          | Read the page address (top 7 bits of paged address + card select line)
 | 9       | Read SW1           | Read sense switches (1-4?) and front panel (?) signals
 | 10      | Read Data Bus      | AM2907s
-| 11      | Read Int Level?    | Enable on 'LS368 tristate inverter H14 (possibly interrupt level)
+| 11      | Read Int Level?    | Enable on 'LS368 tristate inverter H14 (possibly interrupt level) and T18-21 from backplane bus
 | 12      | Read SW2           | Read sense switches (5-8?) and backplane signals
 | 13      | Constant           | Constant from microcode word (inverted)
 | 14      | Unused
