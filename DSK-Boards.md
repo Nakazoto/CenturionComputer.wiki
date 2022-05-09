@@ -1,1 +1,0 @@
-Info on the DSK/AUT and DSKII boards here.
