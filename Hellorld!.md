@@ -34,6 +34,15 @@ Code:
 
 [Running Hellorld!](https://youtu.be/cKe8Qtyswo4)
 
+# Sega SG-1000
+The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
+
+Code: 
+
+It's actually too long to actually paste here in its entirety, but check out the [full Assembly file by clicking here!](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SG1000_Code.asm)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SG1000_ASM.png)
+
 # TI-99
 Here's "Hellorld!" on TI-BASIC for the TI-99!
 
