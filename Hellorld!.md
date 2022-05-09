@@ -3,7 +3,7 @@ The very first code written for the Centurion in probably 30 years was a simple 
 
 I think it's simultaneously beautiful and hilarious that the first code written for the Centurion in so long had a bug in it. But, I love it all the same and "Hellorld!" is the new gold standard in my book!
 
-(Insert Picture of Hellorld! on Centurion here)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Cent_Hex.jpg)
 
 # The Code
 The code is incredibly simple:
@@ -21,14 +21,26 @@ Let's break it down!
 * `0x71 80 01 = JMP 0x8001`
 * * This is a simple Jump direct to the address of 0x8001, which is the beginning of the of the DIAG board ROM program.
 
+# The Sharman CPU
+In quite possibly the greatest crossover in the history of Youtube, James Sharman ported the Centurion Hellorld! program over to his absolutely stunning 8-bit pipelined homebrew CPU. If you haven't been watching James Sharman's content, go check it out, his CPU is glorious! 
+
+Code: 
+
+`0000: 50 0B 06 00 27 05 02 06 E1 5F 60 48 65 6C 6C 6F 72 6C 64 21 0D 0A`
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Sharman_Hex.jpg)
+
+[James Sharman's Excellent Channel](https://www.youtube.com/c/weirdboyjim)
+
+[Running Hellorld!](https://youtu.be/cKe8Qtyswo4)
+
 # TI-99
 Here's "Hellorld!" on TI-BASIC for the TI-99!
 
 Code: 
 
-10 PRINT "HELLORLD!"
-RUN
+`10 PRINT "HELLORLD!"`
+`RUN`
 
-(Insert picture of "Hellorld!" on the TI-99).
-
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_TIBasic.jpg)
 
