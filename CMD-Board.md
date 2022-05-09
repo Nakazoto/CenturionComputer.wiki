@@ -1,6 +1,8 @@
 # CMD Board
 The CMD board is the primary control board for the [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive). The CMD board uses the AM2900 series of chips along with microcode stored in a collection of ROMs, much like the [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board). In order to realize the level of chip density necessary to keep the CMD board contained to a single board, it uses a very complex Multiwire PCB design.
 
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CMD%20Board/HiRes%20Photos/CMD_HiRes_Scan_Front.jpg)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CMD%20Board/HiRes%20Photos/CMD_HiRes_Scan_Back.jpg)
