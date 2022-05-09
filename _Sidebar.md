@@ -29,6 +29,6 @@
 * [Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Floppy-Drive)
 * [Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
 
-**[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)
+**[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
 
 **[Emulators](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators)**
