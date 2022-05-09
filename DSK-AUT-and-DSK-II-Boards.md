@@ -4,12 +4,16 @@ The DSK AUT and DSK II board work in tandem to control the CDC 9427H Hawk drive.
 # DSK / AUT
 This is the Disk/Autoload board. The EPROM located in the center indicates that this is an early board revision. Later revisions that were intended only for use with CPU5 and CPU6 systems are largely identical, but do not contain the EPROM chip.
 
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/HiRes%20Photos/DSK1_HiRes_Scan_Front.jpg)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/HiRes%20Photos/DSK1_HiRes_Scan_Back.jpg)
 
 # DSK II
 This is the Disk II board. As of this moment, very little is known about the DSKII board itself.
+
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/HiRes%20Photos/DSK2_HiRes_Scan_Front.jpg)
 
