@@ -222,7 +222,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word RT |
 | 66 | 0110 0110 | ?? | | | |
 | 67 | 0110 0111 | ?? | | | |
-| 68 | 0110 1000 | STXW? | #Literal | #Literal | Store word of XW register into literal address (Not possible?) |
+| 68 | 0110 1000 | STXW | Store Location| Store Location | Store word of XW register into PC address (PC)+ <- X. Opposite of 60 |
 | 69 | 0110 1001 | STXW | Direct | Direct | Store word of XW register into direct address |
 | 6A | 0110 1010 | STXW | [Indirect] | [Indirect] | Store word of XW register into indirect address |
 | 6B | 0110 1011 | STXW | PC+N | | Store word of XW register into direct Program Counter offset by N address |
@@ -282,7 +282,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 9E | 1001 1110 | LDAW | [C] | | Load word from memory address stored in C into AW register |
 | 9F | 1001 1111 | LDAW | [P] | | Load word from memory address stored in P into AW register |
 | | | | | | |
-| A0 | 1010 0000 | STAL? |#Literal | #Literal | Store byte of AL register into literal address (Not possible?) |
+| A0 | 1010 0000 | STAL | Store Location |  | Store byte of AL register into PC address (PC)+ <- AL. Opposite of 80 |
 | A1 | 1010 0001 | STAL | Direct | Direct | Store byte of AL register into direct address |
 | A2 | 1010 0010 | STAL | [Indirect] | [Indirect] | Store byte of AL register into indirect address |
 | A3 | 1010 0011 | STAL | PC+N | | Store byte of AL register into direct Program Counter offset by N address |
@@ -299,7 +299,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | AE | 1010 1110 | STAL | [C] | | Store byte from AW register to memory address stored in C |
 | AF | 1010 1111 | STAL | [P] | | Store byte from AW register to memory address stored in P |
 | | | | | | |
-| B0 | 1011 0000 | STAW? | #Literal | #Literal | Store word of AW register into literal address (Not possible?) |
+| B0 | 1011 0000 | STAW | Store Location | Store Location | Store word of AW register into PC address (PC)+ <- AW. Opposite of 90 |
 | B1 | 1011 0001 | STAW | Direct | Direct | Store word of AW register into direct address |
 | B2 | 1011 0010 | STAW | [Indirect] | [Indirect] | Store word of AW register into indirect address |
 | B3 | 1011 0011 | STAW | PC+N | | Store word of AW register into direct Program Counter offset by N address |
@@ -350,7 +350,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | DE | 1101 1110 | LDBW | [C] | | Load word from memory address stored in C into BW register |
 | DF | 1101 1111 | LDBW | [P] | | Load word from memory address stored in P into BW register |
 | | | | | | |
-| E0 | 1110 0000 | STBL? |#Literal | #Literal | Store byte of BL register into literal address (Not possible?) |
+| E0 | 1110 0000 | STBL | Store Location |  | Store byte of BL register into PC address (PC)+ <- BL. This is the opposite of C0 |
 | E1 | 1110 0001 | STBL | Direct | Direct | Store byte of BL register into direct address |
 | E2 | 1110 0010 | STBL | [Indirect] | [Indirect] | Store byte of BL register into indirect address |
 | E3 | 1110 0011 | STBL | PC+N | | Store byte of BL register into direct Program Counter offset by N address |
@@ -367,7 +367,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | EE | 1110 1110 | STBL | [C] | | Store byte from BL register to memory address stored in C |
 | EF | 1110 1111 | STBL | [P] | | Store byte from BL register to memory address stored in P |
 | | | | | | |
-| F0 | 1111 0000 | STBW ? |#Literal | #Literal | Store word of BW register into literal address (Not possible?) |
+| F0 | 1111 0000 | STBW | Store Location | Store Location | Store word of BW register into PC address (PC)+ <- BW. This is the opposite of D0 |
 | F1 | 1111 0001 | STBW | Direct | Direct | Store word of BW register into direct address |
 | F2 | 1111 0010 | STBW | [Indirect] | [Indirect] | Store word of BW register into indirect address |
 | F3 | 1111 0011 | STBW | PC+N | | Store word of BW register into direct Program Counter offset by N address |
