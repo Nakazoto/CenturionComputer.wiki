@@ -14,12 +14,12 @@ Bit 55 is MSB.
 |-------|-----------|---------|--------------------------------------|----------|
 | 3-0   | E3        |         |  D2/D3 Decoder Input                 | Decoded before loaded into pipeline register. Possibly clocked in earlier in machine cycle |
 | 6-4   | E3        |         |  E6 Decoder Input                    |          |
-| 7     | E3        |         |  K11 Decoder Input bit 0?            | From E5 pin 15 to K11 pin 1 to be confirmed                         |
-| 9-8   | J3        |         |  K11 Decoder Input bit 1-2?          | From J5 pins 16 and 19 to K11 pins 2 and 3 to be confirmed          |
+| 7     | E3        |         |  K11 Decoder Input bit 0             | |
+| 9-8   | J3        |         |  K11 Decoder Input bit 1-2           | |
 | 12-10 | J3        |         |  H11 Decoder Input                   |   |
 | 14-13 | J3        |         |  E7 Decoder Input                    | Pin 3 on decoder grounded |
 | 15    | J3        | J5 pin 2  | Unknown                            |
-| 23-16 | M3        |         |  Low 8 bits of sequencer direct input, constant input to data bus (inverted) | D2/D3 address 13 enables constant |
+| 23-16 | M3        |         |  Low 8 bits of sequencer direct input, constant input to data bus (inverted) | D2/D3 address 13 enables constant. Also used for conditional select |
 | 26-24 | L3        |         |  High 3 bits of sequencer direct input |        |
 | 27    | L3        |         |  Sequencer stack enable (!FE)         |         |
 | 28    | L3        |         |  Sequencer push or pop  (PUP)         |         |
