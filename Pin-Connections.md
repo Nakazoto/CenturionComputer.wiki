@@ -32,7 +32,7 @@ If you want to double check how the reverse engineering process is going, please
 | C14.11 | C13 pin 15 | |
 | C14.13 | C15 output pins 11-14| |
 | C15.1 | K5 pin 2 or 15, H11 outputs, K11 outputs | |
-| C15.2 | | K5 pin 2 or 15, H11 outputs, K11 outputs | 
+| C15.2 | K5 pin 2 or 15, H11 outputs, K11 outputs | |
 | C15.3 | AM2901s 36-39 or C9 output pins | |
 | C15.4 | AM2901s 36-39 or C9 output pins | |
 | C15.5 | AM2901s 36-39 or C9 output pins | | 
