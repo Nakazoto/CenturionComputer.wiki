@@ -15,7 +15,7 @@ A page to track pin connections
 | D10      | 2, 3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) |
 | C12      | 3, 4, 5, 6 | C11 14, 13, 12, 11|
 | C12      | 2 | GND or pin 1 |
-| C12      | 15 | VCC |
+| C12      | 15 | GND |
 | C11      | 3, 4, 5, 6 | C12 14, 13, 12, 11|
 | C11      | 2 | GND or pin 1 |
-| C11      | 15 | VCC |
+| C11      | 15 | GND |
