@@ -43,10 +43,6 @@ If you want to double check how the reverse engineering process is going, please
 | D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | | | |
-| K11.1 | E5/J5/2901 | E5.15, K12.9 |
-| K11.2 | E5/J5/2901 | J5.19, K12.8 |
-| K11.3 | E5/J5/2901 | J5.16, H13.12 |
-| | | |
 
 ** Verified 2022-05-12
 
@@ -71,3 +67,6 @@ If you want to double check how the reverse engineering process is going, please
 | A1.2 | possibly ground or +5V | GND |
 | A1.8 | B11, B12, C11, C12, B15, C14, A15, A14, A13 | B11.4 |
 | A1.12 | possibly ground or +5V | GND |
+| K11.1 | E5/J5/2901 | E5.15, K12.9 |
+| K11.2 | E5/J5/2901 | J5.19, K12.8 |
+| K11.3 | E5/J5/2901 | J5.16, H13.12 |
