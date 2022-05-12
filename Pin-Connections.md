@@ -81,8 +81,7 @@ If you want to double check how the reverse engineering process is going, please
 | M15.5  | AM2901s pins 22-25 ||
 | M15.7  | AM2901s pins 22-25 ||
 | M15.9  | AM2901s pins 22-25 ||
-||||
-| M12.1  | E6 pin 7 ||
+
 
 
 ## Verified 2022-05-12
