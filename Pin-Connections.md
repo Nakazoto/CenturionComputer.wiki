@@ -5,9 +5,6 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
-| A1.2 | possibly ground or +5V | GND |
-| A1.8 | B11, B12, C11, C12, B15, C14, A15, A14, A13 | B11.4 |
-| A1.12 | possibly ground or +5V | GND |
 | A14.1 | Column A | |
 | A14.2 | Column A | |
 | A14.4 | Column A | |
@@ -16,15 +13,6 @@ If you want to double check how the reverse engineering process is going, please
 | A14.9 | Column A | |
 | A14.13 | Column A | |
 | A15.11 | Column A | |
-| | | |
-| B1.7 | B6.7 | B6.7 |
-| B1.10 | Possibly ground or +5V | GND |
-| B1.12 | B3, A4 | B3.5 |
-| B1.13 | B3, A4 | B3.11 |
-| B1.14 | B3, A4 | B3.14 |
-| B2.2 | C2.2, B5.2, C5.2, D6 | C2.2, B5.2, C5.2, D6.9 |
-| B2.9 | C2.9, E7, E6, E5, Rows 11,12,13,14, Row 15 A-E | C2.9, K11.9 |
-| B2.10 | ground (check pin with 8) | GND |
 | | |
 | C11.2 | GND or pin 1 | |
 | C11.3 | C12 14, 13, 12, 11| |
@@ -59,6 +47,11 @@ If you want to double check how the reverse engineering process is going, please
 | K11.2 | E5/J5/2901 | J5.19, K12.8 |
 | K11.3 | E5/J5/2901 | J5.16, H13.12 |
 | | | |
+
+** Verified 2022-05-12
+
+| Chip.Pin | Area | Connections |
+| -------- | ------ | ----------- |
 | M5.2 | Column J and K (J10-13, K9, K13) | J8.7(2909), J10.10, K13.2 |
 | M5.5 | Column J and K (J10-13, K9, K13) | J8.9(2909), J10.11, K13.14 |
 | M5.6 | Column J and K (J10-13, K9, K13) | L8.9(2909), K9.9, J11.7 |
@@ -67,3 +60,14 @@ If you want to double check how the reverse engineering process is going, please
 | M5.15 | Column J and K (J10-13, K9, K13) | J8.11(2909), J10.7, J13.2 |
 | M5.16 | Column J and K (J10-13, K9, K13) | L8.11(2909), K9.10, J12.2 |
 | M5.19 | Column J and K (J10-13, K9, K13) | L8.13(2909), K9.11, J12.14 |
+| B1.7 | B6.7 | B6.7 |
+| B1.10 | Possibly ground or +5V | GND |
+| B1.12 | B3, A4 | B3.5 |
+| B1.13 | B3, A4 | B3.11 |
+| B1.14 | B3, A4 | B3.14 |
+| B2.2 | C2.2, B5.2, C5.2, D6 | C2.2, B5.2, C5.2, D6.9 |
+| B2.9 | C2.9, E7, E6, E5, Rows 11,12,13,14, Row 15 A-E | C2.9, K11.9 |
+| B2.10 | ground (check pin with 8) | GND |
+| A1.2 | possibly ground or +5V | GND |
+| A1.8 | B11, B12, C11, C12, B15, C14, A15, A14, A13 | B11.4 |
+| A1.12 | possibly ground or +5V | GND |
