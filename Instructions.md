@@ -248,9 +248,9 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 7E | 0111 1110 | ?? | | | Memory banking? |
 | 7F | 0111 1111 | ?? | | | Memory banking? |
 | | | | | | |
-| 80 | 1000 0000 | LDAL | #Literal | #Literal | Load literal address into byte of AL register |
-| 81 | 1000 0001 | LDAL | Direct | Direct | Load direct address into byte of AL register |
-| 82 | 1000 0010 | LDAL | [Indirect] | [Indirect] | Load indirect address into byte of AL register |
+| 80 | 1000 0000 | LDAL | #Literal | | Load literal address into byte of AL register (Pretty sure 2-byte opcode) |
+| 81 | 1000 0001 | LDAL | Direct | | Load direct address into byte of AL register (Pretty sure 2-byte opcode) |
+| 82 | 1000 0010 | LDAL | [Indirect] | | Load indirect address into byte of AL register (Pretty sure 2-byte opcode) |
 | 83 | 1000 0011 | LDAL | PC+N |  | Load direct Program Counter offset by N address into byte of AL register |
 | 84 | 1000 0100 | LDAL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of AL register |
 | 85 | 1000 0101 | LDAL | Word Register, Mod. | Offset | Load indexed register into byte of AL register |
@@ -316,9 +316,9 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | BE | 1011 1110 | STAW | [C] | | Store word from AW register to memory address stored in C |
 | BF | 1011 1111 | STAW | [P] | | Store word from AW register to memory address stored in P |
 | | | | | | |
-| C0 | 1100 0000 | LDBL | #Literal | #Literal | Load literal address into byte of BL register |
-| C1 | 1100 0001 | LDBL | Direct | Direct | Load direct address into byte of BL register |
-| C2 | 1100 0010 | LDBL | [Indirect] | [Indirect] | Load indirect address into byte of BL register |
+| C0 | 1100 0000 | LDBL | #Literal | | Load literal address into byte of BL register (Pretty sure 2-byte opcode) |
+| C1 | 1100 0001 | LDBL | Direct | | Load direct address into byte of BL register (Pretty sure 2-byte opcode) |
+| C2 | 1100 0010 | LDBL | [Indirect] | | Load indirect address into byte of BL register (Pretty sure 2-byte opcode) |
 | C3 | 1100 0011 | LDBL | PC+N |  | Load direct Program Counter offset by N address into byte of BL register |
 | C4 | 1100 0100 | LDBL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of BL register |
 | C5 | 1100 0101 | LDBL | Word Register, Mod. | Offset | Load indexed register into byte of BL register |
