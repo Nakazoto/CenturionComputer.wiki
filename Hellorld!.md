@@ -57,6 +57,8 @@ It's actually too long to paste here in its entirety, but check out the [full As
 # TI-99
 Here's "Hellorld!" on TI-BASIC for the TI-99!
 
+(Also, this is weak sauce, anyone can do it in BASIC. The next goal is to do it in pure hex using the TI-Bug software!)
+
 Code: 
 
 `10 PRINT "HELLORLD!"`
