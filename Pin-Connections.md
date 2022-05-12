@@ -3,7 +3,9 @@ We are currently working through reverse engineering the CPU6 board as best as w
 
 If you want to double check how the reverse engineering process is going, please check in with Sjsoftware, Meisaka or Chris Giorgi on the Discord. 
 
-| Chip.Pin | Area | Connections |
+**Not Found** indicates that the connection was not found from the suggestions
+
+| Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
 | A14.1 | Column A | |
 | A14.2 | Column A | |
@@ -13,11 +15,11 @@ If you want to double check how the reverse engineering process is going, please
 | A14.9 | Column A | |
 | A14.13 | Column A | |
 | A15.11 | Column A | |
-| | |
+| | | |
 | C11.2 | GND or pin 1 | |
 | C11.3 | C12 14, 13, 12, 11| |
 | C11.4 | C12 14, 13, 12, 11| |
-| C11.5 | | |
+| C11.5 | C12 14, 13, 12, 11| |
 | C11.6 | C12 14, 13, 12, 11| |
 | C12.2 | GND or pin 1 | |
 | C12.3 | C11 14, 13, 12, 11 | |
@@ -43,6 +45,45 @@ If you want to double check how the reverse engineering process is going, please
 | D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | | | |
+| A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
+| A13.12 | A13 other pins, B12, B11, D12, VCC, GND | |
+| | | |
+| D5.10 | Should be M6.19? (beeped as pin 18) | |
+||||
+| M13.1 | AM2901s 17-10 ||
+| M13.2 | AM2901s 17-10 ||
+| M13.3 | AM2901s 17-10 ||
+| M13.13 | AM2901s 17-10 ||
+| M13.4 | Column M ||
+| M13.5 | Column M ||
+| M13.6 | Column M ||
+| M13.7 | Column M ||
+| M13.12 | Column M ||
+| M13.14 | H11.10-11, 12-15, K11.10, 11, 13, 15 ||
+|||| 
+| D4.14   | D4.4 AND (H11.10-11, 12-15, K11.10, 11, 13, 15) ||
+| D4.5    | F11.15? M13.15? ||
+||||
+| M14.12  | AM2901s pins 22-25 ||
+| M14.14  | AM2901s pins 22-25 ||
+| M14.16  | AM2901s pins 22-25 ||
+| M14.18  | AM2901s pins 22-25 ||
+| M14.3  | AM2901s pins 22-25 ||
+| M14.5  | AM2901s pins 22-25 ||
+| M14.7  | AM2901s pins 22-25 ||
+| M14.9  | AM2901s pins 22-25 ||
+||||
+| M15.12  | AM2901s pins 22-25 ||
+| M15.14  | AM2901s pins 22-25 ||
+| M15.16  | AM2901s pins 22-25 ||
+| M15.18  | AM2901s pins 22-25 ||
+| M15.3  | AM2901s pins 22-25 ||
+| M15.5  | AM2901s pins 22-25 ||
+| M15.7  | AM2901s pins 22-25 ||
+| M15.9  | AM2901s pins 22-25 ||
+||||
+| M12.1  | E6 pin 7 ||
+
 
 ## Verified 2022-05-12
 
