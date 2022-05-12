@@ -44,7 +44,7 @@ If you want to double check how the reverse engineering process is going, please
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | | | |
 
-** Verified 2022-05-12
+## Verified 2022-05-12
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
