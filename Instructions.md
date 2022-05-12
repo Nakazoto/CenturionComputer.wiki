@@ -89,21 +89,21 @@ HN = High Nibble; LN = Low Nibble
 
 | Modifier | Note |
 | ------------- | ------------- |
-| 0 | Index |
-| 1 | Index; Index returned, incremented by ^ |
-| 2 | Decrement and Index |
+| 0 | Use register as address (2-byte) |
+| 1 | Use register as address and increment after (2-byte) |
+| 2 | Decrement register and then use as address (2-byte) |
 |  |  |
-| 4 | Index indirect |
-| 5 | Index indirect; Index returned, incremented by ^ |
-| 6 | Decrement and index indirect |
+| 4 | Use register as indirect address (2-byte) |
+| 5 | Use register as indirect address and increment after (2-byte) |
+| 6 | Decrement register and then use as indirect address (2-byte) |
 |  |  |
-| 8 | Index with displacement |
-| 9 | Index with displacement; Index returned, incremented by ^ |
-| A | Decrement and index with displacement |
+| 8 | Add displacement byte to register and use as address (3-byte) |
+| 9 | Add displacement byte to register and use as address, then increment (3-byte) |
+| A | Decrement register, add displacement byte to register and use as address (3-byte) |
 |  |  |
-| C | Index with displacement indirect |
-| D | Index with displacement indirect, Index returned, incremented by ^ |
-| E | Decrement and index with displacement indirect |
+| C | Add displacement byte to register and use as indirect address (3-byte) |
+| D | Add displacement byte to register and use as indirect address, then increment (3-byte) |
+| E | Decrement register, add displacement byte to register and use as indirect address (3-byte) |
 
 # Full Instruction List
 This is a full list of instructions in order of hexadecimal value. Depending on the operation, this may not be the most effective way of looking up an instruction but is included for completeness.
