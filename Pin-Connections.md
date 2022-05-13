@@ -42,7 +42,7 @@ If you want to double check how the reverse engineering process is going, please
 | C15.6 | AM2901s 36-39 or C9 output pins | |
 | C15.10 | VCC | |
 | | | |
-| D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
+| D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Only found K5.15 so far |
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | | | |
 | A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
