@@ -16,6 +16,8 @@ If you want to double check how the reverse engineering process is going, please
 | A14.13 | Column A | |
 | A15.11 | Column A | |
 | | | |
+| C7.4 | B7.2 ||
+| C8.8 | C7, B7, B8, A8 ||
 | C11.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
 | C11.3 | C12 14, 13, 12, 11| |
 | C11.4 | C12 14, 13, 12, 11| |
@@ -46,6 +48,9 @@ If you want to double check how the reverse engineering process is going, please
 | A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
 | A13.12 | A13 other pins, B12, B11, D12, VCC, GND | |
 | | | |
+| L9.3 | E6.9, J7.1 (2909), K7.1 (2909) ||
+| L9.10 | K6 ||
+| | | |
 | M13.1 | AM2901s 17-10 ||
 | M13.2 | AM2901s 17-10 ||
 | M13.3 | AM2901s 17-10 ||
@@ -54,7 +59,7 @@ If you want to double check how the reverse engineering process is going, please
 | M13.5 | Column M ||
 | M13.6 | Column M ||
 | M13.7 | Column M ||
-| M13.12 | Column M ||
+| M13.12 | F14, A14, Column M ||
 | M13.14 | Stop if found: H11.10-11, 12-15, K11.10, 11, 13, 15 ||
 |||| 
 | M14.12  | AM2901s pins 22-25 ||
@@ -64,6 +69,11 @@ If you want to double check how the reverse engineering process is going, please
 | M14.7  | AM2901s pins 22-25 ||
 | M14.9  | AM2901s pins 22-25 ||
 ||||
+| D4.4 | R-Array R7 or R4 (in the K6 area) and the DIP switch ||
+| D6.1 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
+| D6.2 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
+| D6.15 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
+| D9.13 | self.12, C9 ||
 | D10.3 | Mulitple connections - Same chip pin 5. TBC ||
 
 ## Failures
