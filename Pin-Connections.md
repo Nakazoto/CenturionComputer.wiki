@@ -72,15 +72,7 @@ If you want to double check how the reverse engineering process is going, please
 | M14.5  | AM2901s pins 22-25 ||
 | M14.7  | AM2901s pins 22-25 ||
 | M14.9  | AM2901s pins 22-25 ||
-||||
-| M15.12  | AM2901s pins 22-25 ||
-| M15.14  | AM2901s pins 22-25 ||
-| M15.16  | AM2901s pins 22-25 ||
-| M15.18  | AM2901s pins 22-25 ||
-| M15.3  | AM2901s pins 22-25 ||
-| M15.5  | AM2901s pins 22-25 ||
-| M15.7  | AM2901s pins 22-25 ||
-| M15.9  | AM2901s pins 22-25 ||
+
 
 
 
@@ -88,14 +80,10 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
-| M5.2 | Column J and K (J10-13, K9, K13) | J8.7(2909), J10.10, K13.2 |
-| M5.5 | Column J and K (J10-13, K9, K13) | J8.9(2909), J10.11, K13.14 |
-| M5.6 | Column J and K (J10-13, K9, K13) | L8.9(2909), K9.9, J11.7 |
-| M5.9 | Column J and K (J10-13, K9, K13) | L8.7(2909), J11.11 |
-| M5.12 | Column J and K (J10-13, K9, K13) | J8.13(2909), J11.10, J13.14 |
-| M5.15 | Column J and K (J10-13, K9, K13) | J8.11(2909), J10.7, J13.2 |
-| M5.16 | Column J and K (J10-13, K9, K13) | L8.11(2909), K9.10, J12.2 |
-| M5.19 | Column J and K (J10-13, K9, K13) | L8.13(2909), K9.11, J12.14 |
+| A1.2 | possibly ground or +5V | GND |
+| A1.8 | B11, B12, C11, C12, B15, C14, A15, A14, A13 | B11.4 |
+| A1.12 | possibly ground or +5V | GND |
+||||
 | B1.7 | B6.7 | B6.7 |
 | B1.10 | Possibly ground or +5V | GND |
 | B1.12 | B3, A4 | B3.5 |
@@ -104,9 +92,24 @@ If you want to double check how the reverse engineering process is going, please
 | B2.2 | C2.2, B5.2, C5.2, D6 | C2.2, B5.2, C5.2, D6.9 |
 | B2.9 | C2.9, E7, E6, E5, Rows 11,12,13,14, Row 15 A-E | C2.9, K11.9 |
 | B2.10 | ground (check pin with 8) | GND |
-| A1.2 | possibly ground or +5V | GND |
-| A1.8 | B11, B12, C11, C12, B15, C14, A15, A14, A13 | B11.4 |
-| A1.12 | possibly ground or +5V | GND |
+||||
 | K11.1 | E5/J5/2901 | E5.15, K12.9 |
 | K11.2 | E5/J5/2901 | J5.19, K12.8 |
 | K11.3 | E5/J5/2901 | J5.16, H13.12 |
+||||
+| M5.2 | Column J and K (J10-13, K9, K13) | J8.7(2909), J10.10, K13.2 |
+| M5.5 | Column J and K (J10-13, K9, K13) | J8.9(2909), J10.11, K13.14 |
+| M5.6 | Column J and K (J10-13, K9, K13) | L8.9(2909), K9.9, J11.7 |
+| M5.9 | Column J and K (J10-13, K9, K13) | L8.7(2909), J11.11 |
+| M5.12 | Column J and K (J10-13, K9, K13) | J8.13(2909), J11.10, J13.14 |
+| M5.15 | Column J and K (J10-13, K9, K13) | J8.11(2909), J10.7, J13.2 |
+| M5.16 | Column J and K (J10-13, K9, K13) | L8.11(2909), K9.10, J12.2 |
+| M5.19 | Column J and K (J10-13, K9, K13) | L8.13(2909), K9.11, J12.14 |
+| M15.12  | AM2901s pins 22-25 | P3.7 |
+| M15.14  | AM2901s pins 22-25 | P3.6 |
+| M15.16  | AM2901s pins 22-25 | P3.5 |
+| M15.18  | AM2901s pins 22-25 | P3.3 |
+| M15.3  | AM2901s pins 22-25 | P3.10 |
+| M15.5  | AM2901s pins 22-25 | P3.11 |
+| M15.7  | AM2901s pins 22-25 | P3.12 |
+| M15.9  | AM2901s pins 22-25 | NC? Potential broken trace? |
