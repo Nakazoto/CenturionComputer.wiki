@@ -256,14 +256,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 85 | 1000 0101 | LDAL | Word Register, Mod. | Offset | Load indexed register into byte of AL register |
 | 86 | 1000 0110 | ?? | | | |
 | 87 | 1000 0111 | ?? | | | |
-| 88 | 1000 1000 | LDAL | [AW] |  | Load byte from memory address stored in AW into AL register |
-| 89 | 1000 1001 | LDAL | [BW] |  | Load byte from memory address stored in BW into AL register |
-| 8A | 1000 1010 | LDAL | [XW] |  | Load byte from memory address stored in XW into AL register |
-| 8B | 1000 1011 | LDAL | [YW] |  | Load byte from memory address stored in YW into AL register |
-| 8C | 1000 1100 | LDAL | [ZW] |  | Load byte from memory address stored in ZW into AL register |
-| 8D | 1000 1101 | LDAL | [S] |  | Load byte from memory address stored in S into AL register |
-| 8E | 1000 1110 | LDAL | [C] |  | Load byte from memory address stored in C into AL register |
-| 8F | 1000 1111 | LDAL | [P] |  | Load byte from memory address stored in P into AL register |
+| 88 | 1000 1000 | LALA | |  | Load byte from memory address stored in implicit AW into AL register |
+| 89 | 1000 1001 | LALB | |  | Load byte from memory address stored in implicit BW into AL register |
+| 8A | 1000 1010 | LALX | |  | Load byte from memory address stored in implicit XW into AL register |
+| 8B | 1000 1011 | LALY | |  | Load byte from memory address stored in implicit YW into AL register |
+| 8C | 1000 1100 | LALZ | |  | Load byte from memory address stored in implicit ZW into AL register |
+| 8D | 1000 1101 | LALS | |  | Load byte from memory address stored in implicit S into AL register |
+| 8E | 1000 1110 | LALC | |  | Load byte from memory address stored in implicit C into AL register |
+| 8F | 1000 1111 | LALP | |  | Load byte from memory address stored in implicit P into AL register |
 | | | | | | |
 | 90 | 1001 0000 | LDAW | #Literal | #Literal | Load literal address into full word of AW register |
 | 91 | 1001 0001 | LDAW | Direct | Direct | Load direct address into full word of AW register |
@@ -273,14 +273,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 95 | 1001 0101 | LDAW | Word Register, Mod. | Offset | Load indexed register into full word of AW register |
 | 96 | 1001 0110 | ?? | | | |
 | 97 | 1001 0111 | ?? | | | |
-| 98 | 1001 1000 | LDAW | [AW] |  | Load word from memory address stored in AW into AW register |
-| 99 | 1001 1001 | LDAW | [BW] |  | Load word from memory address stored in BW into AW register |
-| 9A | 1001 1010 | LDAW | [XW] |  | Load word from memory address stored in XW into AW register |
-| 9B | 1001 1011 | LDAW | [YW] |  | Load word from memory address stored in YW into AW register |
-| 9C | 1001 1100 | LDAW | [ZW] |  | Load word from memory address stored in ZW into AW register |
-| 9D | 1001 1101 | LDAW | [S] | | Load word from memory address stored in S into AW register |
-| 9E | 1001 1110 | LDAW | [C] | | Load word from memory address stored in C into AW register |
-| 9F | 1001 1111 | LDAW | [P] | | Load word from memory address stored in P into AW register |
+| 98 | 1001 1000 | LAWA | | | Load word from memory address stored in implicit AW into AW register |
+| 99 | 1001 1001 | LAWB | | | Load word from memory address stored in implicit BW into AW register |
+| 9A | 1001 1010 | LAWX | | | Load word from memory address stored in implicit XW into AW register |
+| 9B | 1001 1011 | LAWY | | | Load word from memory address stored in implicit YW into AW register |
+| 9C | 1001 1100 | LAWZ | | | Load word from memory address stored in implicit ZW into AW register |
+| 9D | 1001 1101 | LAWS | | | Load word from memory address stored in implicit S into AW register |
+| 9E | 1001 1110 | LAWC | | | Load word from memory address stored in implicit C into AW register |
+| 9F | 1001 1111 | LAWP | | | Load word from memory address stored in implicit P into AW register |
 | | | | | | |
 | A0 | 1010 0000 | STAL | Store Location |  | Store byte of AL register into PC address (PC)+ <- AL. Opposite of 80 |
 | A1 | 1010 0001 | STAL | Direct | Direct | Store byte of AL register into direct address |
@@ -290,14 +290,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | A5 | 1010 0101 | STAL | Word Register, Mod. | Offset | Store byte of AL register into indexed register |
 | A6 | 1010 0110 | ?? | | | |
 | A7 | 1010 0111 | ?? | | | |
-| A8 | 1010 1000 | STAL | [AW] | | Store byte from AW register to memory address stored in AW |
-| A9 | 1010 1001 | STAL | [BW] | | Store byte from AW register to memory address stored in BW |
-| AA | 1010 1010 | STAL | [XW] | | Store byte from AW register to memory address stored in XW |
-| AB | 1010 1011 | STAL | [YW] | | Store byte from AW register to memory address stored in YW |
-| AC | 1010 1100 | STAL | [ZW] | | Store byte from AW register to memory address stored in ZW |
-| AD | 1010 1101 | STAL | [S] | | Store byte from AW register to memory address stored in S |
-| AE | 1010 1110 | STAL | [C] | | Store byte from AW register to memory address stored in C |
-| AF | 1010 1111 | STAL | [P] | | Store byte from AW register to memory address stored in P |
+| A8 | 1010 1000 | SALA | | | Store byte from implicit AW register to memory address stored in AW |
+| A9 | 1010 1001 | SALB | | | Store byte from implicit AW register to memory address stored in BW |
+| AA | 1010 1010 | SALX | | | Store byte from implicit AW register to memory address stored in XW |
+| AB | 1010 1011 | SALY | | | Store byte from implicit AW register to memory address stored in YW |
+| AC | 1010 1100 | SALZ | | | Store byte from implicit AW register to memory address stored in ZW |
+| AD | 1010 1101 | SALS | | | Store byte from implicit AW register to memory address stored in S |
+| AE | 1010 1110 | SALC | | | Store byte from implicit AW register to memory address stored in C |
+| AF | 1010 1111 | SALP | | | Store byte from implicit AW register to memory address stored in P |
 | | | | | | |
 | B0 | 1011 0000 | STAW | Store Location | Store Location | Store word of AW register into PC address (PC)+ <- AW. Opposite of 90 |
 | B1 | 1011 0001 | STAW | Direct | Direct | Store word of AW register into direct address |
@@ -307,14 +307,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | B5 | 1011 0101 | STAW | Word Register, Mod. | Offset | Store word of AW register into indexed register |
 | B6 | 1011 0110 | ?? | | | |
 | B7 | 1011 0111 | ?? | | | |
-| B8 | 1011 1000 | STAW | [AW] | | Store word from AW register to memory address stored in AW |
-| B9 | 1011 1001 | STAW | [BW] | | Store word from AW register to memory address stored in BW |
-| BA | 1011 1010 | STAW | [XW] | | Store word from AW register to memory address stored in XW |
-| BB | 1011 1011 | STAW | [YW] | | Store word from AW register to memory address stored in YW |
-| BC | 1011 1100 | STAW | [ZW] | | Store word from AW register to memory address stored in ZW |
-| BD | 1011 1101 | STAW | [S] | | Store word from AW register to memory address stored in S |
-| BE | 1011 1110 | STAW | [C] | | Store word from AW register to memory address stored in C |
-| BF | 1011 1111 | STAW | [P] | | Store word from AW register to memory address stored in P |
+| B8 | 1011 1000 | SAWA | | | Store word from implicit AW register to memory address stored in AW |
+| B9 | 1011 1001 | SAWB | | | Store word from implicit AW register to memory address stored in BW |
+| BA | 1011 1010 | SAWX | | | Store word from implicit AW register to memory address stored in XW |
+| BB | 1011 1011 | SAWY | | | Store word from implicit AW register to memory address stored in YW |
+| BC | 1011 1100 | SAWZ | | | Store word from implicit AW register to memory address stored in ZW |
+| BD | 1011 1101 | SAWS | | | Store word from implicit AW register to memory address stored in S |
+| BE | 1011 1110 | SAWC | | | Store word from implicit AW register to memory address stored in C |
+| BF | 1011 1111 | SAWP | | | Store word from implicit AW register to memory address stored in P |
 | | | | | | |
 | C0 | 1100 0000 | LDBL | #Literal | | Load literal address into byte of BL register (Pretty sure 2-byte opcode) |
 | C1 | 1100 0001 | LDBL | Direct | | Load direct address into byte of BL register (Pretty sure 2-byte opcode) |
@@ -324,14 +324,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | C5 | 1100 0101 | LDBL | Word Register, Mod. | Offset | Load indexed register into byte of BL register |
 | C6 | 1100 0110 | ?? | | | |
 | C7 | 1100 0111 | ?? | | | |
-| C8 | 1100 1000 | LDBL | [AW] |  | Load byte from memory address stored in AW into BL register |
-| C9 | 1100 1001 | LDBL | [BW] |  | Load byte from memory address stored in BW into BL register |
-| CA | 1100 1010 | LDBL | [XW] |  | Load byte from memory address stored in XW into BL register |
-| CB | 1100 1011 | LDBL | [YW] |  | Load byte from memory address stored in YW into BL register |
-| CC | 1100 1100 | LDBL | [ZW] |  | Load byte from memory address stored in ZW into BL register |
-| CD | 1100 1101 | LDBL | [S] |  | Load byte from memory address stored in S into BL register |
-| CE | 1100 1110 | LDBL | [C] |  | Load byte from memory address stored in C into BL register |
-| CF | 1100 1111 | LDBL | [P] |  | Load byte from memory address stored in P into BL register |
+| C8 | 1100 1000 | LBLA | | | Load byte from memory address stored in implicit AW into BL register |
+| C9 | 1100 1001 | LBLB | | | Load byte from memory address stored in implicit BW into BL register |
+| CA | 1100 1010 | LBLX | | | Load byte from memory address stored in implicit XW into BL register |
+| CB | 1100 1011 | LBLY | | | Load byte from memory address stored in implicit YW into BL register |
+| CC | 1100 1100 | LBLZ | | | Load byte from memory address stored in implicit ZW into BL register |
+| CD | 1100 1101 | LBLS | | | Load byte from memory address stored in implicit S into BL register |
+| CE | 1100 1110 | LBLC | | | Load byte from memory address stored in implicit C into BL register |
+| CF | 1100 1111 | LBLP | | | Load byte from memory address stored in implicit P into BL register |
 | | | | | | |
 | D0 | 1101 0000 | LDBW | #Literal | #Literal | Load literal address into full word of BW register |
 | D1 | 1101 0001 | LDBW | Direct | Direct | Load direct address into full word of BW register |
@@ -341,14 +341,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | D5 | 1101 0101 | LDBW | Word Register, Mod. | Offset | Load indexed register into full word of BW register |
 | D6 | 1101 0110 | ?? | | | |
 | D7 | 1101 0111 | ?? | | | |
-| D8 | 1101 1000 | LDBW | [AW] |  | Load word from memory address stored in AW into BW register |
-| D9 | 1101 1001 | LDBW | [BW] |  | Load word from memory address stored in BW into BW register |
-| DA | 1101 1010 | LDBW | [XW] |  | Load word from memory address stored in XW into BW register |
-| DB | 1101 1011 | LDBW | [YW] |  | Load word from memory address stored in YW into BW register |
-| DC | 1101 1100 | LDBW | [ZW] |  | Load word from memory address stored in ZW into BW register |
-| DD | 1101 1101 | LDBW | [S] | | Load word from memory address stored in S into BW register |
-| DE | 1101 1110 | LDBW | [C] | | Load word from memory address stored in C into BW register |
-| DF | 1101 1111 | LDBW | [P] | | Load word from memory address stored in P into BW register |
+| D8 | 1101 1000 | LBWA | | | Load word from memory address stored in implicit AW into BW register |
+| D9 | 1101 1001 | LBWB | | | Load word from memory address stored in implicit BW into BW register |
+| DA | 1101 1010 | LBWX | | | Load word from memory address stored in implicit XW into BW register |
+| DB | 1101 1011 | LDBW | | | Load word from memory address stored in implicit YW into BW register |
+| DC | 1101 1100 | LBWZ | | | Load word from memory address stored in implicit ZW into BW register |
+| DD | 1101 1101 | LBWS | | | Load word from memory address stored in implicit S into BW register |
+| DE | 1101 1110 | LBWC | | | Load word from memory address stored in implicit C into BW register |
+| DF | 1101 1111 | LBWP | | | Load word from memory address stored in implicit P into BW register |
 | | | | | | |
 | E0 | 1110 0000 | STBL | Store Location |  | Store byte of BL register into PC address (PC)+ <- BL. This is the opposite of C0 |
 | E1 | 1110 0001 | STBL | Direct | Direct | Store byte of BL register into direct address |
@@ -358,14 +358,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | E5 | 1110 0101 | STBL | Word Register, Mod. | Offset | Store byte of BL register into indexed register |
 | E6 | 1110 0110 | ?? | | | |
 | E7 | 1110 0111 | ?? | | | |
-| E8 | 1110 1000 | STBL | [AW] | | Store byte from BL register to memory address stored in AW |
-| E9 | 1110 1001 | STBL | [BW] | | Store byte from BL register to memory address stored in BW |
-| EA | 1110 1010 | STBL | [XW] | | Store byte from BL register to memory address stored in XW |
-| EB | 1110 1011 | STBL | [YW] | | Store byte from BL register to memory address stored in YW |
-| EC | 1110 1100 | STBL | [ZW] | | Store byte from BL register to memory address stored in ZW |
-| ED | 1110 1101 | STBL | [S] | | Store byte from BL register to memory address stored in S |
-| EE | 1110 1110 | STBL | [C] | | Store byte from BL register to memory address stored in C |
-| EF | 1110 1111 | STBL | [P] | | Store byte from BL register to memory address stored in P |
+| E8 | 1110 1000 | SBLA | | | Store byte from implicit BL register to memory address stored in AW |
+| E9 | 1110 1001 | SBLB | | | Store byte from implicit BL register to memory address stored in BW |
+| EA | 1110 1010 | SBLX | | | Store byte from implicit BL register to memory address stored in XW |
+| EB | 1110 1011 | SBLY | | | Store byte from implicit BL register to memory address stored in YW |
+| EC | 1110 1100 | SBLZ | | | Store byte from implicit BL register to memory address stored in ZW |
+| ED | 1110 1101 | SBLS | | | Store byte from implicit BL register to memory address stored in S |
+| EE | 1110 1110 | SBLC | | | Store byte from implicit BL register to memory address stored in C |
+| EF | 1110 1111 | SBLP | | | Store byte from implicit BL register to memory address stored in P |
 | | | | | | |
 | F0 | 1111 0000 | STBW | Store Location | Store Location | Store word of BW register into PC address (PC)+ <- BW. This is the opposite of D0 |
 | F1 | 1111 0001 | STBW | Direct | Direct | Store word of BW register into direct address |
@@ -375,11 +375,11 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | F5 | 1111 0101 | STBW | Word Register, Mod. | Offset | Store word of BW register into indexed register |
 | F6 | 1111 0110 | ?? | | | |
 | F7 | 1111 0111 | ?? | | | |
-| F8 | 1111 1000 | STBW | [AW] | | Store word from BW register to memory address stored in AW |
-| F9 | 1111 1001 | STBW | [BW] | | Store word from BW register to memory address stored in BW |
-| FA | 1111 1010 | STBW | [XW] | | Store word from BW register to memory address stored in XW |
-| FB | 1111 1011 | STBW | [YW] | | Store word from BW register to memory address stored in YW |
-| FC | 1111 1100 | STBW | [ZW] | | Store word from BW register to memory address stored in ZW |
-| FD | 1111 1101 | STBW | [S] | | Store word from BW register to memory address stored in S |
-| FE | 1111 1110 | STBW | [C] | | Store word from BW register to memory address stored in C |
-| FF | 1111 1111 | STBW | [P] | | Store word from BW register to memory address stored in P |
+| F8 | 1111 1000 | SBWA | | | Store word from implicit BW register to memory address stored in AW |
+| F9 | 1111 1001 | SBWB | | | Store word from implicit BW register to memory address stored in BW |
+| FA | 1111 1010 | SBWX | | | Store word from implicit BW register to memory address stored in XW |
+| FB | 1111 1011 | SBWY | | | Store word from implicit BW register to memory address stored in YW |
+| FC | 1111 1100 | SBWZ | | | Store word from implicit BW register to memory address stored in ZW |
+| FD | 1111 1101 | SBWS | | | Store word from implicit BW register to memory address stored in S |
+| FE | 1111 1110 | SBWC | | | Store word from implicit BW register to memory address stored in C |
+| FF | 1111 1111 | SBWP | | | Store word from implicit BW register to memory address stored in P |
