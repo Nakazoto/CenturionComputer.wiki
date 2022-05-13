@@ -48,8 +48,6 @@ If you want to double check how the reverse engineering process is going, please
 | A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
 | A13.12 | A13 other pins, B12, B11, D12, VCC, GND | |
 | | | |
-| D5.10 | Should be M6.19? (beeped as pin 18) | |
-||||
 | M13.1 | AM2901s 17-10 ||
 | M13.2 | AM2901s 17-10 ||
 | M13.3 | AM2901s 17-10 ||
@@ -61,15 +59,10 @@ If you want to double check how the reverse engineering process is going, please
 | M13.12 | Column M ||
 | M13.14 | H11.10-11, 12-15, K11.10, 11, 13, 15 ||
 |||| 
-| D4.14   | D4.4 AND (H11.10-11, 12-15, K11.10, 11, 13, 15) ||
-| D4.5    | F11.15? M13.15? ||
-||||
 | M14.12  | AM2901s pins 22-25 ||
 | M14.14  | AM2901s pins 22-25 ||
 | M14.16  | AM2901s pins 22-25 ||
 | M14.18  | AM2901s pins 22-25 ||
-| M14.3  | AM2901s pins 22-25 ||
-| M14.5  | AM2901s pins 22-25 ||
 | M14.7  | AM2901s pins 22-25 ||
 | M14.9  | AM2901s pins 22-25 ||
 
@@ -93,10 +86,16 @@ If you want to double check how the reverse engineering process is going, please
 | B2.9 | C2.9, E7, E6, E5, Rows 11,12,13,14, Row 15 A-E | C2.9, K11.9 |
 | B2.10 | ground (check pin with 8) | GND |
 ||||
+| D4.14   | D4.4 AND (H11.10-11, 12-15, K11.10, 11, 13, 15) | D4.4, E7.6 |
+| D4.5    | F11.15? M13.15? | F11.15 |
+| D5.10 | Should be M6.19? (beeped as pin 18) | M6.1, M6.19 |
+||||
 | K11.1 | E5/J5/2901 | E5.15, K12.9 |
 | K11.2 | E5/J5/2901 | J5.19, K12.8 |
 | K11.3 | E5/J5/2901 | J5.16, H13.12 |
 ||||
+| M14.3  | AM2901s pins 22-25 | P3.1 |
+| M14.5  | AM2901s pins 22-25 | P3.2 |
 | M5.2 | Column J and K (J10-13, K9, K13) | J8.7(2909), J10.10, K13.2 |
 | M5.5 | Column J and K (J10-13, K9, K13) | J8.9(2909), J10.11, K13.14 |
 | M5.6 | Column J and K (J10-13, K9, K13) | L8.9(2909), K9.9, J11.7 |
