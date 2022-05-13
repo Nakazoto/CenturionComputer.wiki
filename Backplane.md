@@ -17,7 +17,7 @@ Additionally, a NE567 is used to create a phase shifted sine wave based on the m
 # Connector Pinout
 This is the connector pinout for the non-CPU6 slots.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Pinout.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CardEdgeConnectorPinout.png)
 
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
