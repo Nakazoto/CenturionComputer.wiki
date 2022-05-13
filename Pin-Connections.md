@@ -16,12 +16,13 @@ If you want to double check how the reverse engineering process is going, please
 | A14.13 | Column A | |
 | A15.11 | Column A | |
 | | | |
-| C11.2 | GND or pin 1, basic gates within 2 chip radius of D10 | |
+| C11.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
 | C11.3 | C12 14, 13, 12, 11| |
 | C11.4 | C12 14, 13, 12, 11| |
 | C11.5 | C12 14, 13, 12, 11| |
 | C11.6 | C12 14, 13, 12, 11| |
-| C12.2 | GND or pin 1, basic gates within 2 chip radius of D10 | |
+| C11.9 | stop if found: basic gates within 2 chip radius of D10 | |
+| C12.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
 | C12.3 | C11 14, 13, 12, 11 | |
 | C12.4 | C11 14, 13, 12, 11 | |
 | C12.5 | C11 14, 13, 12, 11 | |
@@ -29,21 +30,18 @@ If you want to double check how the reverse engineering process is going, please
 | C12.15 | GND | |
 | C13.2 | 2 chip radius from D12 (basic gates) | |
 | C14.1 | stop if found: D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11 | |
-| C14.3 | C15 output pins 11-14| |
-| C14.6 | C15 output pins 11-14| |
-| C14.10 | C15 output pins 11-14| |
-| C14.11 | C13 pin 15 | |
-| C14.13 | C15 output pins 11-14| |
-| C15.1 | K5 pin 2 or 15, H11 outputs, K11 outputs | |
-| C15.2 | K5 pin 2 or 15, H11 outputs, K11 outputs | |
-| C15.3 | AM2901s 36-39 or C9 output pins | |
-| C15.4 | AM2901s 36-39 or C9 output pins | |
-| C15.5 | AM2901s 36-39 or C9 output pins | | 
-| C15.6 | AM2901s 36-39 or C9 output pins | |
+| C14.3 | stop if found: C15 output pins 11-14| |
+| C14.6 | stop if found: C15 output pins 11-14| |
+| C14.10 | stop if found: C15 output pins 11-14| |
+| C14.11 |  C13 pin 15 | |
+| C14.13 | stop if found:  C15 output pins 11-14| |
+| C15.1 | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
+| C15.2 | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
+| C15.3 | stop if found: AM2901s 36-39 or C9 output pins | |
+| C15.4 | stop if found: AM2901s 36-39 or C9 output pins | |
+| C15.5 | stop if found:AM2901s 36-39 or C9 output pins | | 
+| C15.6 | stop if found:AM2901s 36-39 or C9 output pins | |
 | C15.10 | VCC | |
-| | | |
-| D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Only found K5.15 so far |
-| D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | |
 | | | |
 | A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
 | A13.12 | A13 other pins, B12, B11, D12, VCC, GND | |
@@ -57,7 +55,7 @@ If you want to double check how the reverse engineering process is going, please
 | M13.6 | Column M ||
 | M13.7 | Column M ||
 | M13.12 | Column M ||
-| M13.14 | H11.10-11, 12-15, K11.10, 11, 13, 15 ||
+| M13.14 | Stop if found: H11.10-11, 12-15, K11.10, 11, 13, 15 ||
 |||| 
 | M14.12  | AM2901s pins 22-25 ||
 | M14.14  | AM2901s pins 22-25 ||
@@ -65,11 +63,42 @@ If you want to double check how the reverse engineering process is going, please
 | M14.18  | AM2901s pins 22-25 ||
 | M14.7  | AM2901s pins 22-25 ||
 | M14.9  | AM2901s pins 22-25 ||
+||||
+| D10.3 | Mulitple connections - Same chip pin 5. TBC ||
 
+## Failures
+
+| Chip.Pin | Area | Connections |
+| -------- | ------ | ----------- |
+| D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found |
 
 
 
 ## Verified 2022-05-12
+
+| Chip.Pin | Area | Connections |
+| -------- | ------ | ----------- |
+| M14.3  | AM2901s pins 22-25 | P3.1 |
+| M14.5  | AM2901s pins 22-25 | P3.2 |
+| M5.2 | Column J and K (J10-13, K9, K13) | J8.7(2909), J10.10, K13.2 |
+| M5.5 | Column J and K (J10-13, K9, K13) | J8.9(2909), J10.11, K13.14 |
+| M5.6 | Column J and K (J10-13, K9, K13) | L8.9(2909), K9.9, J11.7 |
+| M5.9 | Column J and K (J10-13, K9, K13) | L8.7(2909), J11.11 |
+| M5.12 | Column J and K (J10-13, K9, K13) | J8.13(2909), J11.10, J13.14 |
+| M5.15 | Column J and K (J10-13, K9, K13) | J8.11(2909), J10.7, J13.2 |
+| M5.16 | Column J and K (J10-13, K9, K13) | L8.11(2909), K9.10, J12.2 |
+| M5.19 | Column J and K (J10-13, K9, K13) | L8.13(2909), K9.11, J12.14 |
+| M15.12  | AM2901s pins 22-25 | P3.7 |
+| M15.14  | AM2901s pins 22-25 | P3.6 |
+| M15.16  | AM2901s pins 22-25 | P3.5 |
+| M15.18  | AM2901s pins 22-25 | P3.3 |
+| M15.3  | AM2901s pins 22-25 | P3.10 |
+| M15.5  | AM2901s pins 22-25 | P3.11 |
+| M15.7  | AM2901s pins 22-25 | P3.12 |
+| M15.9  | AM2901s pins 22-25 | NC? Potential broken trace? |
+| D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | K5.15 |
+
+## Verified 2022-05-11
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
@@ -93,22 +122,3 @@ If you want to double check how the reverse engineering process is going, please
 | K11.1 | E5/J5/2901 | E5.15, K12.9 |
 | K11.2 | E5/J5/2901 | J5.19, K12.8 |
 | K11.3 | E5/J5/2901 | J5.16, H13.12 |
-||||
-| M14.3  | AM2901s pins 22-25 | P3.1 |
-| M14.5  | AM2901s pins 22-25 | P3.2 |
-| M5.2 | Column J and K (J10-13, K9, K13) | J8.7(2909), J10.10, K13.2 |
-| M5.5 | Column J and K (J10-13, K9, K13) | J8.9(2909), J10.11, K13.14 |
-| M5.6 | Column J and K (J10-13, K9, K13) | L8.9(2909), K9.9, J11.7 |
-| M5.9 | Column J and K (J10-13, K9, K13) | L8.7(2909), J11.11 |
-| M5.12 | Column J and K (J10-13, K9, K13) | J8.13(2909), J11.10, J13.14 |
-| M5.15 | Column J and K (J10-13, K9, K13) | J8.11(2909), J10.7, J13.2 |
-| M5.16 | Column J and K (J10-13, K9, K13) | L8.11(2909), K9.10, J12.2 |
-| M5.19 | Column J and K (J10-13, K9, K13) | L8.13(2909), K9.11, J12.14 |
-| M15.12  | AM2901s pins 22-25 | P3.7 |
-| M15.14  | AM2901s pins 22-25 | P3.6 |
-| M15.16  | AM2901s pins 22-25 | P3.5 |
-| M15.18  | AM2901s pins 22-25 | P3.3 |
-| M15.3  | AM2901s pins 22-25 | P3.10 |
-| M15.5  | AM2901s pins 22-25 | P3.11 |
-| M15.7  | AM2901s pins 22-25 | P3.12 |
-| M15.9  | AM2901s pins 22-25 | NC? Potential broken trace? |
