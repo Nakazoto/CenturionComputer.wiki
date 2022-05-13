@@ -82,6 +82,7 @@ If you want to double check how the reverse engineering process is going, please
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found |
+| M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 
 
 
@@ -106,7 +107,6 @@ If you want to double check how the reverse engineering process is going, please
 | M15.3  | AM2901s pins 22-25 | P3.10 |
 | M15.5  | AM2901s pins 22-25 | P3.11 |
 | M15.7  | AM2901s pins 22-25 | P3.12 |
-| M15.9  | AM2901s pins 22-25 | NC? Potential broken trace? |
 | D10.2 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | K5.15 |
 
 ## Verified 2022-05-11
