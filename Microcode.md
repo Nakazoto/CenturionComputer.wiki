@@ -18,7 +18,7 @@ Bit 55 is MSB.
 | 9-8   | J3        |         |  K11 Decoder Input bit 1-2           | |
 | 12-10 | J3        |         |  H11 Decoder Input                   |   |
 | 14-13 | J3        |         |  E7 Decoder Input                    | Pin 3 on decoder grounded |
-| 15    | J3        | J5 pin 2  | Unknown                            |
+| 15    | J3        | J5 pin 2  | K9 multiplexer enable              | Used for conditional calculation |
 | 23-16 | M3        |         |  Low 8 bits of sequencer direct input, constant input to data bus (inverted) | D2/D3 address 13 enables constant. Also used for conditional select |
 | 26-24 | L3        |         |  High 3 bits of sequencer direct input |        |
 | 27    | L3        |         |  Sequencer stack enable (!FE)         |         |
@@ -63,7 +63,8 @@ Bit 55 is MSB.
 | 4       |
 | 5       |
 | 6       | PROM enable?       | 6309 pin 15 possibly
-| 7       | 
+| 7       | Load Nibble Swapper | C11 and C12 |
+
 
 **K11 74LS138**
 | Address | Function           | Notes |
@@ -104,7 +105,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 6       | Unused
 | 7       | Unused
 | 8       | Read Page          | Read the page address (top 7 bits of paged address + card select line)
-| 9       | Read SW1           | Read sense switches (1-4?) and front panel (?) signals
+| 9       | Read SW1           | Read sense switches (1-4?) and condition codes
 | 10      | Read Data Bus      | AM2907s
 | 11      | Read Int Level?    | Enable on 'LS368 tristate inverter H14 (possibly interrupt level) and T18-21 from backplane bus
 | 12      | Read SW2           | Read sense switches (5-8?) and backplane signals
