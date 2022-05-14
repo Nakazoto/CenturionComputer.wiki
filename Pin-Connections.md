@@ -7,7 +7,7 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
-| A2.11 | Five chip radius-ish | |
+| A2.11 | Card edge, Five chip radius-ish | |
 | A14.1 | Column A | |
 | A14.2 | Column A | |
 | A14.4 | Column A | |
@@ -18,7 +18,7 @@ If you want to double check how the reverse engineering process is going, please
 | A15.11 | Column A | |
 | | | |
 | C7.4 | B7.2 ||
-| C8.8 | C7, B7, B8, A8 ||
+| **C8.8** | B9, B10, C7, B7, B8, A8 ||
 | C11.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
 | C11.3 | C12 14, 13, 12, 11| |
 | C11.4 | C12 14, 13, 12, 11| |
@@ -31,14 +31,15 @@ If you want to double check how the reverse engineering process is going, please
 | C12.5 | C11 14, 13, 12, 11 | |
 | C12.6 | C11 14, 13, 12, 11 | |
 | C12.15 | GND | |
-| C13.2 | 2 chip radius from D12 (basic gates) | |
-| C14.1 | stop if found: D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11, K11 | |
+| **C13.2** | D10, 2 chip radius from D12 (basic gates) | |
+| **C14.1** | stop if found: K5, D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11, K11 | |
 | C14.3 | stop if found: C15 output pins 11-14, UD9| |
 | C14.6 | stop if found: C15 output pins 11-14, UD9| |
 | C14.10 | stop if found: C15 output pins 11-14, UD9| |
 | C14.11 |  C13 pin 15 | |
 | C14.13 | stop if found:  C15 output pins 11-14| |
-| C15.1 | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
+| **C14.15** | stop if found: K5, D12, D11, D10, D9, D5 |  |
+| **C15.1** | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
 | C15.2 | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
 | C15.3 | stop if found: AM2901s 36-39 or C9 output pins | |
 | C15.4 | stop if found: AM2901s 36-39 or C9 output pins | |
@@ -49,8 +50,9 @@ If you want to double check how the reverse engineering process is going, please
 | A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
 | A13.12 | A13 other pins, B12, B11, D12, VCC, GND | |
 | | | |
-| L9.3 | E6.9, J7.1 (2909), K7.1 (2909) ||
-| L9.10 | K6 ||
+| **L9.3** | E6.9, J7.1 (2909), K7.1 (2909) ||
+| **L9.10** | K6 ||
+| **H13.6** | K9, L9, M9 ||
 | | | |
 | M13.1 | AM2901s 17-10 ||
 | M13.2 | AM2901s 17-10 ||
