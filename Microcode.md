@@ -63,7 +63,7 @@ Bit 55 is MSB.
 | 4       |
 | 5       |
 | 6       | PROM enable?       | 6309 pin 15 possibly
-| 7       | Load Nibble Swapper | C11 and C12 |
+| 7       | Load Nibble Swapper? | C11 and C12 |
 
 
 **K11 74LS138**
@@ -84,7 +84,7 @@ Bit 55 is MSB.
 | 0       | 
 | 1       | Load MXR           | Load data register used for updating lots of things ('LS377 at C9)
 | 2       | Load RIR           | Load register index ('LS377 at C13)
-| 3       |
+| 3       | Load D9            | Possibly interrupt level? |
 | 4       | Load PTBR          | Load PT Base. Used with address lines for PT entry address
 | 5       | Load MAR           | Load Memory Address Register (outer 'LS669s) from work address register (inner 'LS669s)
 | 6       | Load Seq AR        | Load the sequencer AR. Likely only on the AM2909s
