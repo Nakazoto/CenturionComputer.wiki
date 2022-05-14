@@ -24,7 +24,7 @@ If you want to double check how the reverse engineering process is going, please
 | C11.4 | C12 14, 13, 12, 11| |
 | C11.5 | C12 14, 13, 12, 11| |
 | C11.6 | C12 14, 13, 12, 11| |
-| C11.9 | stop if found: basic gates within 2 chip radius of D10 | |
+| C11.9 | stop if found: H11 pin 15, 14, 13, 12, 11, 10, 9, 7. basic gates within 2 chip radius of D10 | |
 | C12.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
 | C12.3 | C11 14, 13, 12, 11 | |
 | C12.4 | C11 14, 13, 12, 11 | |
