@@ -24,7 +24,7 @@ If you want to double check how the reverse engineering process is going, please
 | C11.4 | C12 14, 13, 12, 11| |
 | C11.5 | C12 14, 13, 12, 11| |
 | C11.6 | C12 14, 13, 12, 11| |
-| C11.9 | stop if found: H11 pin 15, 14, 13, 12, 11, 10, 9, 7. basic gates within 2 chip radius of D10 | |
+| C11.9 | stop if found: H11 pin 7, 15, 14, 13, 12, 11, 10, 9. basic gates within 2 chip radius of D10 | |
 | C12.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
 | C12.3 | C11 14, 13, 12, 11 | |
 | C12.4 | C11 14, 13, 12, 11 | |
@@ -32,10 +32,10 @@ If you want to double check how the reverse engineering process is going, please
 | C12.6 | C11 14, 13, 12, 11 | |
 | C12.15 | GND | |
 | C13.2 | 2 chip radius from D12 (basic gates) | |
-| C14.1 | stop if found: D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11 | |
-| C14.3 | stop if found: C15 output pins 11-14| |
-| C14.6 | stop if found: C15 output pins 11-14| |
-| C14.10 | stop if found: C15 output pins 11-14| |
+| C14.1 | stop if found: D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11, K11 | |
+| C14.3 | stop if found: C15 output pins 11-14, UD9| |
+| C14.6 | stop if found: C15 output pins 11-14, UD9| |
+| C14.10 | stop if found: C15 output pins 11-14, UD9| |
 | C14.11 |  C13 pin 15 | |
 | C14.13 | stop if found:  C15 output pins 11-14| |
 | C15.1 | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
@@ -75,7 +75,7 @@ If you want to double check how the reverse engineering process is going, please
 | D6.2 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
 | D6.15 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
 | D9.13 | self.12, C9 ||
-| D10.3 | Mulitple connections - Same chip pin 5. TBC ||
+| D10.3 | Multiple connections - Same chip pin 5. UC13.2 TBC ||
 
 ## Failures
 
