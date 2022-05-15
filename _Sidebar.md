@@ -6,8 +6,6 @@
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
     * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
-    * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
-    * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 * [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
@@ -18,6 +16,11 @@
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
 * [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
+
+**[CPU6 Micro-architecture]()
+    * [Internal Registers]()
+    * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
+    * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
