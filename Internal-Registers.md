@@ -8,3 +8,5 @@ The CPU6 contains a number of internal registers that are not directly accessibl
 | addr_hi          | UB6, UC6                          | '669       | Bus address high byte           | addr_work_hi     | Address bus  | TBD         |
 | addr_work_lo     | UB2, UC2                          | '669       | Work address low byte           | Addr bus/F/DP?   | addr_lo      | TBD         |
 | addr_work_hi     | UB6, UC6                          | '669       | Work address high byte          | Addr bus/F/DP?   | addr_hi      | TBD         |
+| RIR              | UC13                              | '377       | User register address           | BUS.F            | Reg. RAM addr| E6.2 (LOAD.RIR)|
+| MXR              | UC9                               | '377       | User register value             | BUS.F            | Reg. RAM value| E6.1 (LOAD.MXR)|
