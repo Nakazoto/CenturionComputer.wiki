@@ -72,7 +72,7 @@ If you want to double check how the reverse engineering process is going, please
 | M14.7  | AM2901s pins 22-25 ||
 | M14.9  | AM2901s pins 22-25 ||
 ||||
-| D4.4 | R-Array R7 or R4 (in the K6 area) and the DIP switch ||
+| D4.4 | R-Array R7 or R4 (in the K6 area) to P7 and the DIP switch ||
 | D6.1 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
 | D6.2 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
 | D6.15 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
