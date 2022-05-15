@@ -1,4 +1,6 @@
-The CPU6 contains a number of internal registers that are not directly accessible through user code.
+# CPU6 Internal Registers
+
+The CPU6 contains a number of internal registers that are under microprogram control. Most of these registers are not user accessible.
 
 | Register name    | Board designator(s)               | Device(s)  | Function                        | Input            | Output       | Load enable |
 |------------------|-----------------------------------|------------|---------------------------------|------------------|--------------|-------------|
