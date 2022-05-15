@@ -17,7 +17,7 @@
 * [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
-**[CPU6 Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)
+**[CPU6 Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)**
     * [Internal Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Internal-Registers)
     * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
     * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
