@@ -13,9 +13,11 @@ The [Verilog](https://en.wikipedia.org/wiki/Verilog) implementation has been tes
 
 The build process is straightforward:
 
-> cd Verilog
-> iverilog -o CPU6TestBench CPU6TestBench.v
-> vvp CPU6TestBench
+`cd Verilog`
+
+`iverilog -o CPU6TestBench CPU6TestBench.v`
+
+`vvp CPU6TestBench`
 
 The simulation output is saved in the Verilog/vcd directory. It can be viewed using [GTK Wave](http://gtkwave.sourceforge.net/).
 
