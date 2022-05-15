@@ -12,4 +12,4 @@ The CPU6 contains a number of internal registers that are under microprogram con
 | WAR_MSB          | UB6, UC6                          | '669       | Work address high byte          | Addr bus/F/DP?   | addr_hi      | TBD         |
 | RIR              | UC13                              | '377       | User register address           | BUS.F            | Reg. RAM addr| E6.2 (LOAD.RIR)|
 | RR               | UC9                               | '377       | User register value             | BUS.F            | Reg. RAM value| E6.1 (LOAD.MXR)|
-| CCR              | M12                               |            | Condition codes                 |                  |              | E6.7 (LOAD.DB)|
+| CCR              | M12                               | '378       | Condition codes                 |                  |              | E6.7 (LOAD.DB)|
