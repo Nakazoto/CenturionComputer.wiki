@@ -35,4 +35,4 @@
 
 **[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
 
-**[Emulators](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators)**
+**[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
