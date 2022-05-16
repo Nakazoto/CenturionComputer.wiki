@@ -31,7 +31,7 @@ Additionally, the CPU6 uses the AM2900 architecture in conjunction with some pre
 Basic layout information here.
 
 # Schematic
-Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. They're work has been absolutely mind-blowing, and it's stunning what they've been capable of.
+Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. Their work has been absolutely mind-blowing, and it's stunning what they've been capable of.
 
 [Sjsoftware's Github](https://github.com/sjsoftware/centurion-cpu6)
 
