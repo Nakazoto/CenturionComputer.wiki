@@ -31,12 +31,20 @@ Additionally, the CPU6 uses the AM2900 architecture in conjunction with some pre
 Basic layout information here.
 
 # Schematic
-This schematic was reverse engineered through the incredible effort of Sjsoftware based solely on pictures and an uncanny level of intuition. 
+Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. They're work has been absolutely mind-blowing, and it's stunning what they've been capable of.
 
-Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+[Sjsoftware's Github](https://github.com/sjsoftware/centurion-cpu6)
 
+[Meisaka's Github](https://github.com/Meisaka/CenMiniCom)
+
+Right click and "Save As..." or "Open Image in New Tab" to see full resolution of schematics. Visit their Github for the original files to the most up to date and highest resolution files.
+
+Sjsoftware's WIP Schematic
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6schematic_20220501.png)
 
+Meisaka's WIP Schematic
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/MeisakaSchema.png)
+
 # Notable ICs
-Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
+Here is a list of notable ICs used on the CPU6 with links to their datasheets. Standard 7400 series logic chips are not included in this list.
 
