@@ -158,8 +158,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 29 | 0010 1001 | DCAL | | | Decrement byte of implicit AL register |
 | 2A | 0010 1010 | CLAL | | | Clear byte of implicit AL register |
 | 2B | 0010 1011 | IVAL | | | Invert byte of implicit AL register |
-| 2C | 0010 1100 | SRAL | | | Shift byte of implicit AL register left |
-| 2D | 0010 1101 | SLAL | | | Shift byte of implicit AL register right |
+| 2C | 0010 1100 | SRAL | | | Shift byte of implicit AL register right |
+| 2D | 0010 1101 | SLAL | | | Shift byte of implicit AL register left |
 | 2E | 0010 1110 | ?? | | | Memory mapping? |
 | 2F | 0010 1111 | ?? | | | DMA? |
 | | | | | | |
