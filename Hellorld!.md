@@ -45,6 +45,13 @@ Code:
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SWTPC_Hex.jpg)
 
+#Cactus
+This one is very cool, not because of the code (it's really just PRINT "HELLORLD!" because it's running Basic), but because of what it's running on: The Cactus. The Cactus is homebrew 8-bit computer designed and built from the ground up by the talented CommodoreZ using individual cards that were all hand-wired on perfboard. At the heart is a W65C02S @ 1MHz with 32k SRAM, 2k NVRAM, a 16K EPROM and a host of other brilliant stuff. The front panel blinkenlights are a epic, but there is serial support, which means this homebrew can not only run OSI Basic, but also display "Hellorld!" on a terminal!
+
+[More on Cactus here!](https://commodorez.com/cactus.html#C2)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Cactus.jpg)
+
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
 
