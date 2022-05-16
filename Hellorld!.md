@@ -28,11 +28,12 @@ Code:
 
 `0000: 50 0B 06 00 27 05 02 06 E1 5F 60 48 65 6C 6C 6F 72 6C 64 21 0D 0A`
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Sharman_Hex.jpg)
 
 [James Sharman's Excellent Channel](https://www.youtube.com/c/weirdboyjim)
 
 [Running Hellorld!](https://youtu.be/cKe8Qtyswo4)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Sharman_Hex.jpg)
 
 # SWTPC 6800
 The SWTPC is a brilliant little machine built by a company out of San Antonio (being a Texan, I may be a bit biased), but my good buddy David is slowly bringing one of his SWTPCs back to life, and of course, the best way to test a machine out is by punching in "Hellorld!" The code from 0x0000 to 0x000D is the ASCII representation of "Hellorld!" and from 0x000E to 0x0016 is the actual program, which just runs a ROM subroutine to print characters to the terminal until it sees "04."
