@@ -53,6 +53,18 @@ This one is very cool, not because of the code (it's really just PRINT "HELLORLD
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Cactus.jpg)
 
+# SEL810A
+Aint nothing like getting an oil and gas pipeline mini-computer from the 60s to print "Hellorld!" which is exactly what SomeComputerGuy did, and it's every bit as glorious as it sounds! Not only that, he got it to literally print using an ASR33 teletype as the terminal! The SEL810A is a beautiful "little" minicomputer that's actually built using discrete transistor cards that plug into wire-wrapped backplanes. The machine is surprisingly reliable for creeping up on 70 years old, and it's an absolute work of art inside!
+
+[Here's a video of this very SEL810A running Lunar Lander}(https://youtu.be/L743MjJthHY)
+
+Code:
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SEL810A_code.png)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SEL810A.jpg)
+
+
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
 
