@@ -18,20 +18,40 @@ Multiwrie construction is essentially an early method of achieving essentially a
 
 This did however come with some drawbacks. The Multiwire boards are incredibly fragile. Any flexing can cause the internal enameled wire to snap, essentially severing a trace. Not only does this cause failures or erratic behavior, the fault is incredibly difficult to trace down and troubleshoot, especially so without a full-fledged schematic for the CPU6. 
 
-# Instruction List and Microcode
-A nearly full instruction list has been created based on some documentation that was found for the Eldorado Electrodata Corporation EE200 CPU, which we believe was a predecessor of the Centurion CPU4. The CPU5 and CPU6 do feature some differences, and we're not 100% certain what those differences are exactly yet, but as the machine becomes more and more usable, we are hopeful that we can nail down a complete instruction set. Click hte link below for more information.
 
-[CPU6 Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+# Instruction List
+A nearly full instruction list has been created based on some documentation that was found for the Eldorado Electrodata Corporation EE200 CPU, which we believe was a predecessor of the Centurion CPU4. The CPU5 and CPU6 do feature some differences, and we're not 100% certain what those differences are exactly yet, but as the machine becomes more and more usable, we are hopeful that we can nail down a complete instruction set. 
+
+Instructions are constructed a nibble at a time, like a Build a Bear. The high nibble of the high byte determines what kind of operation is being executed. It should be noted that the lowest bit of the high nibble determines whether we are doing a byte operation or a word operation (excluding Control, Branch, X register and Jump operations). 
+
+Instructions can be either 1-byte, 2-byte or 3-byte depending on the type of instruction. The second or third byte (if present) are related to addressing, or directing the instruction as to which location in memory to act upon. Addressing can be either implicit or explicit. Implicit means that no addressing is specified, and that specific instruction operates on only one specific location. Explicit means the programmer must state which location they will perform the operation on.
+
+[Click here for more information on CPU6 Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+
+For example, this is the WriteString subroutine from the DIAG board that we used when printing "[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)"
+
+| Hex | OpCode | Address | Note |
+| -------- | ---- | -------- | ----------------- |
+| 81 f2 00 | LDAL | (0xf200) | Load direct address 0xf200 into byte of AL register |
+| 2c | SRAL |  | Shift byte of implicit register AL left |
+| 2c | SRAL |  | Shift byte of implicit register AL left |
+| 11 f9 | BNL | (PC-0x06) | Branch if link not set to 6 bytes behind program counter |
+| 85 41 | LDAL | XW, 1 | Use register XW as address and load into AL, then increment XW after |
+| 15 01 | BNZ | (PC+0x01) | Branch if not equal to zero to 0x01 bytes ahead current PC |
+| 09 | RSR |  | Return from subroutine |
+| a1 f2 01 | STAL | (0xf201) | Store byte of AL register directly into address 0xf201 |
+| 73 ef | JMP | (PC-0x11) | Jump to 11 bytes behind current PC |
 
 
 # Basic Layout and Micro-architecture
 The Centurion CPU6 is a [microcoded](https://en.wikipedia.org/wiki/Microcode) architecture. It uses two Am2909s and one Am2911 microcode sequencers to form an 11-bit microcode address. That address drives seven 1kB EPROMs to produce a 56-bit [microword](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode). The microword drives the inputs of a pipeline register. The pipeline register produces register/bus enables, Am2901 ALUs control signals, sequencer multiplexer signals, sequencer next address, and an 8-bit constant.
 
+[Click here for more information on the Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture).
+
 Below is a diagram of the CPU6 data path with enable signals. The enable signals are all generated from the microsequencer pipeline register under microprogram control.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout.png)
 
-[Click this link for more information on the Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture).
 
 # Schematic
 Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. Their work has been absolutely mind-blowing, and it's stunning what they've been capable of.
