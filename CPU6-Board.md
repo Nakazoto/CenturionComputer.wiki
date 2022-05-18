@@ -23,12 +23,15 @@ A nearly full instruction list has been created based on some documentation that
 
 [CPU6 Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
 
-Additionally, the CPU6 uses the AM2900 architecture in conjunction with some pretty unique microcode to essentially emulate the CPU4 as well as introduce new instructions and capability all while remaining backwards compatible. The majority of the microcode work has been done by some very brilliant members on the Discord, most notably Sjsoftware, Chris Giorgi and Opposing_Solo.
 
-[CPU6 Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
+# Basic Layout and Micro-architecture
+The Centurion CPU6 is a [microcoded](https://en.wikipedia.org/wiki/Microcode) architecture. It uses two Am2909s and one Am2911 microcode sequencers to form an 11-bit microcode address. That address drives seven 1kB EPROMs to produce a 56-bit [microword](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode). The microword drives the inputs of a pipeline register. The pipeline register produces register/bus enables, Am2901 ALUs control signals, sequencer multiplexer signals, sequencer next address, and an 8-bit constant.
 
-# Basic Layout
-Basic layout information here.
+Below is a diagram of the CPU6 data path with enable signals. The enable signals are all generated from the microsequencer pipeline register under microprogram control.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout.png)
+
+[Click this link for more information on the Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture).
 
 # Schematic
 Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. Their work has been absolutely mind-blowing, and it's stunning what they've been capable of.
