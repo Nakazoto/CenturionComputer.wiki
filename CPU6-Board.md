@@ -48,7 +48,7 @@ The Centurion CPU6 is a [microcoded](https://en.wikipedia.org/wiki/Microcode) ar
 
 [Click here for more information on the Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture).
 
-Below is a diagram of the CPU6 data path with enable signals. The enable signals are all generated from the microsequencer pipeline register under microprogram control.
+Below is a diagram of the CPU6 data path with enable signals. The enable signals are all generated from the microsequencer pipeline register under microprogram control. This diagram was reverse engineered through truly mind-boggling work by Opposing_Solo. [Check out their Github on the project here!](https://github.com/msiddalingaiah/Centurion).
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout.png)
 
