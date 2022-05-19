@@ -31,7 +31,7 @@ Code:
 
 [James Sharman's Excellent Channel](https://www.youtube.com/c/weirdboyjim)
 
-[Running Hellorld!](https://youtu.be/cKe8Qtyswo4)
+[The Sharman CPU Running Hellorld!](https://youtu.be/cKe8Qtyswo4)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Sharman_Hex.jpg)
 
