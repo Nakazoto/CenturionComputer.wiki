@@ -66,7 +66,7 @@ The DIAG board has four ROMs that hold the code for the diagnostic tests as well
 
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| DIAG | F1 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F1_Rev_1.0.BIN) |
-| DIAG | F2 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F2_Rev_1.0.BIN) |
-| DIAG | F3 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F3_Rev_1.0.BIN) |
-| DIAG | F4 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F4_1133CMD.BIN) |
+| DIAG | F1 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F1_Rev_1.0.BIN) |
+| DIAG | F2 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F2_Rev_1.0.BIN) |
+| DIAG | F3 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F3_Rev_1.0.BIN) |
+| DIAG | F4 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F4_1133CMD.BIN) |
