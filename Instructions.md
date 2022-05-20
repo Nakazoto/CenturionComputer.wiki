@@ -25,11 +25,27 @@ BW = 2, BH = 2, BL = 3
 
 # Contexts
 
-Each register and the flags appears to exist in 16 contexts and these contexts are mapped between 0x0000 and 0x00FF 16 bytes per context starting with context 0 and working upwards. The registers are stored in the memory in the order given above. Writing to the memory of another context updates the registers for that context. Writing to the memory for your own context appears to change the register value except for PC and the unknown extra register. Possibly PC is cached/reloaded on a context switch.
+Each register and the flags appears to exist in 16 contexts and these contexts are mapped between 0x0000 and 0x00FF 16 bytes per context starting with context 0 and working upwards. The registers are stored in the memory in the order given above. Writing to the memory of another context updates the registers for that context. Writing to the memory for your own context appears to change the register value except for P and C.
 
 The processor starts in context 0. Context 15 is used by what appears to be a syscall instruction, context 6 is used by the MUX interrupt test, context 1 is used programmatically during MMU testing.
 
 Interrupts (or at least the one sample we have) are processed by a hardware triggered context switch, the execution of code in the new context, and then an 0x0A instruction.
+
+## Context Register
+
+The context register holds the previous IPL, the condition codes and the Page Table base register.
+
+The register organisation is as follows
+
+| Bit(s) | Function |
+|--------|----------|
+| 15-12  | Previous IPL |
+| 11-8   | Unknown, not used? |
+| 7      | Value (Zero) |
+| 6      | Minus (Sign) |
+| 5      | Fault (Overflow) |
+| 4      | Link (Carry) |
+| 3-0    | Page Table Base for context |
 
 # Instruction Organization
 Instructions are constructed a nibble at a time, like a Build a Bear. The high nibble of the high byte determines what kind of operation is being executed. It should be noted that the lowest bit of the high nibble determines whether we are doing a byte operation or a word operation (excluding Control, Branch, X register and Jump operations). For example, 0x8 is 1000 in binary and is a byte operation. 0x9 is 1001 in binary and is a word operation. Both operation load the A register, but the low bit being either "0" or "1" is what determines whether we are loading a byte or word.
@@ -127,7 +143,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 0C | 0000 1100 | ELO | | | Enable Link Out |
 | 0D | 0000 1101 | PCX | | | Transfer PC to X |
 | 0E | 0000 1110 | DLY | | | Delay 4.5 ms |
-| 0F | 0000 1111 | SYSRET | | |  Return from Syscall (pops a byte, then the new value of rt, then a byte, then the new ipl)|
+| 0F | 0000 1111 | SYSRET | | |  Return from Syscall (pops a byte, then the new value of X, then the new IPL, then the new Page Table Base)|
 | | | | | | |
 | 10 | 0001 0000 | BL | PC+N | | Branch if Link/Carry Set |
 | 11 | 0001 0001 | BNL | PC+N | | Branch if Link/Carry not Set|
