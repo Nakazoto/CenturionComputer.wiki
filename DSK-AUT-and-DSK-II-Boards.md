@@ -22,5 +22,14 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 # Schematics
 No schematics have been reverse engineered for this board at this time.
 
+# ROM Backups
+The only ROM on the DSK/AUT board is the MM1702 Ceramic EPROM in the center of the board that contains the bootstrap code for CPU4 systems. The DSK/AUT and DSKII board work in tandem to interface with the [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive).
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/DSK_ROM_Loc.jpg)
+
+| Board | Location | Usage | IC | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| DSK/AUT | E4 | Bootstrap | MM1702 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DSK_E4) |
+
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
