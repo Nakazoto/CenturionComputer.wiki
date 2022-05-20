@@ -25,17 +25,17 @@ It should be noted that these ROM files look very suspect. It is highly likely t
 
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| CMD | A7 | Microcode | TBP18S030 | Link |
-| CMD | B2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L1) |
-| CMD | B3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L2) |
-| CMD | C2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L3) |
-| CMD | C3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L4) |
-| CMD | D2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L5) |
-| CMD | D3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L6) |
-| CMD | E2 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L7) |
-| CMD | E3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD-TBP28S86AN-L8) |
-| CMD | F12 | Microcode | 6309 | Link |
-| CMD | H15 | Microcode | TBP18S030 | Link |
+| CMD | A7 | Microcode | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_A7) |
+| CMD | B3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_B311) |
+| CMD | C3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_C311) |
+| CMD | D3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_D311) |
+| CMD | DC3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_DC311) |
+| CMD | E3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_E311) |
+| CMD | ED3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_ED311) |
+| CMD | F3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_F311) |
+| CMD | HF3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_HF311) |
+| CMD | F12 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_F12-11) |
+| CMD | H15 | Microcode | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_H15) |
 
 # FFC
 
@@ -48,7 +48,7 @@ The only ROM on the DSK/AUT board is the MM1702 Ceramic EPROM in the center of t
 
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| DSK/AUT | E4 | Bootstrap | MM1702 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DSK-MM1702A) |
+| DSK/AUT | E4 | Bootstrap | MM1702 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DSK_E4) |
 
 # Backplane
 The only ROM on the backplane is the TBP18S42 (or 6349) mask ROM that contains the bootstrap code for CPU5 and CPU6 systems.
@@ -66,7 +66,7 @@ The DIAG board has four ROMs that hold the code for the diagnostic tests as well
 
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| DIAG | F1 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F1_Rev_1.0.BIN) |
-| DIAG | F2 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F2_Rev_1.0.BIN) |
-| DIAG | F3 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F3_Rev_1.0.BIN) |
-| DIAG | F4 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F4_1133CMD.BIN) |
+| DIAG | F1 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F1_Rev_1.0.BIN) |
+| DIAG | F2 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F2_Rev_1.0.BIN) |
+| DIAG | F3 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F3_Rev_1.0.BIN) |
+| DIAG | F4 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DIAG_F4_1133CMD.BIN) |
