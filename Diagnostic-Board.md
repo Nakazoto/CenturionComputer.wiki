@@ -1,6 +1,6 @@
 # Diagnostic Board
 
-The diagnostic board is a custom board built by Centurion technicians to make troubleshooting systems on site easier. It was designed to be compatible with CPU5 and CPU6 systems, as well as be capable of being expanded for future CPU7+ systems. However, the company went bankrupt before any further revisions could me made. As such, only one revision exists. The board documented here is serial number P02. All of the test code is stored in the four ROMs in the sockets. See the [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups) page for copies of the ROM data.
+The diagnostic board is a custom board built by Centurion technicians to make troubleshooting systems on site easier. It was designed to be compatible with CPU5 and CPU6 systems, as well as be capable of being expanded for future CPU7+ systems. However, the company went bankrupt before any further revisions could me made. As such, only one revision exists. The board documented here is serial number P02. All of the test code is stored in the four ROMs in the sockets. See the [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups) page or scroll to the bottom for copies of the ROM data.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
