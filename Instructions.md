@@ -127,7 +127,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 0C | 0000 1100 | ELO | | | Enable Link Out |
 | 0D | 0000 1101 | PCX | | | Transfer PC to X |
 | 0E | 0000 1110 | DLY | | | Delay 4.5 ms |
-| 0F | 0000 1111 | ?? | | |  Return from Syscall or similar (pops a byte, then the new value of rt, then a byte, then the new ipl)|
+| 0F | 0000 1111 | SYSRET | | |  Return from Syscall (pops a byte, then the new value of rt, then a byte, then the new ipl)|
 | | | | | | |
 | 10 | 0001 0000 | BL | PC+N | | Branch if Link/Carry Set |
 | 11 | 0001 0001 | BNL | PC+N | | Branch if Link/Carry not Set|
