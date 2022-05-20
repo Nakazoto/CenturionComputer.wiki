@@ -24,6 +24,7 @@
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
+* [CUETOS](https://github.com/Nakazoto/CenturionComputer/wiki/CUETOS)
 
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
 * [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
