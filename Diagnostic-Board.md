@@ -77,6 +77,17 @@ This schematic was reverse engineered by tracing out each individual line on the
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/DIAG_Card_Schematic_v1.5.png)
 
+# ROM Backups
+The DIAG board has four ROMs that hold the code for the diagnostic tests as well as the Test Operating System (TOS). ROM F1 contains all the standard tests that show through the hex displays as well as TOS. ROMs F2, F3 and F4 contain all the Auxiliary Tests (0D) that are run through the terminal.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/DIAG_ROM_Loc.jpg)
+
+| Board | Location | Usage | IC | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| DIAG | F1 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F1_Rev_1.0.BIN) |
+| DIAG | F2 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F2_Rev_1.0.BIN) |
+| DIAG | F3 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F3_Rev_1.0.BIN) |
+| DIAG | F4 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F4_1133CMD.BIN) |
 
 # Notable ICs
 
