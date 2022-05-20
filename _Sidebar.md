@@ -13,9 +13,9 @@
 * * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
 * [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
+* [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
 * [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
-* [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 
 **[CPU6 Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)**
 * [Internal Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Internal-Registers)
