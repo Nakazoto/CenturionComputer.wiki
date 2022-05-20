@@ -22,5 +22,27 @@ Basic layout information here.
 # Schematic
 No schematics have been reverse engineered for this board at this time.
 
+# ROM Backups
+The FFC board contains 12 ROMs in total, 9 on the primary board, and 3 on the secondary board. There was a lot of water damage around the H6, H7 and H8 area on the board, and the ROMs were in rough shape. Getting clean reads was spotty at best, but I believe that the data shown here is all correct. With the exception of ROM A3. It did not have any water damage, but refused to put out any meaningful data.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/FFC_F_ROM_Loc.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/FFC_B_ROM_Loc.jpg)
+
+| Board | Location | Usage | IC | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| FFC | H1 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H1) |
+| FFC | H2 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H2) |
+| FFC | H3 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H3) |
+| FFC | H4 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H4) |
+| FFC | H5 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H5) |
+| FFC | H6 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H6) |
+| FFC | H7 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H7) |
+| FFC | H8 | Microcode | 82S181 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_H8) |
+| FFC | A3 | Microcode/Logic? | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC_A3(Bad)) |
+| FFC | A4 | Microcode/Logic? | TBP28L22 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC(B)_A4) |
+| FFC | B3 | Microcode/Logic? | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC(B)_B3) |
+| FFC | J7 | Microcode/Logic? | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC(B)_J7) |
+
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
