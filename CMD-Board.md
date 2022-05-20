@@ -18,12 +18,31 @@ Multiwrie construction is essentially an early method of achieving essentially a
 
 This did however come with some drawbacks. The Multiwire boards are incredibly fragile. Any flexing can cause the internal enameled wire to snap, essentially severing a trace. Not only does this cause failures or erratic behavior, the fault is incredibly difficult to trace down and troubleshoot, especially so without a full-fledged schematic for the CMD board. 
 
-
 # Basic Layout
-Basic layout information here.
+At this moment, we do not know anything about the basic layout of the CMD board.
 
 # Schematic
 No schematics have been reverse engineered for this board at this time.
+
+# ROM Backups
+The CMD board contains 11 ROMs in total that make up the microcode for interfacing with the [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive). 
+It should be noted that these ROM files look very suspect. It is highly likely that some or all of the ROM files are bad or corrupt in some way.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/CMD_ROM_Loc.jpg)
+
+| Board | Location | Usage | IC | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| CMD | A7 | Microcode | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_A7) |
+| CMD | B3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_B311) |
+| CMD | C3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_C311) |
+| CMD | D3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_D311) |
+| CMD | DC3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_DC311) |
+| CMD | E3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_E311) |
+| CMD | ED3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_ED311) |
+| CMD | F3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_F311) |
+| CMD | HF3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_HF311) |
+| CMD | F12 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_F12-11) |
+| CMD | H15 | Microcode | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_H15) |
 
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
