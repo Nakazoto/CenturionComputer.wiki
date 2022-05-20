@@ -38,14 +38,15 @@ Peripherals:
 The only peripheral card we have come across is the Printer card, used to interface with a line printer. 
 
 # Links
-* [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
-* CPU6 Board
-* DSK/AUT and DSKII Boards
-* CMD Board
-* MEM Board
-* MUX Board
+* [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
+    * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+* [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)
+* [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
+* [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
+* [MEM Board](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board)
+* * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
+* [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
-* FFC Board
-* [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
-* Front Panel
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
+* [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
+* [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
