@@ -1,9 +1,11 @@
 # Backplane
 The backplane for the original CPU4 model was very simple, however for the CPU5 and CPU6 models, the backplane gained additional logic for the newly positioned bootstrap ROM as well as interfacing with the front panel. The backplane shown here is for a CPU6 system.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/BUS_F.JPG)
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/BUS_B.JPG)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/BUS_F_corrected.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/BUS_B_corrected.JPG)
 
 # Schematic
 This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
