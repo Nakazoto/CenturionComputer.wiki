@@ -139,7 +139,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 08 | 0000 1000 | CL | | | Complement Link |
 | 09 | 0000 1001 | RSR | | | Return from subroutine |
 | 0A | 0000 1010 | RI | | | Return from interrupt |
-| 0B | 0000 1011 | RIM| | | Return from Interrupt Modified |
+| 0B | 0000 1011 | RIM| | | Return from Interrupt Modified. Possibly illegal instruction on the CPU6 |
 | 0C | 0000 1100 | ELO | | | Enable Link Out |
 | 0D | 0000 1101 | PCX | | | Transfer PC to X |
 | 0E | 0000 1110 | DLY | | | Delay 4.5 ms |
@@ -253,7 +253,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 73 | 0111 0011 | JMP | PC+N | | Jump to direct Program Counter offset by N address |
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
 | 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
-| 76 | 0111 0110 | SYSCALL | | | Call interrupt level 15 |
+| 76 | 0111 0110 | SYSCALL(?) | | | Turn on CPU Line 6 |
 | 77 | 0111 0111 | ?? | | | |
 | 78 | 0111 1000 | JSR | #Literal | #Literal | Jump to subroutine at literal address (Not possible?) |
 | 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
@@ -270,7 +270,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 83 | 1000 0011 | LDAL | PC+N |  | Load direct Program Counter offset by N address into byte of AL register |
 | 84 | 1000 0100 | LDAL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of AL register |
 | 85 | 1000 0101 | LDAL | Word Register, Mod. | Offset | Load indexed register into byte of AL register |
-| 86 | 1000 0110 | ?? | | | |
+| 86 | 1000 0110 | ?? | | | Turn off CPU line 6 |
 | 87 | 1000 0111 | ?? | | | |
 | 88 | 1000 1000 | LALA | |  | Load byte from memory address stored in implicit AW into AL register |
 | 89 | 1000 1001 | LALB | |  | Load byte from memory address stored in implicit BW into AL register |
@@ -287,7 +287,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 93 | 1001 0011 | LDAW | PC+N | | Load direct Program Counter offset by N address into full word of AW register |
 | 94 | 1001 0100 | LDAW | [PC+N] | | Load indirect Program Counter offset by N address into full word of AW register |
 | 95 | 1001 0101 | LDAW | Word Register, Mod. | Offset | Load indexed register into full word of AW register |
-| 96 | 1001 0110 | ?? | | | |
+| 96 | 1001 0110 | ?? | | | Turn off CPU Line 4 |
 | 97 | 1001 0111 | ?? | | | |
 | 98 | 1001 1000 | LAWA | | | Load word from memory address stored in implicit AW into AW register |
 | 99 | 1001 1001 | LAWB | | | Load word from memory address stored in implicit BW into AW register |
@@ -304,7 +304,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | A3 | 1010 0011 | STAL | PC+N | | Store byte of AL register into direct Program Counter offset by N address |
 | A4 | 1010 0100 | STAL | [PC+N] | | Store byte of AL register into indirect Program Counter offset by N address |
 | A5 | 1010 0101 | STAL | Word Register, Mod. | Offset | Store byte of AL register into indexed register |
-| A6 | 1010 0110 | ?? | | | |
+| A6 | 1010 0110 | ?? | | | Turn on CPU line 4 |
 | A7 | 1010 0111 | ?? | | | |
 | A8 | 1010 1000 | SALA | | | Store byte from implicit AW register to memory address stored in AW |
 | A9 | 1010 1001 | SALB | | | Store byte from implicit AW register to memory address stored in BW |
