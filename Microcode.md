@@ -112,3 +112,16 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 13      | Constant           | Constant from microcode word (inverted)
 | 14      | Unused
 | 15      | Unused
+
+** F11 lines **
+
+| Address | B select | Function |
+|---------|----------|----------|
+| 0       | 0, 1     | Interrupt enable (on = enabled) |
+| 1       | 2, 3     | |
+| 2       | 4, 5     | |
+| 3       | 6, 7     | |
+| 4       | 8, 9     | |
+| 5       | 10, 11   | |
+| 6       | 12, 13   | |
+| 7       | 14, 15   | |
