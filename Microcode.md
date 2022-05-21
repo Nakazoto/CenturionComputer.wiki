@@ -125,3 +125,42 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 5       | 10, 11   | |
 | 6       | 12, 13   | Controlled by 76/86 instructions |
 | 7       | 14, 15   | Controlled by 96/A6 instructions |
+
+## Significant Addresses
+
+This is an incomplete list of significant addresses in the CPU6 microcode
+
+| Address | Label | Function |
+|---------|-------|----------|
+| 000     | | Microcode start address |
+| 07e     | | Page Table Entry initialisation in bootstrap |
+| |
+| 100     | | Instruction loop start. Some instructions restart the instruction loop at 101 |
+| 101     | | Instruction loop start. Some instructions restart the instruction loop at 100. NOP entry |
+| 105     | | CPU trap handler microcode? |
+| |
+| 107     | | ?? BEP entry - is this still BEP? |
+| 119     | | SF entry |
+| 14f     | | RF entry |
+| 156     | | BGZ entry |
+| 17b     | | CL entry |
+| 17e     | | PCX entry |
+| 185     | | SL entry |
+| 18b     | | Privileged instruction entry |
+| 18e     | | RIM entry (illegal instruction?) |
+| 193     | | RSR entry |
+| 1af     | | RF entry |
+| 1ba     | | ?? BTM entry - is this still BTM? |
+| 1ca     | | ?? ELO entry - is this still ELO? |
+| 1ce     | | BS4 entry |
+| 1de     | | BS3 entry |
+| 1ee     | | BS2 entry |
+| 1f9     | | BLE entry |
+| 1fa     | | BM/BP entry |
+| 1fb     | | BZ/BNZ entry |
+| 1fc     | | BF/BNF entry |
+| 1fd     | | BL/BNL entry |
+| 1fe     | | BS1 entry |
+| |
+| 48e     | | Save PC to register indexed by r09 in current IPL |
+| 76c     | | Test Q for zero |
