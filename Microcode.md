@@ -35,9 +35,9 @@ Bit 55 is MSB.
 | 50-48 | K3        |         |  AM2901 A Register Select bit 3-1       | Confirm K5 pins 19 and 6 to AM2901 pins 3 and 1 |
 | 51    | K3        |         |  Shift/Carry input to AM2901 mux S0     |         |
 | 52    | K3        |         |  Shift/Carry input to AM2901 mux S1     | Confirm K5 pin 12 to F6 pin 2 |
-| 53    | K3        | K5 pin 15 |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12. Check from K5 pin 15 |
-| 54    | K3        |           |  Sequencer 4-7 mux select S1/2          | Combines with bit 32 |
-| 55    | K3        | K5 pin 2  |  Unknown.                               | Possibly select for flow control, maybe 'LS153 at J12. Check from K5 pin 2 |
+| 53    | K3        | K5 pin 15 |  Hi/Low Register.                     | Controls whether high or low byte is read/written during register access |
+| 54    | K3        |           |  Sequencer 4-7 mux select S1/2        | Combines with bit 32 |
+| 55    | K3        | K5 pin 2  |  Register at IPL                      | Determines whether Register index or IPL is used for register access |
 
 ### Decoder enable lines
 
@@ -117,11 +117,11 @@ Note that these addresses get decoded before storage in the pipeline register an
 
 | Address | B select | Function |
 |---------|----------|----------|
-| 0       | 0, 1     | Interrupt enable (on = enabled) |
+| 0       | 0, 1     | Interrupt enable (on = enabled). Controlled by EI/DI instructions |
 | 1       | 2, 3     | |
 | 2       | 4, 5     | |
 | 3       | 6, 7     | |
 | 4       | 8, 9     | |
 | 5       | 10, 11   | |
-| 6       | 12, 13   | |
-| 7       | 14, 15   | |
+| 6       | 12, 13   | Controlled by 76/86 instructions |
+| 7       | 14, 15   | Controlled by 96/A6 instructions |
