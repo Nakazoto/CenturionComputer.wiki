@@ -9,7 +9,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 
 # Schematic
-This schematic was reverse engineered by tracing out each individual line on the board itself. The schematic is only around 25% trace and therefore very, very incomplete. There may also be large errors present.
+This schematic was reverse engineered by tracing out each individual line on the board itself. The schematic is only around 25% traced out and therefore very, very incomplete. There may also be large errors present.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Memory%20Boards/Schematics/MEM_Card_Schematic_v0.2.png)
 
