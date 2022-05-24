@@ -176,8 +176,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 2B | 0010 1011 | IVAL | | | Invert byte of implicit AL register |
 | 2C | 0010 1100 | SRAL | | | Shift byte of implicit AL register right |
 | 2D | 0010 1101 | SLAL | | | Shift byte of implicit AL register left |
-| 2E | 0010 1110 | ?? | | | Memory mapping? |
-| 2F | 0010 1111 | ?? | | | DMA? |
+| 2E | 0010 1110 | | | | Two byte instruction |
+| 2F | 0010 1111 | | | | Two byte instruction |
 | | | | | | |
 | 30 | 0011 0000 | INR | Word Register in high nibble, unsigned constant in low nibble | | Increment word of explicit register by 1 + constant |
 | 31 | 0011 0001 | DCR | Word Register in high nibble, unsigned constant in low nibble| | Decrement word of explicit register by 1 + constant |
@@ -399,3 +399,51 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | FD | 1111 1101 | SBWS | | | Store word from implicit BW register to memory address stored in S |
 | FE | 1111 1110 | SBWC | | | Store word from implicit BW register to memory address stored in C |
 | FF | 1111 1111 | SBWP | | | Store word from implicit BW register to memory address stored in P |
+
+## 2e Instructions
+
+These instructions are of the form `2e sm` where s is the instruction selector and m is the addressing mode.
+
+### Addressing modes
+
+This section describes the addressing modes for the 2e instruction.
+
+| Mode | Description |
+|------|-------------|
+| 0    ||
+| 1    ||
+| 2    ||
+| 3    | Illegal |
+| 4    ||
+| 5    ||
+| 6    ||
+| 7    | Illegal |
+| 8    ||
+| 9    ||
+| a    ||
+| b    | Illegal |
+| c    ||
+| d    ||
+| e    ||
+| f    | Illegal |
+
+### Selector
+
+| Selector | Opcode | Argument | Description |
+|----------|--------|----------|-------------|
+| 0    | WPF | | Write Page File|
+| 1    | RPF | | Read Page File |
+| 2    ||
+| 3    | |
+| 4    ||
+| 5    ||
+| 6    ||
+| 7    | |
+| 8    ||
+| 9    ||
+| a    ||
+| b    | |
+| c    ||
+| d    ||
+| e    ||
+| f    | |
