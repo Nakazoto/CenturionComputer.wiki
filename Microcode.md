@@ -47,7 +47,7 @@ Bit 55 is MSB.
 | 0       |
 | 1       | A clock enable? | nor gate at E8 controlling E14 74LS74 pin 1  |
 | 2       | Load MSR        | enable on J9 74LS378 |
-| 3       |                 | nor gate at E8       |
+| 3       | Bus operation start? | nor gate at E8       |
 | 4       | unused          | pin 3 on E7 is grounded  |
 | 5       | unused          | pin 3 on E7 is grounded  |
 | 6       | unused          | pin 3 on E7 is grounded  |
@@ -71,20 +71,20 @@ Bit 55 is MSB.
 |---------|--------------------|-------|
 | 0       | 
 | 1       |
-| 2       |
-| 3       | F11 'LS259 enable  | enables latching to start/stop bus operations?
+| 2       | M13 'LS259 enable? | enables latching to start/stop CPU operations
+| 3       | F11 'LS259 enable  | enables latching to start/stop CPU operations?
 | 4       |
-| 5       |
+| 5       | Load Page File?    | Loads the Result Register into the page file 
 | 6       | Load Work AR Low?  | Enables load on the low word of the work AR 'LS669s (consistent with microcode) |
-| 7       | Load Data Register | 
+| 7       | Load Data Register | Tx register on AM2907s
 
 **E6 74LS138**
 | Address | Function           | Notes |
 |---------|--------------------|-------|
 | 0       | 
-| 1       | Load MXR           | Load data register used for updating lots of things ('LS377 at C9)
+| 1       | Load RR            | Load data register used for updating lots of things ('LS377 at C9)
 | 2       | Load RIR           | Load register index ('LS377 at C13)
-| 3       | Load D9            | Possibly interrupt level? |
+| 3       | Load ILR           | Possibly interrupt level? |
 | 4       | Load PTBR          | Load PT Base. Used with address lines for PT entry address
 | 5       | Load MAR           | Load Memory Address Register (outer 'LS669s) from work address register (inner 'LS669s)
 | 6       | Load Seq AR        | Load the sequencer AR. Likely only on the AM2909s
@@ -125,6 +125,20 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 5       | 10, 11   | |
 | 6       | 12, 13   | Controlled by 76/86 instructions |
 | 7       | 14, 15   | Controlled by 96/A6 instructions |
+
+
+** M13 lines **
+
+| Address | B select | Function |
+|---------|----------|----------|
+| 0       | 0, 1     | |
+| 1       | 2, 3     | |
+| 2       | 4, 5     | |
+| 3       | 6, 7     | |
+| 4       | 8, 9     | |
+| 5       | 10, 11   | |
+| 6       | 12, 13   | |
+| 7       | 14, 15   | |
 
 ## Significant Addresses
 
