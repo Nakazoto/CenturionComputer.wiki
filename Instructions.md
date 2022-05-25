@@ -410,19 +410,19 @@ This section describes the addressing modes for the 2e instruction. This is very
 
 | Mode | Description |
 |------|-------------|
-| 0    | ((PC)) |
+| 0    | EA <- ((PC)) |
 | 1    ||
 | 2    ||
 | 3    | Illegal |
-| 4    | (P + imm8 + r1 + r2) (if r2 is not AW) r1/r2 are 16bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
+| 4    | EA <- (P + imm8 + r1 + r2) (if r2 is not AW) r1/r2 are 16bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
 | 5    ||
 | 6    ||
 | 7    | Illegal |
-| 8    | (R) R in high nibble |
+| 8    | EA <- (R) R in high nibble |
 | 9    ||
 | a    ||
 | b    | Illegal |
-| c    | (PC + 1) |
+| c    | EA <- (PC + n + 1) (n provided in instruction microcode) |
 | d    ||
 | e    ||
 | f    | Illegal |
@@ -437,5 +437,23 @@ This section describes the addressing modes for the 2e instruction. This is very
 | 3    | RPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Read Page File 1 entry to EA. Set top bit from MSR |
 | 4    | WPF32| Low 3 bits: page table base. High 5 bits: Page table index | Write Page File 32 entries from EA |
 | 5    | RPF32| Low 3 bits: page table base. High 5 bits: Page table index | Read Page File 32 entries to EA. Set top bit from MSR |
-| 6    | System call? | | |
-| 7    | System call? | | |
+| 6    | System call? | | Possibly just illegal |
+| 7    | System call? | | Possibly just illegal |
+
+## 2f Instructions
+
+These instructions are mainly concerning DMA. There are eight DMA instructions and two instructions to set the internal status register. The instructions are of the form `2e rs` where `r` is a register and `s` is the instruction selector.
+
+| Selector | Opcode  | Description |
+|----------|---------|-------------|
+| 0        | LDDMAA  | Load DMA Address from word register |
+| 1        | STDMAA  | Store DMA Address to word register  |
+| 2        | LDDMAC  | Load DMA Count from word register   |
+| 3        | STDMAC  | Store DMA Count to word register    |
+| 4        | SETDMAM | Set DMA mode. Mode is constant in register nibble |
+| 5        | SETDMAMR | Set DMA mode. Mode is read from register in register nibble. Will always use the low byte even if a high byte register is provided |
+| 6        | EDMA     | Enable DMA |
+| 7        | DDMA     | Disable DMA |
+| 8        | LDISR    | Load low three bits of Internal Status Register from register. Will always use the low byte even if a high byte register is provided |
+| 9        | STISR    | Store Internal Status Register to register. This instruction is buggy and will only store some of the bits depending on the register provided (the status register is masked on the inverse of the register number). Best results will be with AH. Will always use the low byte even if a high byte register is provided |
+
