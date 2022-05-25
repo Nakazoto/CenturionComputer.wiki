@@ -433,9 +433,9 @@ This section describes the addressing modes for the 2e instruction. This is very
 |----------|--------|----------|-------------|
 | 0    | WPF | Low 3 bits: page table base. High 5 bits: count | Write Page File - write count page table entries with page table base from EA |
 | 1    | RPF | Low 3 bits: page table base. High 5 bits: count | Read Page File - read count page table entries with page table base to EA. Set top bit from MSR |
-| 2    | WPF1 | Low 3 bits: page table base. | Write Page File 1 entry from EA |
-| 3    | RPF1 | Low 3 bits: page table base. | Read Page File 1 entry to EA. Set top bit from MSR |
-| 4    | WPF32| Low 3 bits: page table base. | Write Page File 32 entries from EA |
-| 5    | RPF32| Low 3 bits: page table base. | Read Page File 32 entries to EA. Set top bit from MSR |
+| 2    | WPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Write Page File 1 entry from EA |
+| 3    | RPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Read Page File 1 entry to EA. Set top bit from MSR |
+| 4    | WPF32| Low 3 bits: page table base. High 5 bits: Page table index | Write Page File 32 entries from EA |
+| 5    | RPF32| Low 3 bits: page table base. High 5 bits: Page table index | Read Page File 32 entries to EA. Set top bit from MSR |
 | 6    | System call? | | |
 | 7    | System call? | | |
