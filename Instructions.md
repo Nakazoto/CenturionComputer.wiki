@@ -402,27 +402,27 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 
 ## 2e Instructions
 
-These instructions are of the form `2e sm` where s is the instruction selector and m is the addressing mode.
+These instructions are of the form `2e sm` where `s` is the instruction selector and `m` is the addressing mode.
 
 ### Addressing modes
 
-This section describes the addressing modes for the 2e instruction.
+This section describes the addressing modes for the 2e instruction. This is very much WIP. These modes are shared (with variations) across other instructions.
 
 | Mode | Description |
 |------|-------------|
-| 0    ||
+| 0    | ((PC)) |
 | 1    ||
 | 2    ||
 | 3    | Illegal |
-| 4    ||
+| 4    | (P + imm8 + r1 + r2) (if r2 is not AW) r1/r2 are 16bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
 | 5    ||
 | 6    ||
 | 7    | Illegal |
-| 8    ||
+| 8    | (R) R in high nibble |
 | 9    ||
 | a    ||
 | b    | Illegal |
-| c    ||
+| c    | (PC + 1) |
 | d    ||
 | e    ||
 | f    | Illegal |
@@ -431,19 +431,11 @@ This section describes the addressing modes for the 2e instruction.
 
 | Selector | Opcode | Argument | Description |
 |----------|--------|----------|-------------|
-| 0    | WPF | | Write Page File|
-| 1    | RPF | | Read Page File |
-| 2    ||
-| 3    | |
-| 4    ||
-| 5    ||
-| 6    ||
-| 7    | |
-| 8    ||
-| 9    ||
-| a    ||
-| b    | |
-| c    ||
-| d    ||
-| e    ||
-| f    | |
+| 0    | WPF | Low 3 bits: page table base. High 5 bits: count | Write Page File - write count page table entries with page table base from EA |
+| 1    | RPF | Low 3 bits: page table base. High 5 bits: count | Read Page File - read count page table entries with page table base to EA. Set top bit from MSR |
+| 2    | WPF1 | Low 3 bits: page table base. | Write Page File 1 entry from EA |
+| 3    | RPF1 | Low 3 bits: page table base. | Read Page File 1 entry to EA. Set top bit from MSR |
+| 4    | WPF32| Low 3 bits: page table base. | Write Page File 32 entries from EA |
+| 5    | RPF32| Low 3 bits: page table base. | Read Page File 32 entries to EA. Set top bit from MSR |
+| 6    | System call? | | |
+| 7    | System call? | | |
