@@ -51,7 +51,7 @@ This one is very cool, not because of the code (it's really just PRINT "HELLORLD
 
 [More on Cactus here!](https://commodorez.com/cactus.html#C2)
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Cactus.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Cactus_2.jpg)
 
 # SEL810A
 Aint nothing like getting an oil and gas pipeline mini-computer from the 60s to print "Hellorld!" which is exactly what SomeComputerGuy did, and it's every bit as glorious as it sounds! Not only that, he got it to literally print using an ASR33 teletype as the terminal! The SEL810A is a beautiful "little" minicomputer that's actually built using discrete transistor cards that plug into wire-wrapped backplanes. The machine is surprisingly reliable for creeping up on 70 years old, and it's an absolute work of art inside!
