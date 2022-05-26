@@ -406,42 +406,30 @@ These instructions are of the form `2E ssssmmnn` where `ssss` is the instruction
 
 ### Addressing modes
 
-This section describes the addressing modes for the 2e instruction. This is very much WIP. These modes are shared (with variations) across other instructions.
+This section describes the addressing modes for the 2e instruction. This is very much WIP. These modes are shared with other instructions.
 
 For mode 2, the microcode indicates whether the register will be in the high nibble or low nibble of the relevant byte.
 
-The one example we have is 2E ssssC which would be first operand EA <- PC + 1, second operand EA <- (PC). Note that how the PC is incremented is still unknown, but the assumption is that PC + 1 is the first byte following the two byte instruction.
+The one example we have is 2E ssssC which would be first operand EA <- PC, second operand EA <- (PC). Note that how the PC is incremented is still unknown, but the assumption is that PC is the first byte following the two byte instruction.
 
-#### First operand
-
-| Mode | Description |
-|------|-------------|
-| 0    | EA <- (PC) |
-| 1    | EA <- P + imm8 + r1 + r2 (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
-| 2    | EA <- R, R in high nibble of byte at PC|
-| 3    | EA <- PC + n + 1 (n provided in instruction microcode) |
-
-
-#### Second operand
-
-| Mode | Description |
-|------|-------------|
-| 0    | EA <- (PC) |
-| 1    | EA <- P + imm8 + r1 + r2 (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
-| 2    | EA <- R, R in byte at PC. Microcode indicates high or low nibble |
-| 3    | Illegal |
+| Mode | Function    | Description |
+|------|-------------|-------------|
+| 0    | EA <- (PC)  | Direct      | 
+| 1    | EA <- P + imm8 + r1 + r2 (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 | |
+| 2    | EA <- R, R in high or low nibble of byte at PC determined by microcode | Register |
+| 3    | EA <- PC | Literal (illegal when address must be specified). Size provided in microcode. |
 
 
 ### Selector
 
-| Selector | Opcode | Argument | Description |
-|----------|--------|----------|-------------|
-| 0    | WPF | Low 3 bits: page table base. High 5 bits: count | Write Page File - write count page table entries with page table base from EA |
-| 1    | RPF | Low 3 bits: page table base. High 5 bits: count | Read Page File - read count page table entries with page table base to EA. Set top bit from MSR |
-| 2    | WPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Write Page File 1 entry from EA |
-| 3    | RPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Read Page File 1 entry to EA. Set top bit from MSR |
-| 4    | WPF32| Low 3 bits: page table base. High 5 bits: Page table index | Write Page File 32 entries from EA |
-| 5    | RPF32| Low 3 bits: page table base. High 5 bits: Page table index | Read Page File 32 entries to EA. Set top bit from MSR |
+| Selector | Opcode | Operand 1 | Operand 2 | Description |
+|----------|--------|-----------|-----------|-------------|
+| 0    | WPF | Low 3 bits: page table base. High 5 bits: count | Address | Write Page File - write count page table entries with page table base from Operand 2 address |
+| 1    | RPF | Low 3 bits: page table base. High 5 bits: count | Address | Read Page File - read count page table entries with page table base to Operand 2 address. Set top bit from MSR |
+| 2    | WPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File 1 entry from Operand 2 address|
+| 3    | RPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File 1 entry to Operand 2 address. Set top bit from MSR |
+| 4    | WPF32| Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File 32 entries from Operand 2 address|
+| 5    | RPF32| Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File 32 entries to Operand 2 address. Set top bit from MSR |
 | 6    | System call? | | Possibly just illegal |
 | 7    | System call? | | Possibly just illegal |
 
