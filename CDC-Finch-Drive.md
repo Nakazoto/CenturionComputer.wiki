@@ -12,7 +12,7 @@ There are two different type of connection interfaces: Dash 1 Interface and Dash
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Finch%20Drive/Photos/Interface.jpg)
 
 # The Control Board
-The Finch drive pictured above was the drive included with the counterfeit chassis we received. Unfortunately, it is non-functional at the moment. The drive will spin up and perform a self-seek test, but it never sends the data ready signal. As such, it was necessary to remove the control board so we could start reverse engineering it and hopefully find the fault. Unfortunately, due to the height of some of the heat-sinks, the front side of the board would not scan clearly like that back side. As a result, I have used a photograph and attempted to clean it up as best as possible. However, the lighting is not quite ideal across the board.
+The Finch drive pictured above was the drive included with the counterfeit chassis we received. Unfortunately, it is non-functional at the moment. The drive will spin up and perform a self-seek test, but it never sends the data ready signal. As such, it was necessary to remove the control board so we could start reverse engineering it and hopefully find the fault. Unfortunately, due to the height of some of the heat-sinks, the front side of the board would not scan clearly like the back side. As a result, I have used a photograph and attempted to clean it up as best as possible. However, the lighting is not quite ideal across the board.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
