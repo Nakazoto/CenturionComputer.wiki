@@ -402,30 +402,35 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 
 ## 2e Instructions
 
-These instructions are of the form `2e sm` where `s` is the instruction selector and `m` is the addressing mode.
+These instructions are of the form `2e ssssmmnn` where `ssss` is the instruction selector and `mm` is the addressing mode of the first operand and `nn` is the addressing mode of the second operand.
 
 ### Addressing modes
 
 This section describes the addressing modes for the 2e instruction. This is very much WIP. These modes are shared (with variations) across other instructions.
 
+For mode 2, the microcode indicates whether the register will be in the high nibble or low nibble of the relevant byte.
+
+The one example we have is 2E ssssC which would be first operand EA <- PC + 1, second operand EA <- (PC). Note that how the PC is incremented is still unknown, but the assumption is that PC + 1 is the first byte following the two byte instruction.
+
+#### First operand
+
+| Mode | Description |
+|------|-------------|
+| 0    | EA <- (PC) |
+| 1    | EA <- (P + imm8 + r1 + r2) (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
+| 2    | EA <- R, R in high nibble of byte at PC|
+| 3    | EA <- PC + n + 1 (n provided in instruction microcode) |
+
+
+#### Second operand
+
 | Mode | Description |
 |------|-------------|
 | 0    | EA <- ((PC)) |
-| 1    ||
-| 2    ||
+| 1    | EA <- (P + imm8 + r1 + r2) (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
+| 2    | EA <- R, R in byte at PC. Microcode indicates high or low nibble |
 | 3    | Illegal |
-| 4    | EA <- (P + imm8 + r1 + r2) (if r2 is not AW) r1/r2 are 16bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
-| 5    ||
-| 6    ||
-| 7    | Illegal |
-| 8    | EA <- (R) R in high nibble |
-| 9    ||
-| a    ||
-| b    | Illegal |
-| c    | EA <- (PC + n + 1) (n provided in instruction microcode) |
-| d    ||
-| e    ||
-| f    | Illegal |
+
 
 ### Selector
 
