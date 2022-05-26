@@ -426,7 +426,7 @@ The one example we have is 2E ssssC which would be first operand EA <- PC + 1, s
 
 | Mode | Description |
 |------|-------------|
-| 0    | EA <- ((PC)) |
+| 0    | EA <- (PC) |
 | 1    | EA <- P + imm8 + r1 + r2 (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 |
 | 2    | EA <- R, R in byte at PC. Microcode indicates high or low nibble |
 | 3    | Illegal |
