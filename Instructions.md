@@ -176,8 +176,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 2B | 0010 1011 | IVAL | | | Invert byte of implicit AL register |
 | 2C | 0010 1100 | SRAL | | | Shift byte of implicit AL register right |
 | 2D | 0010 1101 | SLAL | | | Shift byte of implicit AL register left |
-| 2E | 0010 1110 | | | | Two byte instruction |
-| 2F | 0010 1111 | | | | Two byte instruction |
+| 2E | 0010 1110 | *See chart below | | | Special two byte instruction |
+| 2F | 0010 1111 | *See chart below | | | Special two byte instruction |
 | | | | | | |
 | 30 | 0011 0000 | INR | Word Register in high nibble, unsigned constant in low nibble | | Increment word of explicit register by 1 + constant |
 | 31 | 0011 0001 | DCR | Word Register in high nibble, unsigned constant in low nibble| | Decrement word of explicit register by 1 + constant |
