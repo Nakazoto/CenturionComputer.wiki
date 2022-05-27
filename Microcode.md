@@ -120,19 +120,19 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 0       | 0, 1     | Interrupt enable (on = enabled). Controlled by EI/DI instructions |
 | 1       | 2, 3     | |
 | 2       | 4, 5     | |
-| 3       | 6, 7     | |
+| 3       | 6, 7     | Increment/Decrement control of address register? Off is decrement |
 | 4       | 8, 9     | |
-| 5       | 10, 11   | |
+| 5       | 10, 11   | Controlled by 96/a6 instructions |
 | 6       | 12, 13   | Controlled by 76/86 instructions |
-| 7       | 14, 15   | Controlled by 96/A6 instructions |
+| 7       | 14, 15   | DMA enable (on). Controlled by 2f x6/x7 instruction. x6 enables |
 
 
 ** M13 lines **
 
 | Address | B select | Function |
 |---------|----------|----------|
-| 0       | 0, 1     | |
-| 1       | 2, 3     | |
+| 0       | 0, 1     | DMA function, controlled by 2f x4/x5 instruction |
+| 1       | 2, 3     | DMA function, controlled by 2f x4/x5 instruction |
 | 2       | 4, 5     | |
 | 3       | 6, 7     | |
 | 4       | 8, 9     | |
