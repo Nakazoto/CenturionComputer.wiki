@@ -450,3 +450,25 @@ These instructions are mainly concerning DMA. There are eight DMA instructions a
 | 8        | LDISR    | Load low three bits of Internal Status Register from register. Will always use the low byte even if a high byte register is provided |
 | 9        | STISR    | Store Internal Status Register to register. This instruction is buggy and will only store some of the bits depending on the register provided (the status register is masked on the inverse of the register number). Best results will be with AH. Will always use the low byte even if a high byte register is provided |
 
+## 46 Instructions
+
+These instructions are big number operations. The instruction form is `46 llllkkkk ssssmmnn` where `l` is the size of operand 1, `k` is the size of operand 2, `s` is the operation selection (so far 0 is `+`, 1 is `-`), `m` and `n` are CPU6 extended instruction addressing modes.
+
+| Selector | Opcode  | Description |
+|----------|---------|-------------|
+| 0        | ADDBIG  | Adds two big numbers. Dest = Src + Dest |
+| 1        | SUBBIG  | Subtracts two big numbers. Dest = Src - Dest |
+| 2        |||
+| 3        |||
+| 4        |||
+| 5        |||
+| 6        |||
+| 7        |||
+| 8        |||
+| 9        |||
+| a        |||
+| b        |||
+| c        |||
+| d        |||
+| e        |||
+| f        |||
