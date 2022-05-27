@@ -113,7 +113,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 14      | Unused
 | 15      | Unused
 
-** F11 lines **
+**F11 lines**
 
 | Address | B select | Function |
 |---------|----------|----------|
@@ -127,7 +127,7 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 7       | 14, 15   | DMA enable (on). Controlled by 2f x6/x7 instruction. x6 enables |
 
 
-** M13 lines **
+**M13 lines**
 
 | Address | B select | Function |
 |---------|----------|----------|
