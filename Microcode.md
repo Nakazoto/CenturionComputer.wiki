@@ -127,6 +127,87 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 7       | 14, 15   | DMA enable (on). Controlled by 2f x6/x7 instruction. x6 enables |
 
 
+## Condition Codes
+
+Conditional branches, subroutine calls and condition code register setting is controlled by the microcode address/constant field.
+
+### Link/Carry
+
+The condition code register Link/Carry bit is set from bits 8 to 6 in the microcode address field. Bit 5 disables the multiplexer and will force the link bit to be set to zero in the condition code register.
+
+| Bits 8-6 | Set from Value | Example usage |
+|----------|-------|---------------|
+| 0        | Link flag in condition code register ||
+| 1        | Invert link flag in condition code register ||
+| 2        | Link flag from last ALU flags store ||
+| 3        | ||
+| 4        | From result register ||
+| 5        |||
+| 6        |||
+| 7        |||
+
+### Fault/Overflow
+
+The fault/overflow bit in the condition code register is set based on bits 4 and 3 in the microcode address field, and the fault field from the last ALU flags storage. Bit 2 disables the multiplexer and will force the fault bit to be set to zero in the condition code register
+
+| Bits 5-4 | ALU Flags Fault Field | Set from Value | Example usage |
+|----------|-----------------------|----------------|---------------|
+| 0        | X | From result register |
+| 1        | X | Set flag |
+| 2        | X | Fault flag in condition code register |
+| 3        | 0 ||
+| 3        | 1 ||
+
+### Minus/Sign and Value/Zero
+
+These flags are set from the same multiplexer, which is always enabled. The values are set based on bits 1 and 0 in the microcode address field.
+
+| Bits 1-0 | Set Value bit from value | Set Minus bit from value | Example usage |
+|----------|--------------------------|--------------------------|---------------|
+| 0        | 
+| 1        | ALU flags from last load | ALU flags from last load | INRB instruction |
+| 2        | Result Register          | Result Register          | RI instruction   |
+| 3        | And of last two ALU flags load | ALU Flags from last load | STX instruction |
+
+### Microcode conditional branches
+
+The conditional branches in the microcode are controlled by two multiplexers which set the OR lines in the low nibble AM2909. The multiplexer selects are the from bits 8-5 of the microcode address field, and the enable is bit 33 of the microcode word. Only one OR line is significant on any conditional branch, other lines if active are masked out with the microcode address low nibble.
+
+| Bits 8-5 | OR 0 | OR 1 | OR 2 | OR 3 |
+|----------|------|------|------|------|
+| 0 |
+| 1 | 
+| 2 |
+| 3 | ?    | 0    | 0    | 
+| 4 |
+| 5 |
+| 6 |
+| 7 | ?    | 0    | 0    |
+| 8 |
+| 9 |
+| a |
+| b | ?    | 0    | 0    |
+| c | Minus from flags | Zero from flags | 0 | 0 |
+| d |
+| e |
+| f |
+
+
+### Microcode conditional subroutine calls
+
+Microcode conditional branches are controlled by a multiplexer which is selected from bits 2 to 0 of the microcode address field. This is also used to form part of the subroutine address.
+
+| Bits 2-0 | Branch on test | Example usage |
+|----------|----------------|---------------|
+| 0 |
+| 1 |
+| 2        | Bit 0 of RIR   | BL instruction |
+| 3 |
+| 4 |
+| 5 |
+| 6 |
+| 7 |
+
 **M13 lines**
 
 | Address | B select | Function |
