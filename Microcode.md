@@ -178,18 +178,18 @@ The conditional branches in the microcode are controlled by two multiplexers whi
 | 0 |
 | 1 | 
 | 2 |
-| 3 | ?    | 0    | 0    | 
+| 3 | 0    | 0    | ? | ? |
 | 4 |
 | 5 |
 | 6 |
-| 7 | ?    | 0    | 0    |
+| 7 | 0    | 0    | ? | ? |
 | 8 |
 | 9 |
 | a |
-| b | ?    | 0    | 0    |
+| b | 0    | 0    | ? | ? |
 | c | Minus from flags | Zero from flags | 0 | 0 |
-| d |
-| e |
+| d | Half carry from flags | | 0 | 0 |
+| e | | | 0 | 0 |
 | f |
 
 
