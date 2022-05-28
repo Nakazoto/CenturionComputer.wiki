@@ -472,3 +472,16 @@ These instructions are big number operations. The instruction form is `46 llllkk
 | d        |||
 | e        |||
 | f        |||
+
+## 47 Instructions
+
+These instructions appear to operate on strings or memory blocks. The general form is `47 ssssmmnn` followed by the operands. `m` and `n` are the CPU6 addressing modes, where addresses only are permitted. `47 4x` and `47 8x` have an additional literal byte length argument (length of block - 1). We have examples of `47 40` and `47 80` but not any examples of `47 0x`, `47 1x`, `47 2x` or `47 3x`
+
+| Selector | Opcode  | Description |
+|----------|---------|-------------|
+| 0        |         |             |
+| 1        |         |             |
+| 2        |         |             |
+| 3        |         |             |
+| 4        | memcpy  | copy block of memory from first argument to second argument |
+| 8        | memcmp  | compare two blocks of memory                                |
