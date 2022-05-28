@@ -195,7 +195,7 @@ The conditional branches in the microcode are controlled by two multiplexers whi
 
 ### Microcode conditional subroutine calls
 
-Microcode conditional branches are controlled by a multiplexer which is selected from bits 2 to 0 of the microcode address field. This is also used to form part of the subroutine address.
+Microcode conditional branches are controlled by a multiplexer which is selected from bits 2 to 0 of the microcode address field. This is also used to form part of the subroutine address. The conditional subroutine call is enabled by bit 15 of the microcode word.
 
 | Bits 2-0 | Branch on test | Example usage |
 |----------|----------------|---------------|
