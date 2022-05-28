@@ -164,7 +164,7 @@ These flags are set from the same multiplexer, which is always enabled. The valu
 
 | Bits 1-0 | Set Value bit from value | Set Minus bit from value | Example usage |
 |----------|--------------------------|--------------------------|---------------|
-| 0        | 
+| 0        | Value flag in condition code register | Minus flag in condition code register | SF instruction |
 | 1        | ALU flags from last load | ALU flags from last load | INRB instruction |
 | 2        | Result Register          | Result Register          | RI instruction   |
 | 3        | And of last two ALU flags load | ALU Flags from last load | STX instruction |
