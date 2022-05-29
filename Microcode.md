@@ -133,36 +133,36 @@ Conditional branches, subroutine calls and condition code register setting is co
 
 ### Link/Carry
 
-The condition code register Link/Carry bit is set from bits 8 to 6 in the microcode address field. Bit 5 disables the multiplexer and will force the link bit to be set to zero in the condition code register.
+The condition code register Link/Carry bit is set from bits 8 to 6 in the microcode address field. Bit 5 disables the multiplexer and will force the link bit to be set to zero in the condition code register. This is an 8 to 1 multiplexer at J10 on the CPU6 board.
 
-| Bits 8-6 | Set from Value | Example usage |
+| Bits 8-6 (mux selector) | Set Link (Carry) flag from | Example usage |
 |----------|-------|---------------|
-| 0        | Link flag in condition code register ||
-| 1        | Invert link flag in condition code register ||
-| 2        | Link flag from last ALU flags store ||
-| 3        | ||
-| 4        | From result register ||
+| 0        | Link flag in condition code register | SF |
+| 1        | Invert link flag in condition code register | CL |
+| 2        | Link flag from last ALU flags store | INRB |
+| 3        | Set | SL |
+| 4        | From result register | RI |
 | 5        |||
 | 6        |||
 | 7        |||
 
 ### Fault/Overflow
 
-The fault/overflow bit in the condition code register is set based on bits 4 and 3 in the microcode address field, and the fault field from the last ALU flags storage. Bit 2 disables the multiplexer and will force the fault bit to be set to zero in the condition code register
+The fault/overflow bit in the condition code register is set based on bits 4 and 3 in the microcode address field, and the fault field from the last ALU flags storage. Bit 2 disables the multiplexer and will force the fault bit to be set to zero in the condition code register. This is an 8 to 1 multiplexer at J11 on the CPU6 board.
 
-| Bits 5-4 | ALU Flags Fault Field | Set from Value | Example usage |
+| Bits 5-4 (mux selector) | ALU Flags Fault Field (mux selector) | Set Fault (overflow) flag from | Example usage |
 |----------|-----------------------|----------------|---------------|
-| 0        | X | From result register |
-| 1        | X | Set flag |
-| 2        | X | Fault flag in condition code register |
+| 0        | X | From result register | RI |
+| 1        | X | Set | SF |
+| 2        | X | Fault flag in condition code register | SC |
 | 3        | 0 ||
 | 3        | 1 ||
 
 ### Minus/Sign and Value/Zero
 
-These flags are set from the same multiplexer, which is always enabled. The values are set based on bits 1 and 0 in the microcode address field.
+These flags are set from the same multiplexer, which is always enabled. The values are set based on bits 1 and 0 in the microcode address field. This is a dual 4 to 1 multiplexer at J12 on the CPU6 board.
 
-| Bits 1-0 | Set Value bit from value | Set Minus bit from value | Example usage |
+| Bits 1-0 (mux selector) | Set Value (Zero) flag from| Set Minus (Sign) flag from | Example usage |
 |----------|--------------------------|--------------------------|---------------|
 | 0        | Value flag in condition code register | Minus flag in condition code register | SF instruction |
 | 1        | ALU flags from last load | ALU flags from last load | INRB instruction |
@@ -171,33 +171,23 @@ These flags are set from the same multiplexer, which is always enabled. The valu
 
 ### Microcode conditional branches
 
-The conditional branches in the microcode are controlled by two multiplexers which set the OR lines in the low nibble AM2909. The multiplexer selects are the from bits 8-5 of the microcode address field, and the enable is bit 33 of the microcode word. Only one OR line is significant on any conditional branch, other lines if active are masked out with the microcode address low nibble.
+The conditional branches in the microcode are controlled by two multiplexers which set the OR lines in the low nibble AM2909. The multiplexer selects are the from bits 8-5 of the microcode address field, and the enable is bit 33 of the microcode word. Only one OR line is significant on any conditional branch, other lines if active are masked out with the microcode address low nibble (e.g., if it is a conditional branch zero, there will be a mask of xx01 in the low nibble of the microcode address field). OR 0 and OR 1 are set by a dual 4 to 1 multiplexer at J13 on the CPU6 board. OR 2 and 3 are set by a dual 4 to 1 multiplexer at K13 on the CPU6 board. Note that it is believed that some combinations of the selectors for the two multiplexers are invalid.
 
-| Bits 8-5 | OR 0 | OR 1 | OR 2 | OR 3 |
+| Bits 8-5 (mux selectors) | OR 0 | OR 1 | OR 2 | OR 3 |
 |----------|------|------|------|------|
-| 0 |
-| 1 | 
-| 2 |
 | 3 | 0    | 0    | ? | ? |
-| 4 |
-| 5 |
-| 6 |
 | 7 | 0    | 0    | ? | ? |
-| 8 |
-| 9 |
-| a |
 | b | 0    | 0    | ? | ? |
 | c | Minus from flags | Zero from flags | 0 | 0 |
 | d | Half carry from flags | | 0 | 0 |
 | e | | | 0 | 0 |
-| f |
 
 
 ### Microcode conditional subroutine calls
 
-Microcode conditional branches are controlled by a multiplexer which is selected from bits 2 to 0 of the microcode address field. This is also used to form part of the subroutine address. The conditional subroutine call is enabled by bit 15 of the microcode word.
+Microcode conditional subroutine calls are controlled by a multiplexer which is selected from bits 2 to 0 of the microcode address field. This is also used to form part of the subroutine address. The conditional subroutine call is enabled by bit 15 of the microcode word. The conditions are selected by a multiplexer at K9 on the CPU6 board.
 
-| Bits 2-0 | Branch on test | Example usage |
+| Bits 2-0 (mux selector) | Branch on test | Example usage |
 |----------|----------------|---------------|
 | 0 |
 | 1 |
