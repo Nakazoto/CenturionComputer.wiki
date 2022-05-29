@@ -150,7 +150,7 @@ The condition code register Link/Carry bit is set from bits 8 to 6 in the microc
 
 The fault/overflow bit in the condition code register is set based on bits 4 and 3 in the microcode address field, and the fault field from the last ALU flags storage. Bit 2 disables the multiplexer and will force the fault bit to be set to zero in the condition code register. This is an 8 to 1 multiplexer at J11 on the CPU6 board.
 
-| Bits 5-4 (mux selector) | ALU Flags Fault Field (mux selector) | Set Fault (overflow) flag from | Example usage |
+| Bits 4-3 (mux selector) | ALU Flags Fault Field (mux selector) | Set Fault (overflow) flag from | Example usage |
 |----------|-----------------------|----------------|---------------|
 | 0        | X | From result register | RI |
 | 1        | X | Set | SF |
@@ -165,9 +165,11 @@ These flags are set from the same multiplexer, which is always enabled. The valu
 | Bits 1-0 (mux selector) | Set Value (Zero) flag from| Set Minus (Sign) flag from | Example usage |
 |----------|--------------------------|--------------------------|---------------|
 | 0        | Value flag in condition code register | Minus flag in condition code register | SF instruction |
-| 1        | ALU flags from last load | ALU flags from last load | INRB instruction |
+| 1        | Flag Register zero | Flag register minus | INRB instruction |
 | 2        | Result Register          | Result Register          | RI instruction   |
-| 3        | And of last two ALU flags load | ALU Flags from last load | STX instruction |
+| 3        | AND(Flag Register zero, Flag Register prev. zero) | Flag register minus | STX instruction |
+
+Note: prev. zero is the previous value of the flag register zero. The zero flag output feeds back into the prev. zero on each flags register load.
 
 ### Microcode conditional branches
 
