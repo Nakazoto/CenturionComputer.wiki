@@ -20,7 +20,11 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 Basic layout information here.
 
 # Schematic
-No schematics have been reverse engineered for this board at this time.
+We are experiencing a fault related to, we believe, the Read Enable pin. As such, we have started to schematic reverse engineering based around that specific pin. This schematic is still very much so a work-in-progress, and only represents all the chips that could influence just that one pin.
+
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/FFC%20Board/Schematics/ReadEnable%20-%20Schematic.png)
 
 # ROM Backups
 The FFC board contains 12 ROMs in total, 9 on the primary board, and 3 on the secondary board. There was a lot of water damage around the H6, H7 and H8 area on the board, and the ROMs were in rough shape. Getting clean reads was spotty at best, but I believe that the data shown here is all correct. With the exception of ROM A3. It did not have any water damage, but refused to put out any meaningful data.
