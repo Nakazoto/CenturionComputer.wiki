@@ -126,6 +126,18 @@ Note that these addresses get decoded before storage in the pipeline register an
 | 6       | 12, 13   | Controlled by 76/86 instructions |
 | 7       | 14, 15   | DMA enable (on). Controlled by 2f x6/x7 instruction. x6 enables |
 
+**M13 lines**
+
+| Address | B select | Function |
+|---------|----------|----------|
+| 0       | 0, 1     | DMA function, controlled by 2f x4/x5 instruction |
+| 1       | 2, 3     | DMA function, controlled by 2f x4/x5 instruction |
+| 2       | 4, 5     | |
+| 3       | 6, 7     | |
+| 4       | 8, 9     | |
+| 5       | 10, 11   | |
+| 6       | 12, 13   | |
+| 7       | 14, 15   | |
 
 ## Condition Codes
 
@@ -177,7 +189,7 @@ The conditional branches in the microcode are controlled by two multiplexers whi
 
 | Bits 8-5 (mux selectors) | OR 0 | OR 1 | OR 2 | OR 3 |
 |----------|------|------|------|------|
-| 3 | 0    | 0    | ? | ? |
+| 3 | 0    | 0    | Link Condition Code | ? |
 | 7 | 0    | 0    | ? | ? |
 | b | 0    | 0    | ? | ? |
 | c | Minus from flags | Zero from flags | 0 | 0 |
@@ -200,18 +212,6 @@ Microcode conditional subroutine calls are controlled by a multiplexer which is 
 | 6 |
 | 7 |
 
-**M13 lines**
-
-| Address | B select | Function |
-|---------|----------|----------|
-| 0       | 0, 1     | DMA function, controlled by 2f x4/x5 instruction |
-| 1       | 2, 3     | DMA function, controlled by 2f x4/x5 instruction |
-| 2       | 4, 5     | |
-| 3       | 6, 7     | |
-| 4       | 8, 9     | |
-| 5       | 10, 11   | |
-| 6       | 12, 13   | |
-| 7       | 14, 15   | |
 
 ## Significant Addresses
 
