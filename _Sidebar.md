@@ -23,6 +23,7 @@
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
+* [Warrex Initial Program Loader (WIPL)](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 * [CUETOS](https://github.com/Nakazoto/CenturionComputer/wiki/CUETOS)
 
