@@ -27,7 +27,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/FFC%20Board/Schematics/ReadEnable%20-%20Schematic.png)
 
 # ROM Backups
-The FFC board contains 12 ROMs in total, 9 on the primary board, and 3 on the secondary board. There was a lot of water damage around the H6, H7 and H8 area on the board, and the ROMs were in rough shape. Getting clean reads was spotty at best, but I believe that the data shown here is all correct. With the exception of ROM A3. It did not have any water damage, but refused to put out any meaningful data.
+The FFC board contains 12 ROMs in total, 9 on the primary board, and 3 on the secondary board. There was a lot of water damage around the H6, H7 and H8 area on the board, and the ROMs were in rough shape. Getting clean reads was spotty at best, but I believe that the data shown here is all correct. 
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/FFC_F_ROM_Loc.jpg)
 
