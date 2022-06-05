@@ -4,7 +4,7 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 # Registers
 There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. 
 
-Each register is addressed by its nibble. For word operations, use the Leftmost nibble (using the Rightmost nibble for register read operations will result in the low byte being repeated in the read). For byte operations, the nibble corresponds to the high byte or low byte.
+Each register is addressed by its nibble. For word operations, use the Leftmost nibble. For byte operations, the nibble corresponds to the high byte or low byte.
 
 Ex.: 
 
@@ -143,7 +143,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 0C | 0000 1100 | ELO | | | Enable Link Out |
 | 0D | 0000 1101 | PCX | | | Transfer PC to X |
 | 0E | 0000 1110 | DLY | | | Delay 4.5 ms |
-| 0F | 0000 1111 | SYSRET | | |  Return from Syscall (pops a byte, then the new value of X, then the new IPL, then the new Page Table Base)|
+| 0F | 0000 1111 | RIS | | |  Return from interrupt using stack. (pops a byte, then the new value of X, then the new IPL, then the new Page Table Base)|
 | | | | | | |
 | 10 | 0001 0000 | BL | PC+N | | Branch if Link/Carry Set |
 | 11 | 0001 0001 | BNL | PC+N | | Branch if Link/Carry not Set|
@@ -179,14 +179,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 2E | 0010 1110 | *See chart below | *See chart below | | Special two byte instruction |
 | 2F | 0010 1111 | *See chart below | *See chart below | | Special two byte instruction |
 | | | | | | |
-| 30 | 0011 0000 | INR | Word Register in high nibble, unsigned constant in low nibble | | Increment word of explicit register by 1 + constant |
-| 31 | 0011 0001 | DCR | Word Register in high nibble, unsigned constant in low nibble| | Decrement word of explicit register by 1 + constant |
-| 32 | 0011 0010 | CLR | Word Register in high nibble, unsigned constant in low nibble| | Clear word of explicit register to constant |
-| 33 | 0011 0011 | IVR | Word Register in high nibble, unsigned constant in low nibble| | Invert word of explicit register, constant 1 is negate |
-| 34 | 0011 0100 | SRR | Word Register in high nibble, unsigned constant in low nibble| | Arithmetic Shift word of explicit register right by 1 + constant |
-| 35 | 0011 0101 | SLR | Word Register in high nibble, unsigned constant in low nibble| | Shift word of explicit register left by 1 + constant |
-| 36 | 0011 0110 | RRR | Word Register in high nibble, unsigned constant in low nibble| | Rotate word of explicit register right (wraps through carry) by 1 + constant |
-| 37 | 0011 0111 | RLR | Word Register in high nibble, unsigned constant in low nibble| | Rotate word of explicit register left (wraps through carry) by 1 + constant |
+| 30 | 0011 0000 | INR | Word Register in high nibble, unsigned constant in low nibble | | Increment word of explicit register by 1 + constant. Using an odd register will operate on memory. |
+| 31 | 0011 0001 | DCR | Word Register in high nibble, unsigned constant in low nibble| | Decrement word of explicit register by 1 + constant. Using an odd register will operate on memory. |
+| 32 | 0011 0010 | CLR | Word Register in high nibble, unsigned constant in low nibble| | Clear word of explicit register to constant. Using an odd register will operate on memory. |
+| 33 | 0011 0011 | IVR | Word Register in high nibble, unsigned constant in low nibble| | Invert word of explicit register, constant 1 is negate. Using an odd register will operate on memory. |
+| 34 | 0011 0100 | SRR | Word Register in high nibble, unsigned constant in low nibble| | Arithmetic Shift word of explicit register right by 1 + constant. Using an odd register will operate on memory. |
+| 35 | 0011 0101 | SLR | Word Register in high nibble, unsigned constant in low nibble| | Shift word of explicit register left by 1 + constant. Using an odd register will operate on memory. |
+| 36 | 0011 0110 | RRR | Word Register in high nibble, unsigned constant in low nibble| | Rotate word of explicit register right (wraps through carry) by 1 + constant. Using an odd register will operate on memory. |
+| 37 | 0011 0111 | RLR | Word Register in high nibble, unsigned constant in low nibble| | Rotate word of explicit register left (wraps through carry) by 1 + constant. Using an odd register will operate on memory. |
 | 38 | 0011 1000 | INAW | | | Increment word of implicit AW register |
 | 39 | 0011 1001 | DCAW | | | Decrement word of implicit AW register |
 | 3A | 0011 1010 | CLAW | | | Clear word of implicit AW register |
@@ -196,14 +196,14 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 3E | 0011 1110 | INX | | | Increment word of implicit X register |
 | 3F | 0011 1111 | DCX | | | Decrement word of implicit X register |
 | | | | | | |
-| 40 | 0100 0000 | ADD | Byte register, Byte register | | Add bytes of two explicit registers (left plus right stored in left) |
-| 41 | 0100 0001 | SUB | Byte register, Byte register | | Subtract bytes of two explicit registers (left minus right stored in left) |
-| 42 | 0100 0010 | AND | Byte register, Byte register | | AND bytes of two explicit registers (left AND right stored in left) |
-| 43 | 0100 0011 | ORI | Byte register, Byte register | | OR bytes of two explicit registers (left OR right stored in left) |
-| 44 | 0100 0100 | ORE | Byte register, Byte register | | XOR bytes of two explicit registers (left XOR right stored in left) |
-| 45 | 0100 0101 | XFR | Byte register, Byte register | | Copy byte of one explicit register into other explicit register (right into left) |
-| 46 | 0100 0110 | ?? | | | |
-| 47 | 0100 0111 | ?? | | | Execute micro code? |
+| 40 | 0100 0000 | ADD | Byte register, Byte register | | Add bytes of two explicit registers (left plus right stored in right) |
+| 41 | 0100 0001 | SUB | Byte register, Byte register | | Subtract bytes of two explicit registers (left minus right stored in right) |
+| 42 | 0100 0010 | AND | Byte register, Byte register | | AND bytes of two explicit registers (left AND right stored in right) |
+| 43 | 0100 0011 | ORI | Byte register, Byte register | | OR bytes of two explicit registers (left OR right stored in right) |
+| 44 | 0100 0100 | ORE | Byte register, Byte register | | XOR bytes of two explicit registers (left XOR right stored in right) |
+| 45 | 0100 0101 | XFR | Byte register, Byte register | | Copy byte of one explicit register into other explicit register (right into right) |
+| 46 | 0100 0110 | *See chart below | *See chart below | | Special two byte instruction |
+| 47 | 0100 0111 | *See chart below | *See chart below | | Special two byte instruction |
 | 48 | 0100 1000 | AABL | | | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
 | 49 | 0100 1001 | SABL | | | Subtract bytes of implicit AL and BL (AL minus BL stored in BL) |
 | 4A | 0100 1010 | NABL | | | AND bytes of implicit AL and BL (AL AND BL stored in BL) |
@@ -213,12 +213,12 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 4E | 0100 1110 | XAZL | | | Transfer byte of implicit AL into ZL |
 | 4F | 0100 1111 | XASL | | | Transfer byte of implicit AL into SL |
 | | | | | | |
-| 50 | 0101 0000 | ADD | Word Register, Word Register | | Add word of two explicit registers (left plus right stored in left) |
-| 51 | 0101 0001 | SUB | Word Register, Word Register | | Subtract word of two explicit registers (left minus right stored in left) |
-| 52 | 0101 0010 | AND | Word Register, Word Register | | AND word of two explicit registers (left AND right stored in left) |
-| 53 | 0101 0011 | ORI | Word Register, Word Register | | OR word of two explicit registers (left OR right stored in left) |
-| 54 | 0101 0100 | ORE | Word Register, Word Register | | XOR word of two explicit registers (left XOR right stored in left) |
-| 55 | 0101 0101 | XFR | Word Register, Word Register | | Copy word of one explicit register into other explicit register (right into left) |
+| 50 | 0101 0000 | ADD | Word Register, Word Register | | Add word of two explicit registers (left plus right stored in right). Using an odd register for either operand will operate on memory. |
+| 51 | 0101 0001 | SUB | Word Register, Word Register | | Subtract word of two explicit registers (left minus right stored in right). Using an odd register for either operand will operate on memory. |
+| 52 | 0101 0010 | AND | Word Register, Word Register | | AND word of two explicit registers (left AND right stored in right). Using an odd register for either operand will operate on memory. |
+| 53 | 0101 0011 | ORI | Word Register, Word Register | | OR word of two explicit registers (left OR right stored in right). Using an odd register for either operand will operate on memory. |
+| 54 | 0101 0100 | ORE | Word Register, Word Register | | XOR word of two explicit registers (left XOR right stored in right). Using an odd register for either operand will operate on memory. |
+| 55 | 0101 0101 | XFR | Word Register, Word Register | | Copy word of one explicit register into other explicit register (left into right). Using an odd register for either operand will operate on memory. |
 | 56 | 0101 0110 | ?? | | | |
 | 57 | 0101 0111 | ?? | | | Execute micro code? |
 | 58 | 0101 1000 | AABW | | | Add word of implicit AW and BW (AW plus BW stored in BW) |
@@ -261,8 +261,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
 | 7C | 0111 1100 | JSR | [PC+N] | | Jump to subroutine at indirect Program Counter offset by N address |
 | 7D | 0111 1101 | JSR | Word Register, Mod. | Offset | Jump to subroutine at indexed mode register |
-| 7E | 0111 1110 | ?? | | | Memory banking? |
-| 7F | 0111 1111 | ?? | | | Memory banking? |
+| 7E | 0111 1110 | PUSHM | First Byte Register | Count - 1 | Push multiple 8 bit registers to the stack. Registers are pushed from last (highest) to first |
+| 7F | 0111 1111 | POPM  | First Byte Register | Count - 1 | Pop multiple 8 bit registers from the stack. Registers are popped from first (lowest) to last |
 | | | | | | |
 | 80 | 1000 0000 | LDAL | #Literal | | Load literal address into byte of AL register (Pretty sure 2-byte opcode) |
 | 81 | 1000 0001 | LDAL | Direct | | Load direct address into byte of AL register (Pretty sure 2-byte opcode) |
@@ -389,7 +389,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | F3 | 1111 0011 | STBW | PC+N | | Store word of BW register into direct Program Counter offset by N address |
 | F4 | 1111 0100 | STBW | [PC+N] | | Store word of BW register into indirect Program Counter offset by N address |
 | F5 | 1111 0101 | STBW | Word Register, Mod. | Offset | Store word of BW register into indexed register |
-| F6 | 1111 0110 | ?? | | | |
+| F6 | 1111 0110 | ?? | | | Something to do with page table management |
 | F7 | 1111 0111 | ?? | | | |
 | F8 | 1111 1000 | SBWA | | | Store word from implicit BW register to memory address stored in AW |
 | F9 | 1111 1001 | SBWB | | | Store word from implicit BW register to memory address stored in BW |
@@ -399,6 +399,33 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | FD | 1111 1101 | SBWS | | | Store word from implicit BW register to memory address stored in S |
 | FE | 1111 1110 | SBWC | | | Store word from implicit BW register to memory address stored in C |
 | FF | 1111 1111 | SBWP | | | Store word from implicit BW register to memory address stored in P |
+
+### 3x Extended Addressing
+
+If an odd register is specified for a 3x instruction, the operation is on memory. Note that this is still very much WIP.
+
+For a register specifier of 1, the effective address is the direct address of the word following. For other odd registers, the effective address is indexed from the relative 16 bit register.
+
+| Register Nibble | Meaning | Example | Description |
+|-----------------|---------|---------|-------------|
+| 1               | Direct  | `32 12 1234` | Clear word at address 1234 to 2 |
+| 3               | Indexed B | `32 32 1234` | Clear word at address 1234 + B to 2 |
+| 5               | Indexed B | `32 52 1234` | Clear word at address 1234 + X to 2 |
+| 7               | Indexed B | `32 72 1234` | Clear word at address 1234 + Y to 2 |
+| 9               | Indexed B | `32 92 1234` | Clear word at address 1234 + Z to 2 |
+| b               | Indexed B | `32 B2 1234` | Clear word at address 1234 + S to 2 |
+| d               | Indexed C | `32 D2 1234` | Possibly illegal. Clear word at address 1234 + C to 2 |
+| f               | Indexed P | `32 F2 1234` | Clear word at address 1234 + P to 2 |
+
+### 5x Extended Addressing
+
+If either of the register nibbles are odd for a 5x instruction, then extended addressing modes will be used for the instruction. The src and dest registers are obtained by stripping out the low bit of their nibbles. Note that this is still very much WIP.
+
+* Left Register odd, Right Register even - dest <- src op literal
+* Left Register even, Right Register odd - dest <- src op (direct)
+* Left Register odd, Right Register odd - dest <- src(index) op dest
+
+Note that 55 will ignore the non-memory operand.
 
 ## 2e Instructions
 
@@ -452,7 +479,7 @@ These instructions are mainly concerning DMA. There are eight DMA instructions a
 
 ## 46 Instructions
 
-These instructions are big number operations. The instruction form is `46 llllkkkk ssssmmnn` where `l` is the size of operand 1, `k` is the size of operand 2, `s` is the operation selection (so far 0 is `+`, 1 is `-`), `m` and `n` are CPU6 extended instruction addressing modes.
+These instructions are big number operations. The instruction form is `46 llllkkkk ssssmmnn` where `l` is the size of operand 1, `k` is the size of operand 2, `s` is the operation selection (so far 0 is `+`, 1 is `-`), `m` and `n` are CPU6 extended instruction addressing modes. The first operand is the source, the second is the destination.
 
 | Selector | Opcode  | Description |
 |----------|---------|-------------|
