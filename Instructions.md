@@ -143,7 +143,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 0C | 0000 1100 | ELO | | | Enable Link Out |
 | 0D | 0000 1101 | PCX | | | Transfer PC to X |
 | 0E | 0000 1110 | DLY | | | Delay 4.5 ms |
-| 0F | 0000 1111 | RIS | | | Return from interrupt using stack. (pops a byte, PC <- X, then pops the new value of X, then the new IPL, then the new Page Table Base)|
+| 0F | 0000 1111 | RSYS | | | Return from JSYS using stack. (pops a byte, PC <- X, then pops the new value of X, then the new IPL, then the new Page Table Base). See also JSYS |
 | | | | | | |
 | 10 | 0001 0000 | BL | PC+N | | Branch if Link/Carry Set |
 | 11 | 0001 0001 | BNL | PC+N | | Branch if Link/Carry not Set|
@@ -236,7 +236,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word X|
 | 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word X|
 | 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word X |
-| 66 | 0110 0110 | ?? | | | |
+| 66 | 0110 0110 | JSYS | #Literal| | System Call. Pushes CCR + Page Table Base, Current IPL, X, X <- PC, pushes literal as syscall argument. See also RSYS. |
 | 67 | 0110 0111 | ?? | | | |
 | 68 | 0110 1000 | STXW | Store Location| Store Location | Store word of XW register into PC address (PC)+ <- X. Opposite of 60 |
 | 69 | 0110 1001 | STXW | Direct | Direct | Store word of XW register into direct address |
@@ -253,7 +253,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 73 | 0111 0011 | JMP | PC+N | | Jump to direct Program Counter offset by N address |
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
 | 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
-| 76 | 0111 0110 | SYSCALL(?) | | | Turn on CPU Line 6 |
+| 76 | 0111 0110 | ?? | | | Turn on CPU Line 6 |
 | 77 | 0111 0111 | ?? | | | |
 | 78 | 0111 1000 | JSR | #Literal | #Literal | Jump to subroutine at literal address (Not possible?) |
 | 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
