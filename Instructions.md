@@ -236,7 +236,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word X|
 | 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word X|
 | 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word X |
-| 66 | 0110 0110 | JSYS | #Literal| | System Call. Pushes CCR + Page Table Base, Current IPL, X, X <- PC, pushes literal as syscall argument. See also RSYS. |
+| 66 | 0110 0110 | JSYS | #Literal| | System Call. Pushes CCR + Page Table Base, Current IPL, X, X <- PC, pushes literal as argument. Clears the Page Table Base and jumps to 0x0100. See also RSYS. |
 | 67 | 0110 0111 | ?? | | | |
 | 68 | 0110 1000 | STXW | Store Location| Store Location | Store word of XW register into PC address (PC)+ <- X. Opposite of 60 |
 | 69 | 0110 1001 | STXW | Direct | Direct | Store word of XW register into direct address |
