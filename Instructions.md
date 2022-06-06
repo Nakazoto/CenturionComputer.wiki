@@ -201,7 +201,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 42 | 0100 0010 | AND | Byte register, Byte register | | AND bytes of two explicit registers (left AND right stored in right) |
 | 43 | 0100 0011 | ORI | Byte register, Byte register | | OR bytes of two explicit registers (left OR right stored in right) |
 | 44 | 0100 0100 | ORE | Byte register, Byte register | | XOR bytes of two explicit registers (left XOR right stored in right) |
-| 45 | 0100 0101 | XFR | Byte register, Byte register | | Copy byte of one explicit register into other explicit register (right into right) |
+| 45 | 0100 0101 | XFR | Byte register, Byte register | | Copy byte of one explicit register into other explicit register (left into right) |
 | 46 | 0100 0110 | *See chart below | *See chart below | | Special two byte instruction |
 | 47 | 0100 0111 | *See chart below | *See chart below | | Special two byte instruction |
 | 48 | 0100 1000 | AABL | | | Add bytes of implicit AL and BL (AL plus BL stored in BL) |
@@ -230,12 +230,12 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 5E | 0101 1110 | XAZW | | | Transfer word of implicit AW into ZW |
 | 5F | 0101 1111 | XASW | | | Transfer word of implicit AW into SW |
 | | | | | | |
-| 60 | 0110 0000 | LDXW | #Literal | #Literal | Load immediate address into full word RT |
-| 61 | 0110 0001 | LDXW | Direct | Direct | Load direct address into full word RT |
-| 62 | 0110 0010 | LDXW | [Indirect] | [Indirect] | Load indirect address into full word RT |
-| 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word RT |
-| 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word RT |
-| 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word RT |
+| 60 | 0110 0000 | LDXW | #Literal | #Literal | Load immediate address into full word X |
+| 61 | 0110 0001 | LDXW | Direct | Direct | Load direct address into full word X |
+| 62 | 0110 0010 | LDXW | [Indirect] | [Indirect] | Load indirect address into full word X |
+| 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word X|
+| 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word X|
+| 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word X |
 | 66 | 0110 0110 | ?? | | | |
 | 67 | 0110 0111 | ?? | | | |
 | 68 | 0110 1000 | STXW | Store Location| Store Location | Store word of XW register into PC address (PC)+ <- X. Opposite of 60 |
@@ -261,8 +261,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
 | 7C | 0111 1100 | JSR | [PC+N] | | Jump to subroutine at indirect Program Counter offset by N address |
 | 7D | 0111 1101 | JSR | Word Register, Mod. | Offset | Jump to subroutine at indexed mode register |
-| 7E | 0111 1110 | PUSHM | First Byte Register | Count - 1 | Push multiple 8 bit registers to the stack. Registers are pushed from last (highest) to first |
-| 7F | 0111 1111 | POPM  | First Byte Register | Count - 1 | Pop multiple 8 bit registers from the stack. Registers are popped from first (lowest) to last |
+| 7E | 0111 1110 | PUSH | First Byte Register | Count - 1 | Push multiple 8 bit registers to the stack. Registers are pushed from last (highest) to first |
+| 7F | 0111 1111 | POP  | First Byte Register | Count - 1 | Pop multiple 8 bit registers from the stack. Registers are popped from first (lowest) to last |
 | | | | | | |
 | 80 | 1000 0000 | LDAL | #Literal | | Load literal address into byte of AL register (Pretty sure 2-byte opcode) |
 | 81 | 1000 0001 | LDAL | Direct | | Load direct address into byte of AL register (Pretty sure 2-byte opcode) |
