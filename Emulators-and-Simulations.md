@@ -6,7 +6,7 @@ This one is super cool because it's web-based, which means you can literally go 
 
 Click this [link for more information](https://github.com/DracoDrake/CenturionJS) as well the source files to build the emulator yourself.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Emulators/Draco/DracoEmu_s.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Emulators/Draco/DracoEmu_s1.jpg)
 
 # Msiddalingaiah's HDL Simulation
 Msiddalingaiah has been working on a verilog simulation of the CPU6 and they are getting very close indeed! So far, they have managed to get the simulation to load registers, execute basic math functions as well as some basic control function like NOP and DLY. 
