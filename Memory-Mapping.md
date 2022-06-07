@@ -13,6 +13,7 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | MUX Board | F201 | MUX Port 0 status/control |
 | | | |
 | DSK/DSK2 Board | F148 | Command register write (00: Read; 01: Write; 02: Seek; 03: RTZ (Return Track Zero)) |
+| DSK/DSK2 Board | F145 | Hawk status register () |
 | DSK/DSK2 Board | F144 | Hawk status register (Disk format = 16 (400 byte) sectors / track; 2 tracks / cyl.; 405 cyl. (810 tracks / platter = 5MB) ) |
 | DSK/DSK2 Board | F141/F142 | Sector address register (Cyl#, Head#, Sector#; MSB(CCCCCCCCCCCHSSSS)LSB) |
 | DSK/DSK2 Board | F140 | Unit select register (00: drive 0, platter 0; 01: drive 0, platter 1; etc.) |
