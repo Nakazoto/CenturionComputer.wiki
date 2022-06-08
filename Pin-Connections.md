@@ -94,7 +94,12 @@ If you want to double check how the reverse engineering process is going, please
 | H11.4  | | GND |
 | H11.5  | | GND |
 | H11.6  | | VCC |
-
+| H12.5/11  | | L13.4/L11.9 |
+| L11.2 | | P7.3 |
+| L11.6  | | M10.13/L10.5 |
+| L11.7  | | C10.1 |
+| L11.15 | | GND |
+| L14.4 | | L14.5 |
 
 
 ## Verified 2022-05-12
