@@ -87,6 +87,9 @@ If you want to double check how the reverse engineering process is going, please
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 
 ## Verified 2022-06-8
+
+| Chip.Pin | Area | Connections |
+| -------- | ------ | ----------- |
 | A2.9/10  | | A15.6 |
 | A2.11  | | Card Edge Front P11 |
 | A3.12  | | H12.2 |
