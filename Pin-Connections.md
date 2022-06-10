@@ -7,6 +7,11 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
+| B1.1 | | |
+| B1.2 | | |
+| B1.7 | | |
+| B1.10 | | |
+| | | |
 | A2.11 | Card edge, Five chip radius-ish | |
 | A14.1 | Column A | |
 | A14.2 | Column A | |
