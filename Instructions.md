@@ -442,7 +442,7 @@ The one example we have is 2E ssssC which would be first operand EA <- PC, secon
 | Mode | Function    | Description |
 |------|-------------|-------------|
 | 0    | EA <- (PC)  | Direct      | 
-| 1    | EA <- P + imm8 + r1 + r2 (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8 follows r1/r2 | |
+| 1    | EA <- imm8/imm16 + r1 + r2 (if r2 is not AW) r1/r2 are 16 bit registers indicated in byte following instruction high and low nibble respectively. imm8/imm16 follows r1/r2. Imm16 is used if r1 is odd (the word register is still used as the index) | |
 | 2    | EA <- R, R in high or low nibble of byte at PC determined by microcode | Register |
 | 3    | EA <- PC | Literal (illegal when address must be specified). Size provided in microcode. |
 
