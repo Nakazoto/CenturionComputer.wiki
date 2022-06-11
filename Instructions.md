@@ -507,7 +507,7 @@ These instructions appear to operate on strings or memory blocks. The general fo
 The third operand for 47 8x is always direct.
 
 | Selector | Opcode  | 1st Operand |2nd Operand | 3rd Operand |Description |
-|----------|---------|-------------|
+|----------|---------|-------------|------------|-------------|------------|
 | 0        |         | |||            |
 | 1        |         | |||            |
 | 2        |         | |||            |
