@@ -261,8 +261,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
 | 7C | 0111 1100 | JSR | [PC+N] | | Jump to subroutine at indirect Program Counter offset by N address |
 | 7D | 0111 1101 | JSR | Word Register, Mod. | Offset | Jump to subroutine at indexed mode register |
-| 7E | 0111 1110 | PUSH | First Byte Register | Count - 1 | Push multiple 8 bit registers to the stack. Registers are pushed from last (highest) to first |
-| 7F | 0111 1111 | POP  | First Byte Register | Count - 1 | Pop multiple 8 bit registers from the stack. Registers are popped from first (lowest) to last |
+| 7E | 0111 1110 | PUSH | First Byte Register in high nibble, Count - 1 in low nibble | | Push multiple 8 bit registers to the stack. Registers are pushed from last (highest) to first |
+| 7F | 0111 1111 | POP  | First Byte Register in high nibble, Count - 1 in low nibble | | Pop multiple 8 bit registers from the stack. Registers are popped from first (lowest) to last |
 | | | | | | |
 | 80 | 1000 0000 | LDAL | #Literal | | Load literal address into byte of AL register (Pretty sure 2-byte opcode) |
 | 81 | 1000 0001 | LDAL | Direct | | Load direct address into byte of AL register (Pretty sure 2-byte opcode) |
