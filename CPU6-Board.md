@@ -66,7 +66,7 @@ Sjsoftware's WIP Schematic:
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6schematic_20220501.png)
 
 Meisaka's WIP Schematic:
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/MeisakaSchema.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/MeisakaSchema_v2.png)
 
 # ROM Backups
 
