@@ -517,4 +517,4 @@ The third operand for 47 8x is always direct.
 | 6        | | | | | |
 | 7        | | | | | |
 | 8        | memcmp  | Count - 1 | Count Length any mode   | count length direct        | compare two blocks of memory                                |
-| 9        |         | |||            |
+| 9        | memset  | Count - 1 | Single Byte  | count length memory | copies first arg repeated to second arg | 
