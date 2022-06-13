@@ -124,7 +124,7 @@ If you want to double check how the reverse engineering process is going, please
 | K9.13  || B15.6 |
 | K9.12  || H13.6 |
 | F11.12 || M8.17, E11.13 |
-| B12.8  || F13.4 |
+| B12.8  || F13.3 |
 | A12.19 || K11.7, E15.10 |
 
 ## Verified 2022-06-8
