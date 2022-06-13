@@ -89,7 +89,7 @@ If you want to double check how the reverse engineering process is going, please
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 | K11.11 | | Not Found, believed to be NC |
 
-## Verified 2022-06-8
+## Verified 2022-06-10
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
