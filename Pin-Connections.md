@@ -87,6 +87,45 @@ If you want to double check how the reverse engineering process is going, please
 | -------- | ------ | ----------- |
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found |
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
+| K11.11 | | Not Found, believed to be NC |
+
+## Verified 2022-06-8
+
+| Chip.Pin | Area | Connections |
+| -------- | ------ | ----------- |
+| E8.13 | | B12.5 |
+| H11.14 || D7.14 |
+| H11.13 || C10.9 |
+| H11.11 || D6.14 |
+| H11.10 || D6.5  |
+| H11.7  || C11.9, C12.9 |
+| D6.15  || GND |
+| D6.2   || H12.9, D6.11 |
+| F11.11 || B11.2, B11.13 |
+| F11.10 || A13.12 |
+| F11.7  || B6.1, B5.1 |
+| F11.6  || E14.1, D6.6, D6.13 |
+| F11.4  || B12.9 |
+| D6.3   || C10.4, F12.12 |
+| J7.15  || D4.5 |
+| D4.4   || A14.8 |
+| A14.9  || A14.10, A15.2 |
+| K11.10 || B9.20, B10.20 |
+| H13.13 || K12.13 |
+| K12.3  || K12.2 |
+| K13.7  || L7.6 |
+| K13.9  || L7.8 |
+| K9.1   || B12.3 |
+| K9.2   || C13.2 |
+| K9.3   || D10.4 |
+| K9.4   || F12.9 |
+| K9.15  || D12.1 |
+| K9.14  || F14.6 |
+| K9.13  || B15.6 |
+| K9.12  || H13.6 |
+| F11.12 || M8.17, E11.13 |
+| B12.8  || F13.4 |
+| A12.19 || K11.7, E15.10 |
 
 ## Verified 2022-06-8
 
