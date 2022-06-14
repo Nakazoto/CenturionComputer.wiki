@@ -31,5 +31,9 @@ The only ROM on the DSK/AUT board is the MM1702 Ceramic EPROM in the center of t
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | DSK/AUT | E4 | Bootstrap | MM1702 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/DSK_E4) |
 
+And here's a closeup of the die on the ROM simply because I think it looks awesome:
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/IMG_3136.JPG)
+
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
