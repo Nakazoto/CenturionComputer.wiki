@@ -73,7 +73,7 @@ Bit 55 is MSB.
 | 1       |
 | 2       | M13 'LS259 enable? | enables latching to start/stop CPU operations
 | 3       | F11 'LS259 enable  | enables latching to start/stop CPU operations?
-| 4       |
+| 4       | Register write     | Same decoding in basic gates with clock delay
 | 5       | Load Page File?    | Loads the Result Register into the page file 
 | 6       | Load Work AR Low?  | Enables load on the low word of the work AR 'LS669s (consistent with microcode) |
 | 7       | Load Data Register | Tx register on AM2907s
@@ -118,10 +118,10 @@ Note that these addresses get decoded before storage in the pipeline register an
 | Address | B select | Function |
 |---------|----------|----------|
 | 0       | 0, 1     | Interrupt enable (on = enabled). Controlled by EI/DI instructions |
-| 1       | 2, 3     | |
-| 2       | 4, 5     | |
+| 1       | 2, 3     | Address Bus enable (off = enabled) |
+| 2       | 4, 5     | DMA address increment control? |
 | 3       | 6, 7     | Increment/Decrement control of address register? Off is decrement |
-| 4       | 8, 9     | |
+| 4       | 8, 9     | DMA control? |
 | 5       | 10, 11   | Controlled by 96/a6 instructions |
 | 6       | 12, 13   | Controlled by 76/86 instructions |
 | 7       | 14, 15   | DMA enable (on). Controlled by 2f x6/x7 instruction. x6 enables |
