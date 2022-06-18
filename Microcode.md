@@ -237,6 +237,7 @@ This is an incomplete list of significant addresses in the CPU6 microcode
 | 18e     | | RIM entry (illegal instruction?) |
 | 193     | | RSR entry |
 | 1af     | | RF entry |
+| 1b0     | | 67 instruction entry |
 | 1ba     | | ?? BTM entry - is this still BTM? |
 | 1ca     | | ?? ELO entry - is this still ELO? |
 | 1ce     | | BS4 entry |
@@ -250,4 +251,4 @@ This is an incomplete list of significant addresses in the CPU6 microcode
 | 1fe     | | BS1 entry |
 | |
 | 48e     | | Save PC to register indexed by r09 in current IPL |
-| 76c     | | Test Q for zero |
+| 76c     | | Test Q for zero, jump to caller/9 non-zero, caller/b zero. Caller pops stack |
