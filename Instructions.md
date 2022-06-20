@@ -502,9 +502,8 @@ These instructions are big number operations. The instruction form is `46 llllkk
 
 ## 47 Instructions
 
-These instructions appear to operate on strings or memory blocks. The general form is `47 ssssmmnn` followed by the operands. `m` and `n` are the CPU6 addressing modes. `47 4x` and `47 8x` have an additional literal byte length argument (length of block - 1). We have examples of `47 40` and `47 80` but not any examples of `47 0x`, `47 1x`, `47 2x` or `47 3x`
+These instructions appear to operate on strings or memory blocks. The general form is `47 ssssmmnn` followed by the operands. `m` and `n` are the CPU6 addressing modes. `47 4x` and `47 8x` have an additional literal byte length argument (length of block - 1).
 
-The third operand for 47 8x is always direct.
 
 | Selector | Opcode  | 1st Operand |2nd Operand | 3rd Operand |Description |
 |----------|---------|-------------|------------|-------------|------------|
@@ -516,5 +515,5 @@ The third operand for 47 8x is always direct.
 | 5        | | | | | |
 | 6        | | | | | |
 | 7        | | | | | |
-| 8        | memcmp  | Count - 1 | Count Length any mode   | count length direct        | compare two blocks of memory                                |
+| 8        | memcmp  | Count - 1 | Count Length any mode   | count length memory | compare two blocks of memory                                |
 | 9        | memset  | Count - 1 | Single Byte  | count length memory | copies first arg repeated to second arg | 
