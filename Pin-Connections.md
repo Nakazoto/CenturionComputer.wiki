@@ -7,65 +7,187 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
-| B1.1 | F11? | |
-| | | |
-| A2.11 | Card edge, Five chip radius-ish | |
-| A14.1 | Column A | |
-| A14.2 | Column A | |
-| A14.4 | Column A | |
-| A14.5 | Column A | |
-| A14.6 | Card edge back | |
-| A14.9 | Column A | |
-| A14.13 | Column A | |
-| A15.11 | Column A | |
-| | | |
-| C7.4 | B7.2 ||
-| **C8.8** | B9, B10, C7, B7, B8, A8 ||
-| C11.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
-| C11.3 | C12 14, 13, 12, 11| |
-| C11.4 | C12 14, 13, 12, 11| |
-| C11.5 | C12 14, 13, 12, 11| |
-| C11.6 | C12 14, 13, 12, 11| |
-| C11.9 | stop if found: H11 pin 7, 15, 14, 13, 12, 11, 10, 9. basic gates within 2 chip radius of D10 | |
-| C12.2 | stop if found: GND or pin 1, basic gates within 2 chip radius of D10 | |
+| A15.11 | Column A, edge connector | |
+| A14.1 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A14.2 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A14.4 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A14.5 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A14.9 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A14.13 | Column A, B7-B15, C7-C15, D7-D15  | |
+| A13.1 | A13 other pins, B7-B15, C7-C15, D7-D15, VCC, GND ||
+| A13.13 | A13 other pins, B7-B15, C7-C15, D7-D15, VCC, GND ||
+| A3.9  | B1-B6, C1-C6 | |
+| A2.13 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A2.10 | Column A, B7-B15, C7-C15, D7-D15 | |
+||||
+| B7.2  | Column A, Column B, Column C, D7-D15 | |
+| B7.3  | Column A, Column B, Column C, D7-D15 | |
+| B8.1  | Column A, Column B, Column C, D7-D15 | |
+| B8.2  | Column A, Column B, Column C, D7-D15 | |
+| B8.3  | Multiple, Column B, Column C, D7-D15 | |
+| B8.4  | Multiple, Column B, Column C, D7-D15 | |
+| B8.5  | Multiple, Column B, Column C, D7-D15 | |
+| B8.6  | Multiple, Column B, Column C, D7-D15 | |
+| B10.21 | B1-B6, C1-C6 ||
+| B10.6  | B1-B6, C1-C6 ||
+| B10.7  | B1-B6, C1-C6 ||
+| B10.19 | GND ||
+| B10.17 | VCC ||
+| B10.18 | GND ||
+| B10.9  | C9  ||
+| B10.11 | C9  ||
+| B10.13 | C9  ||
+| B10.15 | C9  ||
+| B12.4  | Column A, Column B, Column C, D7-D15 ||
+| B12.5  | Column A, Column B, Column C, D7-D15 ||
+| B12.9  | Column A, Column B, Column C, D7-D15 ||
+| B15.1  | VCC, Column A, B7-B15, C7-C15, D7-D15 ||
+| B15.4  | VCC, Column A, B7-B15, C7-C15, D7-D15 ||
+| B15.13 | VCC, Column A, B7-B15, C7-C15, D7-D15 ||
+| |||
+| **C15.1** | GND, VCC  | |
+| C15.2 | B7-B15, C7-C15, D7-D15, top half (7-15) of board | |
+| C15.3 | VCC, GND, C9, F9, F7 | |
+| C15.4 | VCC, GND, C9, F9, F7 | |
+| C15.5 | VCC, GND, C9, F9, F7 | | 
+| C15.6 | VCC, GND, C9, F9, F7 | |
+| C15.10 | VCC, GND | |
+| C14.3 | D9| |
+| C14.6 | D9| |
+| C14.10 | D9| |
+| C14.11 | C13 pin 15 | |
+| C14.13 | D9 | |
+| **C14.15** | stop if found: GND, VCC, K5, D12, D11, D10, D9, D5 | |
+| **C14.1** | stop if found: K5, D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11, K11 | |
+| C13.4 | B13 ||
+| C11.2 | GND or pin  1| |
+| C11.11 | C12 ||
+| C11.12 | C12 ||
+| C11.13 | C12 ||
+| C11.14 | C12 ||
+| C12.15 | GND, VCC, D5 | |
+| C12.11 | C11 ||
+| C12.12 | C11 ||
+| C12.13 | C11 ||
+| C11.14 | C11 ||
+| C12.2 | GND or pin 1 | |
+| C12.15 | GND, VCC, D5 | |
+| C10.1  | Column A, Column B, Column C, D7-D15 ||
+| C10.9  | Column A, Column B, Column C, D7-D15 ||
+| C10.13 | Column A, Column B, Column C, D7-D15, possibly NC ||
+| C9.2   | F7, F9 ||
+| C9.4   | F7, F9 ||
+| C9.13  | F7, F9 ||
+| C9.17  | F7, F9 ||
+| C9.18  | F7, F9 ||
+| C8.1   | B1-B6, C1-C6 ||
+| C8.4   | B7-B15, C7-C15, D7-D15 ||
+| C7.5   | B7-B15, C7-C15, D7-D15 ||
+| C7.12  | B7-B15, C7-C15, D7-D15 ||
+||||
+| D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
+| D6.3   | B7-B15, C7-C15, D7-D15 (need to find an output pin) ||
+| D6.1   | B7-B15, C7-C15, D7-D15 (need to find an output pin) ||
+| D7.1   | sockets and connectors ||
+| D7.4   | VCC, GND ||
+| D7.12  | VCC, GND ||
+| D7.11  | E7-15, F11-15, H11-15, J9-15, K9-15, L10-15 ||
+| D8.4   | Top half (7-15) of board ||
+| D8.9   | Top half (7-15) of board ||
+| D8.13  | Top half (7-15) of board ||
+| D9.14  | F7, F9 ||
+| D10.3 | Multiple connections - Same chip pin 5. C13.2 TBC ||
+| D10.6 | C13 ||
+| D11.3 | F7, F9 ||
+| D11.6 | F7, F9 ||
+| D12.1 | Top half of board (7-15) ||
+| D12.2 | Top half of board (7-15) ||
+| D12.4 | Top half of board (7-15) ||
+| D12.9 | Top half of board (7-15) ||
+| D12.12 | Top half of board (7-15) ||
+| D13.13 | D14, D15 ||
+| D14.19 | GND ||
+| D14.17 | VCC ||
+| D14.18 | GND ||
+| D14.9  | C9  ||
+| D14.11 | C9  ||
+| D14.13 | C9  ||
+| D14.15 | C9  ||
+| D15.19 | GND ||
+| D15.17 | VCC ||
+| D15.18 | GND ||
+| D15.9  | C9  ||
+| D15.11 | C9  ||
+| D15.13 | C9  ||
+| D15.15 | C9  ||
+||||
+| E10.5 | Top half of board (7-15) ||
+| E10.9 | Top half of board (7-15) ||
+| E11.4 | Top half of board (7-15) ||
+| E11.14 | Top half of board (7-15) ||
+| E12.5 | Top half of board (7-15) ||
+| E12.6 | Top half of board (7-15) ||
+| E14.4 | VCC, Top half of board (7-15) ||
+||||
+| A12.13 | F9, F7 ||
+| A12.7  | F9, F7 ||
+| A12.3  | F9, F7 ||
+| A11.17 | F9, F7 ||
+| A11.13 | F9, F7 ||
+| A11.7  | F9, F7 ||
+| A11.3  | F9, F7 ||
+| A10.13 | F9, F7 ||
+| A10.2  | B10, B9 ||
+| A9.12 | Edge Connector ||
+| A9.13 | F9, F7 ||
+| A9.11 | B10, B9 ||
+| A8.11 | D9 ||
+| A8.6  | F9, F7 ||
+| A8.5  | D9 ||
+| A8.2  | D9 ||
+| A7.17 | B1 - B6, C1 - C6 ||
+| A6.10 | F9, F7 ||
+| A6.12 | NC? Check edge connector ||
+| A6.13 | F9, F7 ||
+| A5.5  | B1 - B6, C1 - C6 ||
+| A5.9  | F11 (maybe already beeped) ||
+| A4.3  | F9, F7 ||
+| A4.6  | F9, F7 ||
+| A4.9  | F11 (maybe already beeped) ||
+| A4.10 | F9, F7 ||
+| A4.13 | F9, F7 ||
+| C11.3 | F9, F7| |
+| C11.4 | F9, F7| |
+| C11.5 | F9, F7| |
+| C11.6 | F9, F7| |
 | C12.3 | C11 14, 13, 12, 11 | |
 | C12.4 | C11 14, 13, 12, 11 | |
 | C12.5 | C11 14, 13, 12, 11 | |
 | C12.6 | C11 14, 13, 12, 11 | |
-| C12.15 | GND | |
-| **C13.2** | D10, 2 chip radius from D12 (basic gates) | |
-| **C14.1** | stop if found: K5, D6, D5, D4, E7, E6, E5, F6, J13-9, K13, H11, K11 | |
-| C14.3 | stop if found: C15 output pins 11-14, UD9| |
-| C14.6 | stop if found: C15 output pins 11-14, UD9| |
-| C14.10 | stop if found: C15 output pins 11-14, UD9| |
-| C14.11 |  C13 pin 15 | |
-| C14.13 | stop if found:  C15 output pins 11-14| |
-| **C14.15** | stop if found: K5, D12, D11, D10, D9, D5 |  |
-| **C15.1** | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
-| C15.2 | stop if found: K5 pin 2, H11 outputs, K11 outputs | |
-| C15.3 | stop if found: AM2901s 36-39 or C9 output pins | |
-| C15.4 | stop if found: AM2901s 36-39 or C9 output pins | |
-| C15.5 | stop if found:AM2901s 36-39 or C9 output pins | | 
-| C15.6 | stop if found:AM2901s 36-39 or C9 output pins | |
-| C15.10 | VCC | |
+| D9.8 | possibly NC ||
+| D9.11 | possibly NC ||
+| E8.8  | possibly NC ||
+| E8.9  | possibly NC ||
+| E12.8 | possibly NC ||
+| E12.9 | possibly NC ||
+| E12.11 | possibly NC ||
+| E12.12 | possibly NC ||
 | | | |
-| A13.13 | A13 other pins, B12, B11, D12, VCC, GND | |
-| A13.12 | A13 other pins, B12, B11, D12, VCC, GND | |
+| A2.11 | Card edge, Five chip radius-ish | |
+| A14.6 | Card edge back | |
+| A14.13 | Column A | |
+| | | |
+| C7.4 | B7.2 ||
+| **C8.8** | B9, B10, C7, B7, B8, A8 ||
 | | | |
 | **L9.3** | E6.9, J7.1 (2909), K7.1 (2909) ||
 | **L9.10** | K6 ||
 | **H13.6** | K9, L9, M9 ||
 | | | |
-| M13.1 | AM2901s 17-10 ||
-| M13.2 | AM2901s 17-10 ||
-| M13.3 | AM2901s 17-10 ||
-| M13.13 | AM2901s 17-10 ||
-| M13.4 | Column M ||
-| M13.5 | Column M ||
-| M13.6 | Column M ||
-| M13.7 | Column M ||
-| M13.12 | F14, A14, Column M ||
-| M13.14 | Stop if found: H11.10-11, 12-15, K11.10, 11, 13, 15 ||
+| M13.1 | F7, F9 ||
+| M13.2 | F7, F9 ||
+| M13.3 | F7, F9 ||
+| M13.13 | F7, F9 ||
 |||| 
 | M14.12  | AM2901s pins 22-25 ||
 | M14.14  | AM2901s pins 22-25 ||
@@ -74,12 +196,6 @@ If you want to double check how the reverse engineering process is going, please
 | M14.7  | AM2901s pins 22-25 ||
 | M14.9  | AM2901s pins 22-25 ||
 ||||
-| D4.4 | R-Array R7 or R4 (in the K6 area) to P7 and the DIP switch ||
-| D6.1 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
-| D6.2 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
-| D6.15 | stop if found: F6, F5, H6, H5, J6, J5, L6.4, J13-9, K13-9 ||
-| D9.13 | self.12, C9 ||
-| D10.3 | Multiple connections - Same chip pin 5. UC13.2 TBC ||
 
 ## Failures
 
