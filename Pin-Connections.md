@@ -10,8 +10,8 @@ If you want to double check how the reverse engineering process is going, please
 | A15.11 | Column A, edge connector | |
 | A14.1 | Column A, B7-B15, C7-C15, D7-D15 | |
 | A14.2 | Column A, B7-B15, C7-C15, D7-D15 | |
-| A14.4 | Column A, B7-B15, C7-C15, D7-D15 | |
-| A14.5 | Column A, B7-B15, C7-C15, D7-D15 | |
+| A14.4 | Check A14.6 on edge connector first, Column A, B7-B15, C7-C15, D7-D15, Possibly NC | |
+| A14.5 | Check A14.6 on edge connector first, Column A, B7-B15, C7-C15, D7-D15, Possibly NC | |
 | A14.9 | Column A, B7-B15, C7-C15, D7-D15 | |
 | A14.13 | Column A, B7-B15, C7-C15, D7-D15  | |
 | A13.1 | A13 other pins, B7-B15, C7-C15, D7-D15, VCC, GND ||
@@ -128,6 +128,84 @@ If you want to double check how the reverse engineering process is going, please
 | E12.5 | Top half of board (7-15) ||
 | E12.6 | Top half of board (7-15) ||
 | E14.4 | VCC, Top half of board (7-15) ||
+| E15.4 | Self, Top half of board (7-15) ||
+| E15.12 | Self, Top half of board (7-15) ||
+||||
+| F12.2 | Self, Top half of board (7-15) ||
+| F12.10 | Self, VCC, Top half of board (7-15) ||
+| F12.12 | (pinned out from D6.3, Top half of board || 
+| F12.13 | Self, VCC, D4, Top half of board (7-15) ||
+| F13.1  | D4, VCC, Top half of board (7-15) ||
+| F14.4  | Self, Top half of board (7-15) ||
+||||
+| H12.1  | VCC, GND, Top half of board (7-15) ||
+| H12.4  | VCC, GND, Top half of board (7-15) ||
+| H12.15 | Self pin 1, VCC, GND, Top half of board (7-15) ||
+| H12.12 | Self pin 4, VCC, GND, Top half of board (7-15) ||
+| H13.13 | Self pin 12, Top half of board (7-15) ||
+| H13.12 | Top half of board (7-15) ||
+| H14.4  | Top half of board (7-15) ||
+| H14.6  | Top half of board (7-15) ||
+| H14.10 | Top half of board (7-15) ||
+||||
+| J9.11  | F7 ||
+| J9.14  | Self pin 2 ||
+| J10.1  | F7, F9, J9-15, K9-15 ||
+| J10.9  | L9 ||
+| J11.4  | C9 ||
+| J11.3  | VCC ||
+| J11.1  | F7, F9, J9-15, K9-15 ||
+| J11.14 | VCC ||
+| J11.12 | F7, F9, J9-15, K9-15 ||
+| J12.6  | M12 ||
+| J12.5  | J9 ||
+| J12.1  | GND, top half of board (7-15) ||
+| J10.10 | M12 ||
+| J12.12 | C9  ||
+| J12.11 | J9  ||
+| J12.15 | GND, top half of board (7-15) ||
+| J13.6  | J9-15, K9-15 ||
+| J13.4  | J9-15, K9-15, M12, top half of board (7-15) ||
+| J13.3  | GND ||
+| J13.11 | J9-15, K9-15, M12, top half of board (7-15) ||
+| J13.13 | GND ||
+||||
+| K11.5  | Self pin 4, GND, top half of board (7-15) ||
+| K11.6  | VCC, top half of board (7-15) ||
+| K13.3  | GND ||
+| K13.13 | GND ||
+| K13.10 | M12, F13, VCC, GND, top half of board (7-15) ||
+||||
+| **L9.3** | VCC, E6.9, J7.1 (2909), K7.1 (2909) ||
+| **L9.10** | K6 ||
+| L13.1  | VCC ||
+||||
+| M7.8   | Column M, dip switch, P2, P3 connectors ||
+| M8.1   | M13, GND, top half of board (7-15), P2 connector  ||
+| M8.19  | M13, GND, top half of board (7-15), P2 connector  ||
+| M9.1   | VCC, top half of board (7-15) ||
+| M9.2   | top half of board (7-15) ||
+| M9.4   | VCC, top half of board (7-15) ||
+| M9.10  | VCC, top half of board (7-15) ||
+| M10.12 | top half of board (7-15)      ||  
+| M13.1 | F7, F9 ||
+| M13.2 | F7, F9 ||
+| M13.3 | F7, F9 ||
+| M13.13 | F7, F9 ||
+| M14.19 | GND ||
+| M15.1  | GND ||
+| M15.19 | GND ||
+| M15.13 | D11 ||
+||||
+| K6.4 | L5, K5 ||
+| F6.6 | GND ||
+| F6.5 | VCC ||
+| F6.4 | J9  ||
+| F6.3 | GND, VCC, J9-15, K9-15, M12 ||
+| F6.1 | H5, F5 ||
+| H6.5 | J9 ||
+| H6.10 | VCC, GND, J9-15, K9-15, M12 ||
+| H6.13 | VCC, GND, J9-15, K9-15, M12 ||
 ||||
 | A12.13 | F9, F7 ||
 | A12.7  | F9, F7 ||
@@ -160,10 +238,6 @@ If you want to double check how the reverse engineering process is going, please
 | C11.4 | F9, F7| |
 | C11.5 | F9, F7| |
 | C11.6 | F9, F7| |
-| C12.3 | C11 14, 13, 12, 11 | |
-| C12.4 | C11 14, 13, 12, 11 | |
-| C12.5 | C11 14, 13, 12, 11 | |
-| C12.6 | C11 14, 13, 12, 11 | |
 | D9.8 | possibly NC ||
 | D9.11 | possibly NC ||
 | E8.8  | possibly NC ||
@@ -172,30 +246,26 @@ If you want to double check how the reverse engineering process is going, please
 | E12.9 | possibly NC ||
 | E12.11 | possibly NC ||
 | E12.12 | possibly NC ||
+| F13.6 | Possibly NC ||
+| H14.12 | Possibly NC ||
+| H14.14 | Possibly NC ||
+| H14.14 | VCC, Possibly NC ||
+| L13.11 | VCC, Possibly NC ||
+| L13.12 | Possibly NC ||
+| L13.13 | Possibly NC ||
+| L13.14 | Possibly NC ||
+| L13.15 | VCC, Possibly NC ||
+| L14.1  | Possibly NC ||
+| L14.2  | Possibly NC ||
+| L14.9  | Possibly NC ||
+| L14.10 | Possibly NC ||
 | | | |
+| M14.9 | P3 Connector, P2 Connector ||
+||||
 | A2.11 | Card edge, Five chip radius-ish | |
-| A14.6 | Card edge back | |
 | A14.13 | Column A | |
-| | | |
 | C7.4 | B7.2 ||
 | **C8.8** | B9, B10, C7, B7, B8, A8 ||
-| | | |
-| **L9.3** | E6.9, J7.1 (2909), K7.1 (2909) ||
-| **L9.10** | K6 ||
-| **H13.6** | K9, L9, M9 ||
-| | | |
-| M13.1 | F7, F9 ||
-| M13.2 | F7, F9 ||
-| M13.3 | F7, F9 ||
-| M13.13 | F7, F9 ||
-|||| 
-| M14.12  | AM2901s pins 22-25 ||
-| M14.14  | AM2901s pins 22-25 ||
-| M14.16  | AM2901s pins 22-25 ||
-| M14.18  | AM2901s pins 22-25 ||
-| M14.7  | AM2901s pins 22-25 ||
-| M14.9  | AM2901s pins 22-25 ||
-||||
 
 ## Failures
 
