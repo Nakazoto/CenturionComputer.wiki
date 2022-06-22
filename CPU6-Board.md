@@ -63,10 +63,10 @@ Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. W
 Right click and "Save As..." or "Open Image in New Tab" to see full resolution of schematics. Visit their Github for the original files to the most up to date and highest resolution files.
 
 Sjsoftware's WIP Schematic:
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/SJS_Schema_v2s.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/SJS_Schema_v3.png)
 
 Meisaka's WIP Schematic:
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/MeisakaSchema_v2.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/MeisakaSchema_v3.png)
 
 # ROM Backups
 
