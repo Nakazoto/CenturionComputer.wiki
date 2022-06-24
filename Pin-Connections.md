@@ -9,7 +9,6 @@ If you want to double check how the reverse engineering process is going, please
 | -------- | ------ | ----------- |
 | D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
 | D6.3   | B7-B15, C7-C15, D7-D15 (need to find an output pin) ||
-| D6.1   | B7-B15, C7-C15, D7-D15 (need to find an output pin) | F11.9 |
 | D7.1   | sockets and connectors ||
 | D7.4   | VCC, GND ||
 | D7.12  | VCC, GND ||
@@ -18,7 +17,7 @@ If you want to double check how the reverse engineering process is going, please
 | D8.9   | Top half (7-15) of board ||
 | D8.13  | Top half (7-15) of board ||
 | D9.14  | F7, F9 ||
-| D10.3 | Multiple connections - Same chip pin 5. C13.2 TBC ||
+| D10.3 | C13.2 ||
 | D10.6 | C13 ||
 | D11.3 | F7, F9 ||
 | D11.6 | F7, F9 ||
@@ -109,7 +108,7 @@ If you want to double check how the reverse engineering process is going, please
 | M9.2   | top half of board (7-15) ||
 | M9.4   | VCC, top half of board (7-15) ||
 | M9.10  | VCC, top half of board (7-15) ||
-| M10.12 | top half of board (7-15)      ||  
+| M10.12 | VCC, top half of board (7-15) ||  
 | M13.1 | F7, F9 ||
 | M13.2 | F7, F9 ||
 | M13.3 | F7, F9 ||
@@ -160,6 +159,10 @@ If you want to double check how the reverse engineering process is going, please
 | C11.4 | F9, F7| |
 | C11.5 | F9, F7| |
 | C11.6 | F9, F7| |
+| C12.11 | C11 | |
+| C12.12 | C11 | |
+| C12.13 | C11 | |
+| C11.14 | C11 | |
 | D9.8 | possibly NC ||
 | D9.11 | possibly NC ||
 | E8.8  | possibly NC ||
@@ -197,7 +200,7 @@ If you want to double check how the reverse engineering process is going, please
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 | K11.11 | | Not Found, believed to be NC |
 
-## Verified 2022-06-24 |
+## Verified 2022-06-24
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
@@ -262,10 +265,6 @@ If you want to double check how the reverse engineering process is going, please
 | C11.13 | C12 | C12.4 |
 | C11.14 | C12 | C12.3 |
 | C11.15 | GND, VCC, D5 | GND |
-| C12.11 | C11 | |
-| C12.12 | C11 | |
-| C12.13 | C11 | |
-| C11.14 | C11 | |
 | C12.2 | GND or pin 1 | D4.12 |
 | C12.15 | GND, VCC, D5 | GND |
 | C10.1  | Column A, Column B, Column C, D7-D15 ||
@@ -281,6 +280,7 @@ If you want to double check how the reverse engineering process is going, please
 | C8.5   | B7-B15, C7-C15, D7-D15 | B10.10 |
 | C7.5   | B7-B15, C7-C15, D7-D15 | B6.13  |
 | C7.12  | B7-B15, C7-C15, D7-D15 | B9.12  |
+| D6.1   | B7-B15, C7-C15, D7-D15 (need to find an output pin) | F11.9 |
 
 ## Verified 2022-06-10
 
