@@ -254,8 +254,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
 | 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
 | 76 | 0111 0110 | ?? | | | Turn on CPU Line 6 |
-| 77 | 0111 0111 | Word Register, Word Register | | | Multiply or Divide? Using an odd register for either operand will operate on memory.|
-| 78 | 0111 1000 | Word Register, Word Register | | | Multiply or Divide? Using an odd register for either operand will operate on memory.|
+| 77 | 0111 0111 | MUL | Word Register, Word Register | | Multiply Using an odd register for either operand will operate on memory.|
+| 78 | 0111 1000 | DIV | Word Register, Word Register | | Divide Using an odd register for either operand will operate on memory.|
 | 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
 | 7A | 0111 1010 | JSR | [Indirect] | [Indirect] | Jump to subroutine at indirect address |
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
