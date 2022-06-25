@@ -485,13 +485,13 @@ These instructions are big number operations. The instruction form is `46 llllkk
 |----------|---------|-------------|
 | 0        | ADDBIG  | Adds two big numbers. Dest = Src + Dest |
 | 1        | SUBBIG  | Subtracts two big numbers. Dest = Src - Dest |
-| 2        |||
-| 3        |||
+| 2        | CMPBIG? | WIP, Set flags based on subtraction? |
+| 3        | ?? ||
 | 4        |||
-| 5        |||
+| 5        | MULBIG | Multiplies two big numbers. |
 | 6        |||
-| 7        |||
-| 8        |||
+| 7        | DIVBIG | Divides two big numbers. |
+| 8        | BASECOV? | WIP, helps converts from bignum to a base 10 or base 16 ascii string |
 | 9        |||
 | a        |||
 | b        |||
