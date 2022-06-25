@@ -18,6 +18,7 @@ If you want to double check how the reverse engineering process is going, please
 | D7.4   | VCC, GND ||
 | D7.12  | VCC, GND ||
 | D7.11  | E7-15, F11-15, H11-15, J9-15, K9-15, L10-15 ||
+| D8.1   | Top half (7-15) of board ||
 | D8.4   | Top half (7-15) of board ||
 | D8.9   | Top half (7-15) of board ||
 | D8.13  | Top half (7-15) of board ||
@@ -35,17 +36,17 @@ If you want to double check how the reverse engineering process is going, please
 | D14.19 | GND ||
 | D14.17 | VCC ||
 | D14.18 | GND ||
-| D14.9  | C9  ||
-| D14.11 | C9  ||
-| D14.13 | C9  ||
-| D14.15 | C9  ||
-| D15.19 | GND ||
+| D14.9  | C9, Top half Column J (7-15) ||
+| D14.11 | C9, Top half Column J (7-15) ||
+| D14.13 | C9, Top half Column J (7-15) ||
+| D14.15 | C9, Top half Column J (7-15) ||
 | D15.17 | VCC ||
 | D15.18 | GND ||
-| D15.9  | C9  ||
-| D15.11 | C9  ||
-| D15.13 | C9  ||
-| D15.15 | C9  ||
+| D15.19 | GND ||
+| D15.9  | C9, Top half Column J (7-15) ||
+| D15.11 | C9, Top half Column J (7-15) ||
+| D15.13 | C9, Top half Column J (7-15) ||
+| D15.15 | C9, Top half Column J (7-15) ||
 ||||
 | E10.5 | Top half of board (7-15) ||
 | E10.9 | Top half of board (7-15) ||
@@ -112,7 +113,7 @@ If you want to double check how the reverse engineering process is going, please
 | M9.2   | top half of board (7-15) ||
 | M9.4   | VCC, top half of board (7-15) ||
 | M9.10  | VCC, top half of board (7-15) ||
-| M10.12 | VCC, top half of board (7-15) ||  
+| M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||  
 | M13.1 | F7, F9 ||
 | M13.2 | F7, F9 ||
 | M13.3 | F7, F9 ||
@@ -190,8 +191,7 @@ If you want to double check how the reverse engineering process is going, please
 | | | |
 | M14.9 | P3 Connector, P2 Connector ||
 ||||
-| C7.4 | B7.2 ||
-| **C8.8** | B9, B10, C7, B7, B8, A8 ||
+| **C8.8** | B7, B9, B10, C7, B8, A8 ||
 
 ## Failures
 
@@ -210,7 +210,7 @@ If you want to double check how the reverse engineering process is going, please
 | A14.2 | Column A, B7-B15, C7-C15, D7-D15 | Pin 1,  |
 | A14.4 | Check A14.6 on edge connector first, Column A, B7-B15, C7-C15, D7-D15, Possibly NC | A14.5, B10.10 |
 | A14.5 | Check A14.6 on edge connector first, Column A, B7-B15, C7-C15, D7-D15, Possibly NC | A14.4 |
-| A114.6 | | T26 |
+| A14.6 | | T26 |
 | A14.13 | Column A, B7-B15, C7-C15, D7-D15  | A14.12 |
 | A13.1 | A13 other pins, B7-B15, C7-C15, D7-D15, VCC, GND | A13.2 |
 | A13.9 | | A13.10 |
@@ -268,12 +268,12 @@ If you want to double check how the reverse engineering process is going, please
 | C11.15 | GND, VCC, D5 | GND |
 | C12.2 | GND or pin 1 | D4.12 |
 | C12.15 | GND, VCC, D5 | GND |
-| C10.1  | Column A, Column B, Column C, D7-D15 ||
-| C10.9  | Column A, Column B, Column C, D7-D15 ||
+| C10.1  | Column A, Column B, Column C, D7-D15 | L11.7 |
+| C10.9  | Column A, Column B, Column C, D7-D15 | H11.13 |
 | C10.11 | B12? | B12.2, B12.13, B7.8 |
 | C10.13 | Column A, Column B, Column C, D7-D15, possibly NC | C5.15 |
 | C9.3   | F7, F9 | F9.36 |
-| C9.5   | F7, F9 | F9.37 |
+| C9.4   | F7, F9 | F9.37 |
 | C9.13  | F7, F9 | F7.36 |
 | C9.17  | F7, F9 | F7.38 |
 | C9.18  | F7, F9 | F7.39 |
@@ -281,7 +281,7 @@ If you want to double check how the reverse engineering process is going, please
 | C8.5   | B7-B15, C7-C15, D7-D15 | B10.10 |
 | C7.5   | B7-B15, C7-C15, D7-D15 | B6.13  |
 | C7.12  | B7-B15, C7-C15, D7-D15 | B9.12  |
-| D6.1   | B7-B15, C7-C15, D7-D15 (need to find an output pin) | F11.9 |
+| D6.1   | B7-B15, C7-C15, D7-D15 (need to find an output pin) | B15.10, F11.9 |
 
 ## Verified 2022-06-10
 
