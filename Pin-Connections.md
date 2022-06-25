@@ -21,6 +21,7 @@ If you want to double check how the reverse engineering process is going, please
 | D8.1   | Top half (7-15) of board ||
 | D8.4   | Top half (7-15) of board ||
 | D8.9   | Top half (7-15) of board ||
+| D8.12  | Top half (7-15) of board ||
 | D8.13  | Top half (7-15) of board ||
 | D9.14  | F7, F9 ||
 | D10.3 | C13.2 ||
