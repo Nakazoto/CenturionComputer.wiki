@@ -7,7 +7,9 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
-| A14.3    | Edge Connector ||
+| A14.3    | Edge Connector       ||
+| B7.5     | C8, B1-B10, C1-C6    ||
+| C7.9     | B9, B10              ||
 ||||
 | D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
 | D6.3   | B7-B15, C7-C15, D7-D15 (need to find an output pin) ||
@@ -56,7 +58,7 @@ If you want to double check how the reverse engineering process is going, please
 ||||
 | F12.2 | Self, Top half of board (7-15) ||
 | F12.10 | Self, VCC, Top half of board (7-15) ||
-| F12.12 | (pinned out from D6.3, Top half of board || 
+| F12.12 | (pinned out from D6.3), Top half of board || 
 | F12.13 | Self, VCC, D4, Top half of board (7-15) ||
 | F13.1  | D4, VCC, Top half of board (7-15) ||
 | F14.4  | Self, Top half of board (7-15) ||
