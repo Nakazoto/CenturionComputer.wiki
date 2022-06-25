@@ -7,6 +7,8 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
+| A14.3    | Edge Connector ||
+||||
 | D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
 | D6.3   | B7-B15, C7-C15, D7-D15 (need to find an output pin) ||
 | D7.1   | sockets and connectors ||
