@@ -7,12 +7,13 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
+| A10.2    | B10 ||
+| A10.5    | B10 ||
 | A14.3    | Edge Connector       ||
 | B7.5     | C8, B1-B10, C1-C6    ||
 | C7.9     | B9, B10              ||
 ||||
 | D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
-| D6.3   | B7-B15, C7-C15, D7-D15 (need to find an output pin) ||
 | D7.1   | sockets and connectors ||
 | D7.4   | VCC, GND ||
 | D7.12  | VCC, GND ||
@@ -56,9 +57,8 @@ If you want to double check how the reverse engineering process is going, please
 | E15.4 | Self, Top half of board (7-15) ||
 | E15.12 | Self, Top half of board (7-15) ||
 ||||
-| F12.2 | Self, Top half of board (7-15) ||
+| F12.2  | Self, Top half of board (7-15) ||
 | F12.10 | Self, VCC, Top half of board (7-15) ||
-| F12.12 | (pinned out from D6.3), Top half of board || 
 | F12.13 | Self, VCC, D4, Top half of board (7-15) ||
 | F13.1  | D4, VCC, Top half of board (7-15) ||
 | F14.4  | Self, Top half of board (7-15) ||
@@ -140,7 +140,6 @@ If you want to double check how the reverse engineering process is going, please
 | A11.7  | F9, F7 ||
 | A11.3  | F9, F7 ||
 | A10.13 | F9, F7 ||
-| A10.2  | B10, B9 ||
 | A9.12 | Edge Connector ||
 | A9.13 | F9, F7 ||
 | A9.11 | B10, B9 ||
@@ -191,8 +190,6 @@ If you want to double check how the reverse engineering process is going, please
 | | | |
 | M14.9 | P3 Connector, P2 Connector ||
 ||||
-| A2.11 | Card edge, Five chip radius-ish | |
-| A14.13 | Column A | |
 | C7.4 | B7.2 ||
 | **C8.8** | B9, B10, C7, B7, B8, A8 ||
 
