@@ -237,7 +237,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word X|
 | 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word X |
 | 66 | 0110 0110 | JSYS | #Literal| | System Call. Pushes CCR + Page Table Base, Current IPL, X, X <- PC, pushes literal as argument. Clears the Page Table Base and jumps to 0x0100. See also RSYS. |
-| 67 | 0110 0111 | ?? | | | |
+| 67 | 0110 0111 | *See chart below | *See chart below | | Special two byte instruction |
 | 68 | 0110 1000 | STXW | Store Location| Store Location | Store word of XW register into PC address (PC)+ <- X. Opposite of 60 |
 | 69 | 0110 1001 | STXW | Direct | Direct | Store word of XW register into direct address |
 | 6A | 0110 1010 | STXW | [Indirect] | [Indirect] | Store word of XW register into indirect address |
@@ -390,7 +390,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | F4 | 1111 0100 | STBW | [PC+N] | | Store word of BW register into indirect Program Counter offset by N address |
 | F5 | 1111 0101 | STBW | Word Register, Mod. | Offset | Store word of BW register into indexed register |
 | F6 | 1111 0110 | ?? | | | Something to do with page table management |
-| F7 | 1111 0111 | ?? | | | |
+| F7 | 1111 0111 | ?? | | | Copies AW bytes of memory from BW to YW |
 | F8 | 1111 1000 | SBWA | | | Store word from implicit BW register to memory address stored in AW |
 | F9 | 1111 1001 | SBWB | | | Store word from implicit BW register to memory address stored in BW |
 | FA | 1111 1010 | SBWX | | | Store word from implicit BW register to memory address stored in XW |
@@ -500,20 +500,22 @@ These instructions are big number operations. The instruction form is `46 llllkk
 | e        |||
 | f        |||
 
-## 47 Instructions
+## 47 and 67 Instructions
 
-These instructions appear to operate on strings or memory blocks. The general form is `47 ssssmmnn` followed by the operands. `m` and `n` are the CPU6 addressing modes. `47 4x` and `47 8x` have an additional literal byte length argument (length of block - 1).
+These instructions appear to operate on strings or memory blocks. The general form is `47 ssssmmnn` followed by the operands. `m` and `n` are the CPU6 addressing modes. `47 4x` and `47 8x` have an additional literal byte length argument (length of block - 1). 47 2x has two additional arguments, 
+
+67 instructions are identical to 47 instructions, except when relevant, they take their length argument in register AL (WIP, it is unknown if 67 instructions are limited to 8bit lengths)
 
 
-| Selector | Opcode  | 1st Operand |2nd Operand | 3rd Operand |Description |
-|----------|---------|-------------|------------|-------------|------------|
-| 0        |         | |||            |
-| 1        |         | |||            |
-| 2        |         | |||            |
-| 3        |         | |||            |
-| 4        | memcpy  | Count - 1 | Count Length any mode   | count length memory        | copy block of memory from first argument to second argument |
-| 5        | | | | | |
-| 6        | | | | | |
-| 7        | | | | | |
-| 8        | memcmp  | Count - 1 | Count Length any mode   | count length memory | compare two blocks of memory                                |
-| 9        | memset  | Count - 1 | Single Byte  | count length memory | copies first arg repeated to second arg | 
+| Selector | Opcode  | 1st Operand |2nd Operand | 3rd Operand | 4th Operand | Description |
+|----------|---------|-------------|------------|-------------|-------------|-------------|
+| 0        | binload | BaseAddress | record ||| Implements most of the Centurion binary record format in Microcode. |
+| 1        | strcmp? | ||||            |
+| 2        | condcpy?  | MaxCount - 1 | (implicit) byte to match | Src | Dest | Copies from Source to Dest until matching byte is found (can be used as strcpy). Sets Fault if no match found. Sets Y to match in Src. Sets Z to match in Dest |
+| 3        |         | ||||            |
+| 4        | memcpy  | Count - 1 | Count Length any mode   | count length memory        || copy block of memory from first argument to second argument |
+| 5        | | | | | | |
+| 6        | | | | | | |
+| 7        | | | | | | |
+| 8        | memcmp  | Count - 1 | Count Length any mode   | count length memory || compare two blocks of memory                                |
+| 9        | memset  | Count - 1 | Single Byte  | count length memory || copies first arg repeated to second arg | 
