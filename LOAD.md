@@ -19,7 +19,7 @@ But it gains little bit of extra functionality over WIPL.
 
 It does have one limitation compared to the WIPL version we have. Our WIPL relocates a stub upto the top of memory, and can load executables into any addresses upto `0xeee3`. LOAD itself takes advantage of this and places code as high as `0xe969`. But LOAD can only load executable into the lower 32KB of memory. Hence LOAD is unable to load itself or another version of LOAD.
 
-It is possible that previous versions of WIPL, before LOAD was introduced shared this maximum address limitation. 
+It is possible that previous versions of WIPL, before LOAD was introduced, shared this maximum address limitation. 
 
 Before transferring execution to a binary, LOAD removes any interrupt handlers it installed; disables interrupts; resets DMA and MUX; and restores the A register to the original value from when WIPL transferred execution to LOAD. Z is not restored.
 
@@ -28,9 +28,9 @@ Before transferring execution to a binary, LOAD removes any interrupt handlers i
 When Sense #2 is off, LOAD is configured to automatically load `@OSN` from the root. OSN might be a standalone binary (file type of 4), in which case LOAD boots it as above. 
 But in a correctly configured OS, OSN will be a configuration file containing stored configuration for devices. 
 
-When acting as a bootstrap, the LOAD version appears to be tightly tied to the version of OPSYS it's booting. The configuration format is different for both versions of LOAD we have, and LOAD has knowledge of many OPSYS data structures compiled in (though it's not clear how much these change)
+When acting as a bootstrap, the LOAD version appears to be somewhat coupled to the version of OPSYS it's booting. The configuration format is different for both versions of LOAD we have, and LOAD has knowledge of many OPSYS data structures compiled in (though it's not clear how much these change)
 
-LOAD is responsible for configuring all of OPSYS's "comrg" (Common Region?) variables at 0x100 to ~0x160, along with the various data structures which they point to, such as the device table, all the device info structs. Some of the the comrg values hardcoded in LOAD, or autodetected, while others are read from the OSN Configuration Data Set. 
+LOAD is responsible for configuring all of OPSYS's "comrg" (Common Region?) variables at 0x100 to ~0x160, along with the various data structures which they point to, such as the physical unit block table (describing devices), memory map tables and task infomation blocks. Some of the the comrg values hardcoded in LOAD, or based on the amount of ram, while others are read from the OSN Configuration Data Set. 
 
 _This section of code hasn't been fulled REed, but_
 
