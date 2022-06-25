@@ -77,6 +77,9 @@ This platter didn't have a proper directory structure, it appeared to a backup d
 
 We don't have any support files to go with this. 
 
+Binary can be downloaded [here](https://github.com/phire/centurion_isa/blob/main/LOAD/load6.bin?raw=true)  
+There is a WIP disassembly [here](https://github.com/phire/centurion_isa/blob/main/out/load6.asm)
+
 ### Version 7.1-E
 
 Found on the second removable hawk platter we dumped.
@@ -89,5 +92,7 @@ Found on the second removable hawk platter we dumped.
  * Appears to be more optimised for size, potentially compiler improvements?
  * No integrated debugger, but enough spare memory for one to be added. 
 
-
 We appear to have a complete operating system to go along with this LOAD
+
+Binary can be downloaded [here](https://github.com/phire/centurion_isa/blob/main/LOAD/load7.bin?raw=true)  
+There is a WIP disassembly [here](https://github.com/phire/centurion_isa/blob/main/out/load7.asm)
