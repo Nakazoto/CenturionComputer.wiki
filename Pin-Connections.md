@@ -10,6 +10,7 @@ If you want to double check how the reverse engineering process is going, please
 | A10.2    | B10 ||
 | A10.5    | B10 ||
 | A14.3    | Edge Connector       ||
+| A1.3     | Edge Connector, Column A, top half of board ||
 | B7.5     | C8, B1-B10, C1-C6    ||
 | B11.9    | B10, B9              ||
 | B11.10   | B10, B9              ||
