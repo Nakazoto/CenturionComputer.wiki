@@ -83,7 +83,7 @@ The DIAG board has four ROMs that hold the code for the diagnostic tests as well
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Annotated/DIAG_ROM_Loc.jpg)
 
 | Board | Location | Virtual Address | Usage | IC | Link |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | DIAG | F1 | 0x8000 | Diagnostic and TOS | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F1_Rev_1.0.BIN) |
 | DIAG | F2 | 0x8800 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F2_Rev_1.0.BIN) |
 | DIAG | F3 | 0x9000 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F3_Rev_1.0.BIN) |
