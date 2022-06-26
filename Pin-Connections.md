@@ -58,9 +58,12 @@ If you want to double check how the reverse engineering process is going, please
 | E11.14 | Top half of board (7-15) ||
 | E12.5 | Top half of board (7-15) ||
 | E12.6 | Top half of board (7-15) ||
-| E14.4 | VCC, Top half of board (7-15) ||
-| E15.4 | Self, Top half of board (7-15) ||
-| E15.12 | Self, Top half of board (7-15) ||
+| E14.3 | Top half of board (7-15) ||
+| E14.5 | Top half of board (7-15) ||
+| E14.9 | Top half of board (7-15) ||
+| E15.2 | VCC, GND, Self, Top half of board ||
+| E15.4 | VCC, GND, Self, Top half of board (7-15) ||
+| E15.12 | VCC, GND, Self, Top half of board (7-15) ||
 ||||
 | F12.2  | Self, Top half of board (7-15) ||
 | F12.10 | Self, VCC, Top half of board (7-15) ||
