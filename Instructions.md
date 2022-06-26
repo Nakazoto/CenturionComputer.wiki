@@ -455,8 +455,8 @@ The one example we have is 2E ssssC which would be first operand EA <- PC, secon
 | 1    | RPF | Low 3 bits: page table base. High 5 bits: count | Address | Read Page File - read count page table entries with page table base to Operand 2 address. Set top bit from MSR |
 | 2    | WPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File 1 entry from Operand 2 address|
 | 3    | RPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File 1 entry to Operand 2 address. Set top bit from MSR |
-| 4    | WPF32| Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File 32 entries from Operand 2 address|
-| 5    | RPF32| Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File 32 entries to Operand 2 address. Set top bit from MSR |
+| 4    | WPFH | Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File High. Writes `32-index` entries from Operand 2 address|
+| 5    | RPFH | Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File High.  Reads `32-index` entries to Operand 2 address. Set top bit from MSR |
 | 6    | System call? | | Possibly just illegal |
 | 7    | System call? | | Possibly just illegal |
 
