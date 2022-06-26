@@ -54,10 +54,9 @@ If you want to double check how the reverse engineering process is going, please
 ||||
 | E10.5 | Top half of board (7-15) ||
 | E10.9 | Top half of board (7-15) ||
+| E11.1 | Top half of board (7-15) ||
 | E11.4 | Top half of board (7-15) ||
-| E11.14 | Top half of board (7-15) ||
-| E12.5 | Top half of board (7-15) ||
-| E12.6 | Top half of board (7-15) ||
+| E11.13 | Top half of board (7-15) ||
 | E14.3 | Top half of board (7-15) ||
 | E14.5 | Top half of board (7-15) ||
 | E14.9 | Top half of board (7-15) ||
@@ -178,10 +177,10 @@ If you want to double check how the reverse engineering process is going, please
 | D9.11 | possibly NC ||
 | E8.8  | possibly NC ||
 | E8.9  | possibly NC ||
-| E12.8 | possibly NC ||
+| E12.5 | Possibly NC ||
 | E12.9 | possibly NC ||
 | E12.11 | possibly NC ||
-| E12.12 | possibly NC ||
+| E12.13 | possibly NC ||
 | F13.6 | Possibly NC ||
 | H14.12 | Possibly NC ||
 | H14.14 | Possibly NC ||
