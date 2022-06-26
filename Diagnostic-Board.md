@@ -89,7 +89,7 @@ The DIAG board has four ROMs that hold the code for the diagnostic tests as well
 | DIAG | F3 | 0x9000 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F3_Rev_1.0.BIN) |
 | DIAG | F4 | 0x9800 | Auxiliary Tests | MM2716 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/Diag_F4_1133CMD.BIN) |
 
-TOS entry point appears to be 0x8801
+TOS entry point appears to be 0x8001.
 
 # Notable ICs
 
