@@ -491,8 +491,8 @@ These instructions are big number operations. The instruction form is `46 llllkk
 | 5        | MULBIG | Multiplies two big numbers. |
 | 6        |||
 | 7        | DIVBIG | Divides two big numbers. |
-| 8        | BASECOV? | WIP, helps converts from bignum to a base 10 or base 16 ascii string |
-| 9        |||
+| 8        |||
+| 9        | BASECOV? | WIP, helps converts from bignum to a base 10 or base 16 ascii string |
 | a        |||
 | b        |||
 | c        |||
