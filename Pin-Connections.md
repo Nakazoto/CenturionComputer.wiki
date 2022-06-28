@@ -56,29 +56,32 @@ If you want to double check how the reverse engineering process is going, please
 | E10.9 | Top half of board (7-15) ||
 | E11.1 | Top half of board (7-15) ||
 | E11.4 | Top half of board (7-15) ||
-| E11.13 | Top half of board (7-15) ||
-| E14.3 | Top half of board (7-15) ||
-| E14.5 | Top half of board (7-15) ||
-| E14.9 | Top half of board (7-15) ||
-| E15.2 | VCC, GND, Self, Top half of board ||
-| E15.4 | VCC, GND, Self, Top half of board (7-15) ||
-| E15.12 | VCC, GND, Self, Top half of board (7-15) ||
+| E14.3 | E10, Top half of board (7-15) ||
+| E14.5 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
+| E14.9 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
+| E15.2 | VCC, GND, Self, B15, C15, C8, Top half of board ||
+| E15.4 | VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
+| E15.12 | VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
 ||||
-| F12.2  | Self, Top half of board (7-15) ||
-| F12.10 | Self, VCC, Top half of board (7-15) ||
-| F12.13 | Self, VCC, D4, Top half of board (7-15) ||
+| F12.2  | VCC, GND, Self, Top half of board (7-15) ||
+| F12.10 | Self, VCC, E15 Top half of board (7-15) ||
+| F12.13 | Self, VCC, D4, F14, Top half of board (7-15) ||
 | F13.1  | D4, VCC, Top half of board (7-15) ||
-| F14.4  | Self, Top half of board (7-15) ||
+| F14.4  | Self, F13,F12,F11 Top half of board (7-15) ||
 ||||
-| H12.1  | VCC, GND, Top half of board (7-15) ||
+| H12.1  | E14.10 (verify) ||
 | H12.4  | VCC, GND, Top half of board (7-15) ||
 | H12.15 | Self pin 1, VCC, GND, Top half of board (7-15) ||
 | H12.12 | Self pin 4, VCC, GND, Top half of board (7-15) ||
-| H13.13 | Self pin 12, Top half of board (7-15) ||
-| H13.12 | Top half of board (7-15) ||
-| H14.4  | Top half of board (7-15) ||
-| H14.6  | Top half of board (7-15) ||
-| H14.10 | Top half of board (7-15) ||
+| H13.13 | Self pin 12, K12.13, Top half of board (7-15) ||
+| H13.12 | K11.3, Top half of board (7-15) ||
+| H14.2  | 2901s, K13, D14, D15, Top half of board (7-15) ||
+| H14.4  | 2901s, K13, D14, D15, Top half of board (7-15) ||
+| H14.6  | M7, Top half of board (7-15) ||
+| H14.10 | 2901s, K13, D14, D15, Top half of board (7-15) ||
+| H14.12 | 2901s, K13, D14, D15, Top half of board (7-15) ||
+| H14.14 | 2901s, K13, D14, D15, Top half of board (7-15) ||
+| H14.15 | GND, F11, K13, M13 ||
 ||||
 | J9.11  | F7 ||
 | J9.14  | Self pin 2 ||
@@ -91,11 +94,11 @@ If you want to double check how the reverse engineering process is going, please
 | J11.12 | F7, F9, J9-15, K9-15 ||
 | J12.6  | M12 ||
 | J12.5  | J9 ||
-| J12.1  | GND, top half of board (7-15) ||
+| J12.1  | GND, self, top half of board (7-15) ||
 | J10.10 | M12 ||
 | J12.12 | C9  ||
 | J12.11 | J9  ||
-| J12.15 | GND, top half of board (7-15) ||
+| J12.15 | GND, self, top half of board (7-15) ||
 | J13.6  | J9-15, K9-15 ||
 | J13.4  | J9-15, K9-15, M12, top half of board (7-15) ||
 | J13.3  | GND ||
