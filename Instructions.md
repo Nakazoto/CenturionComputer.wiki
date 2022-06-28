@@ -355,7 +355,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | D3 | 1101 0011 | LDBW | PC+N | | Load direct Program Counter offset by N address into full word of BW register |
 | D4 | 1101 0100 | LDBW | [PC+N] | | Load indirect Program Counter offset by N address into full word of BW register |
 | D5 | 1101 0101 | LDBW | Word Register, Mod. | Offset | Load indexed register into full word of BW register |
-| D6 | 1101 0110 | ?? | 16 bit register | | Swap high/low bytes in 16 bit value. Register in LOW nibble. Explanation is WIP |
+| D6 | 1101 0110 | *See chart below | *See chart below | | Special two byte instruction |
 | D7 | 1101 0111 | ?? | Register | | Stores AW into any register in register file |
 | D8 | 1101 1000 | LBWA | | | Load word from memory address stored in implicit AW into BW register |
 | D9 | 1101 1001 | LBWB | | | Load word from memory address stored in implicit BW into BW register |
@@ -519,3 +519,12 @@ These instructions appear to operate on strings or memory blocks. The general fo
 | 7        | | | | | | |
 | 8        | memcmp  | Count - 1 | Count Length any mode   | count length memory || compare two blocks of memory                                |
 | 9        | memset  | Count - 1 | Single Byte  | count length memory || copies first arg repeated to second arg | 
+
+## D6 Instruction
+
+A 16 bit move/store that uses the inverse of 5x Extended Addressing. Takes a operand byte with register nibbles. The lower bit of each register nibble selects an addressing mode
+
+* Left Register even, Right Register even - General register mode - Left <- Right
+* Left Register even, Right Register odd - store Right to 16bit (direct) address
+* Left Register odd, Right Register even - store Right to 16bit literal at PC
+* Left Register odd, Right Register odd - store Right to (Left + 16bit offset)
