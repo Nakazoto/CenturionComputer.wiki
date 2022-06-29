@@ -75,7 +75,14 @@ These are higher level tests that are displayed in a Menu on the data terminal a
 
 This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/DIAG_Card_Schematic_v1.5.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/DIAG_Card_Schematic_v1.6.png)
+
+#Logic Design
+Here is an in-depth logic diagram for the "wait state" logic. In short, the clock speed of the computer is 5MHz, which updates every 200ns. However, the PROMs on the DIAG board require 450ns before data is ready. Pins 6, 7, and 8 on the card edge connector have to do with informing the CPU whether the Data is ready or not.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/DIAG_Card_DataReady.png)
+
+[Here is the Logisim file for download.](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Diag%20Board/Schematics/Clocking_2.circ)
 
 # ROM Backups
 The DIAG board has four ROMs that hold the code for the diagnostic tests as well as the Test Operating System (TOS). ROM F1 contains all the standard tests that show through the hex displays as well as TOS. ROMs F2, F3 and F4 contain all the Auxiliary Tests (0D) that are run through the terminal.
