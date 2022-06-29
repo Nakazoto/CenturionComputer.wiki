@@ -22,3 +22,4 @@ No schematic has been traced out for the MUX boards as of yet.
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
 
+[IM6402](https://www.alldatasheet.com/datasheet-pdf/pdf/332816/INTERSIL/IM6402.html) - the UART chip, around which the board is built.
