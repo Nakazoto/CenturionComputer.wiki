@@ -11,10 +11,15 @@ If you want to double check how the reverse engineering process is going, please
 | A10.5    | B10 ||
 | A14.3    | Edge Connector       ||
 | A1.3     | Edge Connector, Column A, top half of board ||
+| A8.11 | D9 ||
+| A8.6  | F9, F7 ||
+| A8.5  | D9 ||
+| A8.2  | D9 ||
 | B7.5     | C8, B1-B10, C1-C6    ||
 | B11.9    | B10, B9              ||
 | B11.10   | B10, B9              ||
 | C7.9     | B9, B10              ||
+| C10.5    | Edge Connector, Column A, Top half of board ||
 ||||
 | D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
 | D7.1   | sockets and connectors ||
@@ -153,10 +158,6 @@ If you want to double check how the reverse engineering process is going, please
 | A9.12 | Edge Connector ||
 | A9.13 | F9, F7 ||
 | A9.11 | B10, B9 ||
-| A8.11 | D9 ||
-| A8.6  | F9, F7 ||
-| A8.5  | D9 ||
-| A8.2  | D9 ||
 | A7.17 | B1 - B6, C1 - C6 ||
 | A6.10 | F9, F7 ||
 | A6.12 | NC? Check edge connector ||
