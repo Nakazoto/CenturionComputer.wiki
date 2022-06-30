@@ -5,12 +5,28 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | Device &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Address &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Usage |
 | ------------- | ------------- | ------------- |
 | Backplane | FC00 - FDFF | Bootstrap ROM |
+|           | FD00 | Initial PC on CPU reset | 
 | | | |
 | CMD Board | F808/F809 | CMD Registers |
 | FFC Board | F800/F801 | Finch/Floppy Registers |
 | | | |
-| MUX Board | F200 | MUX Port 0 send/receive byte|
-| MUX Board | F201 | MUX Port 0 status/control |
+| MUX Board 0 | F200 | MUX Port 0 status/control |
+| MUX Board 0 | F201 | MUX Port 0 send/receive byte|
+| MUX Board 0 | F202 | MUX Port 1 status/control |
+| MUX Board 0 | F203 | MUX Port 1 send/receive byte|
+| MUX Board 0 | F204 | MUX Port 2 status/control |
+| MUX Board 0 | F205 | MUX Port 2 send/receive byte|
+| MUX Board 0 | F206 | MUX Port 3 status/control |
+| MUX Board 0 | F207 | MUX Port 3 send/receive byte|
+| MUX Board 0 | F208 | Used by CRT driver in relation to `TX_DONE` interrupts |
+| MUX Board 0 | F20A | Interrupt level (for `RX_DONE` interrupts?) |
+| MUX Board 0 | F20B | Set to 0xe0 by CRT driver during init. Might enable TX done interrupts |
+| MUX Board 0 | F20C | A write of `(board << 4 \| port << 1 + 1)` appears to force a `TX_DONE` interrupt for the port |
+|           | F20D | WIPL and some standalone diagnostics write the unprocessed character here. <br> Might be a debug port, or for a different type of MUX board | 
+| MUX Board 0 | F20E | Interrupt level (for RX_DONE interrupts?) CRT driver sets both Interrupt level registers to 6 |
+| Multiple Mux boards | F20F | Interrupt Cause. Shared by all mux boards, Only the board with an interrupt responds. <br> Returns `board << 4 \| port << 1 \| cause`. Cause is 1 for `TX_DONE` and 0 for `RX_DONE`. | 
+| MUX Board 1 | F21x | Repeat of above registers for a second MUX board. <br> except for Interrupt cause, which is shared by all mux boards.  |
+| MUX Board Y | F2yx | And so on. <br> There is allocated space for upto 16 MUX boards |
 | | | |
 | DSK/DSK2 Board | F148 | Command register write (00: Read; 01: Write; 02: Seek; 03: RTZ (Return Track Zero)) |
 | DSK/DSK2 Board | F145 | Hawk status register () |
