@@ -59,38 +59,38 @@ While CCDP can technically boot from any data storage device given the correct d
 
 Communication occurs via the client and the server sending packets to each other. In any exchange, it will begin with the client sending a packet to the server, and then the server responding with a single response packet. All information sent or received in this exchange will be found within these two packets. In an exchange, there will only ever be two packets involved. A sent packet will contain a command for the server to execute. The first two "commands" do not need to be sent as proper packetsThese are as follows:
 
-* [N]o command, do not send a response
-* [B]ootstrap, return the first 256 bytes of BOOT.BIN with no formatting, or all zeros if not found
-* [O]pen file, file name is sent to be opened, status is returned
-* [C]lose file, currently open file is closed, status is returned
-* [M]ake file, a new file name is sent and created on the server, status is returned
-* [D]elete file, a filename to delete is sent, status is returned
-* [L]ist directory, a number is sent in the block # field, and a filename + status is returned.
-* [R]ead block, a block # to read is sent, and the block + status is returned
-* [W]rite block, a block # + block data is sent, and a status is returned
+* {N}o command, do not send a response
+* {B}ootstrap, return the first 256 bytes of BOOT.BIN with no formatting, or all zeros if not found
+* {O}pen file, file name is sent to be opened, status is returned
+* {C}lose file, currently open file is closed, status is returned
+* {M}ake file, a new file name is sent and created on the server, status is returned
+* {D}elete file, a filename to delete is sent, status is returned
+* {L}ist directory, a number is sent in the block # field, and a filename + status is returned.
+* {R}ead block, a block # to read is sent, and the block + status is returned
+* {W}rite block, a block # + block data is sent, and a status is returned
 	
 For most packets, an 8 bit CRC will be used to sign the data blocks coming to or returning from the server. This will ensure that corrupt information cannot make its way over the connection and be written to or read from a file.
 
 As mentioned before, all communication between the server and client is done through packets. The format of a command packet sent from the client to the server is as follows:
 
-* [0]: Commands code (If command 0,1, omit rest of packet)
-* [1]: Block # (High byte)
-* [2]: Block # (Low byte)
-* [3 - ?]: Data field
-* [? + 1]: 8 Bit CRC
+* {0}: Commands code (If command 0,1, omit rest of packet)
+* {1}: Block # (High byte)
+* {2}: Block # (Low byte)
+* {3 - ?}: Data field
+* {? + 1}: 8 Bit CRC
 	
 All values are included in the CRC, the length of the data field is dependent on what command is executed:
 
-* [N],[B]: Non-applicable
-* [C],[L],[R]: 0 Bytes
-* [O],[M],[D]: 16 bytes
-* [W]: 256 bytes
+* {N},{B}: Non-applicable
+* {C},{L},{R}: 0 Bytes
+* {O},{M},{D}: 16 bytes
+* {W}: 256 bytes
 
 As with the command packet, the response packet also has a set format. The format of the response packet sent from the server to the client is as follows:
 
-* [O]: Status
-* [1 - ?]: Data field
-* [? + 1]: 8 Bit CRC
+* {0}: Status
+* {1 - ?}: Data field
+* {? + 1}: 8 Bit CRC
 	
 All values are included in the CRC, the length of the data field is dependent on the returned status. A return value that is above 127 indicates an error has occurred. These lengths are the following:
 
