@@ -169,6 +169,10 @@ If you want to double check how the reverse engineering process is going, please
 | A4.9  | F11 (maybe already beeped) ||
 | A4.10 | F9, F7 ||
 | A4.13 | F9, F7 ||
+| B3.15 | GND    ||
+| B4.15 | GND    ||
+| C3.15 | GND    ||
+| C4.15 | GND    ||
 | C11.3 | F9, F7| |
 | C11.4 | F9, F7| |
 | C11.5 | F9, F7| |
