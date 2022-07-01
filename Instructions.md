@@ -253,7 +253,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 73 | 0111 0011 | JMP | PC+N | | Jump to direct Program Counter offset by N address |
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
 | 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
-| 76 | 0111 0110 | ?? | | | Turn on CPU Line 6 |
+| 76 | 0111 0110 | ?? | | | Enable Parity Checking |
 | 77 | 0111 0111 | MUL | Word Register, Word Register | | Multiply Using an odd register for either operand will operate on memory.|
 | 78 | 0111 1000 | DIV | Word Register, Word Register | | Divide Using an odd register for either operand will operate on memory.|
 | 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
@@ -270,7 +270,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 83 | 1000 0011 | LDAL | PC+N |  | Load direct Program Counter offset by N address into byte of AL register |
 | 84 | 1000 0100 | LDAL | [PC+N] |  | Load indirect Program Counter offset by N address into byte of AL register |
 | 85 | 1000 0101 | LDAL | Word Register, Mod. | Offset | Load indexed register into byte of AL register |
-| 86 | 1000 0110 | ?? | | | Turn off CPU line 6 |
+| 86 | 1000 0110 | ?? | | | Disable Parity Checking |
 | 87 | 1000 0111 | ?? | | | Illegal? |
 | 88 | 1000 1000 | LALA | |  | Load byte from memory address stored in implicit AW into AL register |
 | 89 | 1000 1001 | LALB | |  | Load byte from memory address stored in implicit BW into AL register |
