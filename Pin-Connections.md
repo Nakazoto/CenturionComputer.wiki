@@ -171,6 +171,7 @@ If you want to double check how the reverse engineering process is going, please
 | A4.13 | F9, F7 ||
 | B3.15 | GND    ||
 | B4.15 | GND    ||
+| B13.16| Self   ||
 | C3.15 | GND    ||
 | C4.15 | GND    ||
 | C11.3 | F9, F7| |
