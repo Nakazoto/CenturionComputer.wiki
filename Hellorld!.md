@@ -70,14 +70,15 @@ I always love seeing Hellorld on homebrew systems, and this one is a really clea
 The firmware is from Daryl Rictor's SBC2 project, with a few tweaks for my memory map. The LCD code is Ben Eater's, though I hope to implement a direct CPU bus connection at somepoint, and maybe have memory mapped text that gets sent during regular interrupts
 
 Code:
-`1000 - A2 FF 9A A) FF 8D 02 A0 A9 E0 8D 03 A0 A9 38 20`
-`1010 - 5D 10 A9 0E 20 5D 10 A9 06 20 5D 10 A9 01 20 5D`
-`1020 - 10 A2 00 BD 30 10 F0 07 20 73 10 E8 4C 23 10 60`
-`1030 - 48 65 6C 6C 6F 72 6C 64 21 00 48 A9 00 8D 02 A0`
-`1040 - A9 40 8D 01 A0 A9 C0 8D 01 A0 AD 00 A0 29 80 D0`
-`1050 - EF A9 40 8D 01 A0 A9 FF 8D 02 A0 68 60 20 3A 10`
-`1060 - 8D 00 A0 A9 00 8D 01 A0 A9 80 8D 01 A0 A9 00 8D`
-`1070 - 01 A0 60 20 3A 10 8D 00 A0 A9 20 8D 01 A0 A9 A0`
+
+`1000 - A2 FF 9A A9 FF 8D 02 A0 A9 E0 8D 03 A0 A9 38 20 5D 10 A9 0E 20 5D 10 A9 06 20 5D 10 A9 01 20 5D`
+
+`1020 - 10 A2 00 BD 30 10 F0 07 20 73 10 E8 4C 23 10 60 48 65 6C 6C 6F 72 6C 64 21 00 48 A9 00 8D 02 A0`
+
+`1040 - A9 40 8D 01 A0 A9 C0 8D 01 A0 AD 00 A0 29 80 D0 EF A9 40 8D 01 A0 A9 FF 8D 02 A0 68 60 20 3A 10`
+
+`1060 - 8D 00 A0 A9 00 8D 01 A0 A9 80 8D 01 A0 A9 00 8D 01 A0 60 20 3A 10 8D 00 A0 A9 20 8D 01 A0 A9 A0`
+
 `1080 - 8D 01 A0 A9 20 8D 01 A0 60`
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Jayne.jpg)
