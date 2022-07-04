@@ -64,6 +64,23 @@ Code:
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SEL810A.jpg)
 
+# Jayne's 6502 Homebrew
+I always love seeing Hellorld on homebrew systems, and this one is a really clean homebrew! The board itself is based on a Western Design Centre 65C02, clocked at 4MHz (though it can go to 14MHz), along with a 65C22 VIA and 65C51 ACIA for terminal communication. There is 128k of flash ROM (flash is cheap compared to EEPROM), but only the top 20k is actually decoded. Likewise with the RAM, only 40k of the 128k is usable. The 4k in-between AC00-ACFF is for I/O. Address decoding is done by a ATF16V8 programmable logic chip (GAL), and allows the memory map to be changed simply by burning a new GAL.
+
+The firmware is from Daryl Rictor's SBC2 project, with a few tweaks for my memory map. The LCD code is Ben Eater's, though I hope to implement a direct CPU bus connection at somepoint, and maybe have memory mapped text that gets sent during regular interrupts
+
+Code:
+`1000 - A2 FF 9A A) FF 8D 02 A0 A9 E0 8D 03 A0 A9 38 20`
+`1010 - 5D 10 A9 0E 20 5D 10 A9 06 20 5D 10 A9 01 20 5D`
+`1020 - 10 A2 00 BD 30 10 F0 07 20 73 10 E8 4C 23 10 60`
+`1030 - 48 65 6C 6C 6F 72 6C 64 21 00 48 A9 00 8D 02 A0`
+`1040 - A9 40 8D 01 A0 A9 C0 8D 01 A0 AD 00 A0 29 80 D0`
+`1050 - EF A9 40 8D 01 A0 A9 FF 8D 02 A0 68 60 20 3A 10`
+`1060 - 8D 00 A0 A9 00 8D 01 A0 A9 80 8D 01 A0 A9 00 8D`
+`1070 - 01 A0 60 20 3A 10 8D 00 A0 A9 20 8D 01 A0 A9 A0`
+`1080 - 8D 01 A0 A9 20 8D 01 A0 60`
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Jayne.jpg)
 
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
