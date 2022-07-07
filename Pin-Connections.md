@@ -19,9 +19,9 @@ If you want to double check how the reverse engineering process is going, please
 | B11.9    | B10, B9              ||
 | B11.10   | B10, B9              ||
 | C7.9     | B9, B10              ||
-| C10.5    | Edge Connector, Column A, Top half of board ||
+| C10.5    | D9 ||
 ||||
-| D6.10  | B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
+| D6.10  | Self pin 3, B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
 | D7.1   | sockets and connectors ||
 | D7.4   | VCC, GND ||
 | D7.12  | VCC, GND ||
@@ -58,9 +58,10 @@ If you want to double check how the reverse engineering process is going, please
 | D15.15 | C9, Top half Column J (7-15) ||
 ||||
 | E10.5 | Top half of board (7-15) ||
-| E10.9 | Top half of board (7-15) ||
+| E10.9 | Self, Resistor Packs, Dip Switches, Top half of board (7-15) ||
 | E11.1 | Top half of board (7-15) ||
 | E11.4 | Top half of board (7-15) ||
+| E12.3 | P10 socket (F15), Top half of board (7-15)
 | E14.3 | E10, Top half of board (7-15) ||
 | E14.5 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
 | E14.9 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
@@ -127,7 +128,7 @@ If you want to double check how the reverse engineering process is going, please
 | M9.2   | top half of board (7-15) ||
 | M9.4   | VCC, top half of board (7-15) ||
 | M9.10  | VCC, top half of board (7-15) ||
-| M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||  
+| M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||
 | M13.1 | F7, F9 ||
 | M13.2 | F7, F9 ||
 | M13.3 | F7, F9 ||
@@ -204,7 +205,7 @@ If you want to double check how the reverse engineering process is going, please
 | L14.9  | Possibly NC ||
 | L14.10 | Possibly NC ||
 | | | |
-| M14.9 | P3 Connector, P2 Connector ||
+| M14.9 | P3 Connector, P2 Connector, Possibly NC ||
 ||||
 | **C8.8** | B7, B9, B10, C7, B8, A8 ||
 
