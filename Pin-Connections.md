@@ -16,6 +16,8 @@ If you want to double check how the reverse engineering process is going, please
 | A8.5  | D9 ||
 | A8.2  | D9 ||
 | B7.5     | C8, B1-B10, C1-C6    ||
+| B8.2     | Recheck B9, B10      ||
+| B8.3     | Recheck B9, B10      ||
 | B11.9    | B10, B9              ||
 | B11.10   | B10, B9              ||
 | C7.9     | B9, B10              ||
@@ -29,7 +31,6 @@ If you want to double check how the reverse engineering process is going, please
 | D8.1   | Top half (7-15) of board ||
 | D8.4   | Top half (7-15) of board ||
 | D8.9   | Top half (7-15) of board ||
-| D8.12  | Top half (7-15) of board ||
 | D8.13  | Top half (7-15) of board ||
 | D9.14  | F7, F9 ||
 | D10.3 | C13.2 ||
@@ -61,12 +62,13 @@ If you want to double check how the reverse engineering process is going, please
 | E10.9 | Self, Resistor Packs, Dip Switches, Top half of board (7-15) ||
 | E11.1 | Top half of board (7-15) ||
 | E11.4 | Top half of board (7-15) ||
+| E11.11| Top half of board (7-15) ||
 | E12.3 | P10 socket (F15), Top half of board (7-15)
 | E14.3 | E10, Top half of board (7-15) ||
 | E14.5 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
 | E14.9 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
 | E15.2 | VCC, GND, Self, B15, C15, C8, Top half of board ||
-| E15.4 | VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
+| E15.4 | Verify E14.12, VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
 | E15.12 | VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
 ||||
 | F12.2  | VCC, GND, Self, Top half of board (7-15) ||
@@ -74,20 +76,17 @@ If you want to double check how the reverse engineering process is going, please
 | F12.13 | Self, VCC, D4, F14, Top half of board (7-15) ||
 | F13.1  | D4, VCC, Top half of board (7-15) ||
 | F14.4  | Self, F13,F12,F11 Top half of board (7-15) ||
+| F14.5  | Self, F13,F12,F11 Top half of board (7-15) ||
 ||||
 | H12.1  | E14.10 (verify) ||
 | H12.4  | VCC, GND, Top half of board (7-15) ||
 | H12.15 | Self pin 1, VCC, GND, Top half of board (7-15) ||
 | H12.12 | Self pin 4, VCC, GND, Top half of board (7-15) ||
-| H13.13 | Self pin 12, K12.13, Top half of board (7-15) ||
 | H13.12 | K11.3, Top half of board (7-15) ||
-| H14.2  | 2901s, K13, D14, D15, Top half of board (7-15) ||
-| H14.4  | 2901s, K13, D14, D15, Top half of board (7-15) ||
-| H14.6  | M7, Top half of board (7-15) ||
-| H14.10 | 2901s, K13, D14, D15, Top half of board (7-15) ||
-| H14.12 | 2901s, K13, D14, D15, Top half of board (7-15) ||
-| H14.14 | 2901s, K13, D14, D15, Top half of board (7-15) ||
-| H14.15 | GND, F11, K13, M13 ||
+| H14.4  | K13, D14, D15, Top half of board (7-15) ||
+| H14.6  | K13, D14, D15, Top half of board (7-15) ||
+| H14.10 | M7, Top half of board (7-15) ||
+| H14.15 | Self, GND, F11, K13, M13 ||
 ||||
 | J9.11  | F7 ||
 | J9.14  | Self pin 2 ||
@@ -100,12 +99,14 @@ If you want to double check how the reverse engineering process is going, please
 | J11.12 | F7, F9, J9-15, K9-15 ||
 | J12.6  | M12 ||
 | J12.5  | J9 ||
+| J12.4  | C9 ||
 | J12.1  | GND, self, top half of board (7-15) ||
-| J10.10 | M12 ||
+| J12.10 | M12 ||
 | J12.12 | C9  ||
 | J12.11 | J9  ||
 | J12.15 | GND, self, top half of board (7-15) ||
-| J13.6  | J9-15, K9-15 ||
+| J13.6  | J9 ||
+| J13/4
 | J13.4  | J9-15, K9-15, M12, top half of board (7-15) ||
 | J13.3  | GND ||
 | J13.11 | J9-15, K9-15, M12, top half of board (7-15) ||
@@ -120,6 +121,7 @@ If you want to double check how the reverse engineering process is going, please
 | **L9.3** | VCC, E6.9, J7.1 (2909), K7.1 (2909) ||
 | **L9.10** | K6 ||
 | L13.1  | VCC ||
+| L13.2  | VCC, GND ||
 ||||
 | M7.8   | Column M, dip switch, P2, P3 connectors ||
 | M8.1   | M13, GND, top half of board (7-15), P2 connector  ||
@@ -128,6 +130,7 @@ If you want to double check how the reverse engineering process is going, please
 | M9.2   | top half of board (7-15) ||
 | M9.4   | VCC, top half of board (7-15) ||
 | M9.10  | VCC, top half of board (7-15) ||
+| M9.12  | VCC, GND, top half of board (7-15) ||
 | M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||
 | M13.1 | F7, F9 ||
 | M13.2 | F7, F9 ||
@@ -170,10 +173,14 @@ If you want to double check how the reverse engineering process is going, please
 | A4.9  | F11 (maybe already beeped) ||
 | A4.10 | F9, F7 ||
 | A4.13 | F9, F7 ||
+| B3.13 | C9     ||
 | B3.15 | GND    ||
+| B4.13 | C9     ||
 | B4.15 | GND    ||
 | B13.16| Self   ||
+| C3.13 | C9     ||
 | C3.15 | GND    ||
+| C4.13 | C9     ||
 | C4.15 | GND    ||
 | C11.3 | F9, F7| |
 | C11.4 | F9, F7| |
