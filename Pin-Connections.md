@@ -12,7 +12,6 @@ If you want to double check how the reverse engineering process is going, please
 | J12.10 | M12 ||
 | J12.11 | J9  ||
 | J12.15 | GND, self, top half of board (7-15) ||
-| J13.6  | J9 | J9.5 |
 ||||
 | K11.5  | Self pin 4, GND, top half of board (7-15) ||
 | K11.6  | VCC, top half of board (7-15) ||
@@ -42,6 +41,10 @@ If you want to double check how the reverse engineering process is going, please
 | M15.13 | D11 ||
 ||||
 | K6.4 | L5, K5 ||
+||||
+| M14.9 | P3 Connector, P2 Connector, Possibly NC ||
+||||
+| D7.1   | Sweep the board ||
 ||||
 | A12.13 | F9, F7 ||
 | A12.7  | F9, F7 ||
@@ -103,19 +106,17 @@ If you want to double check how the reverse engineering process is going, please
 | L14.2  | Possibly NC ||
 | L14.9  | Possibly NC ||
 | L14.10 | Possibly NC ||
-| | | |
-| M14.9 | P3 Connector, P2 Connector, Possibly NC ||
-||||
-| **C8.8** | B7, B9, B10, C7, B8, A8 ||
 
 ## Failures
 
 | Chip.Pin | Area | Connections |
 | -------- | ------ | ----------- |
-| D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found |
+| D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found **DONE** |
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 | K11.11 | | Not Found, believed to be NC |
 | H14.15 | Self, GND, F11, K13, M13 | Not Found |
+| H14.11 | AM2901s | Not found, believed to be NC |
+| D7.1   | sockets and connectors | R14, TTL connection not found |
 
 ## Verified 2022-06-8
 
@@ -199,9 +200,7 @@ If you want to double check how the reverse engineering process is going, please
 | H14.4  | K13, D14, D15, Top half of board (7-15) | K13.3, GND|
 | H14.6  | K13, D14, D15, Top half of board (7-15) | P3.9 |
 | H14.10 | M7, Top half of board (7-15) | A14.4 |
-| H14.7  | F9.24 |
-| |||
-| H14.15 | Self, GND, F11, K13, M13 | Not Found |
+| H14.7  | | F9.24 |
 ||||
 | J9.11  | F7 | F7.33 |
 | J9.14  | Self pin 2 | J9.2 |
@@ -213,14 +212,10 @@ If you want to double check how the reverse engineering process is going, please
 | J11.14 | VCC | VCC |
 | J11.12 | F7, F9, J9-15, K9-15 |VCC |
 | J12.6  | M12 | M12.5 |
-| J12.5  | J9 ||
-| J12.1  | GND, self, top half of board (7-15) ||
-| J12.10 | M12 ||
-| J12.11 | J9  ||
-| J12.15 | GND, self, top half of board (7-15) ||
 | J13.6  | J9 | J9.5 |
 | J13.4  | J9-15, K9-15, M12, top half of board (7-15) | C8.6 |
 | J13.3  | GND | GND |
+| J13.6  | J9 | J9.5 |
 | J13.11 | J9-15, K9-15, M12, top half of board (7-15) | J9.7 |
 | J13.13 | GND | GND |
 ||||
@@ -229,6 +224,7 @@ If you want to double check how the reverse engineering process is going, please
 | K13.3  | GND | GND | 
 | K13.13 | GND | GND |
 | K13.10 | M12, F13, VCC, GND, top half of board (7-15) | F11.4 |
+||||
 | F6.6 | GND | GND |
 | F6.5 | VCC | VCC |
 | F6.4 | J9  | J9.10 |
