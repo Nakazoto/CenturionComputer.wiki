@@ -94,6 +94,23 @@ Code:
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellord_BBZ80.jpg)
 
+# PIX80
+The PIX80 is a very cool little homebrew designed by PixelBrush. It's designed to be as simple as possible so anyone can get their own version of it up and running using a minimum number of chips. It's helping to break down the barrier of entry for homebrews, and that makes it very special in my book! At it's core, it just needs a Z80 based CPU, 32k of ROM and 32k of RAM, but there are several working and planned peripherals like an LCD display, PS/2 keyboard port, RS-232, VGA and more.
+
+[Check out PixelBrush's Wiki on the PIX80 here!](https://github.com/OfficialPixelBrush/Pix80/wiki)
+
+Code: 
+
+`3E 38 D3 00 3E 38 D3 00 3E 38 D3 00 3E 38 D3 00 `
+
+`3E 0C D3 00 D3 00 3E 01 3E 06 D3 00 3E 80 D3 00 `
+
+`DD 21 00 00 DD 7E 33 FE 00 28 07 D3 01 DD 23 C3 `
+
+`24 00 76 48 65 6C 6C 6F 72 6C 64 21 00`
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_PIX80.jpg)
+
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
 
