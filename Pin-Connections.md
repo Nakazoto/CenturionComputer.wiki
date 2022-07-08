@@ -114,8 +114,8 @@ If you want to double check how the reverse engineering process is going, please
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found **DONE** |
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 | K11.11 | | Not Found, believed to be NC |
-| H14.15 | Self, GND, F11, K13, M13 | Not Found |
 | H14.11 | AM2901s | Not found, believed to be NC |
+| H14.13 | AM2901s | Not found, believed to be NC |
 | D7.1   | sockets and connectors | R14, TTL connection not found |
 
 ## Verified 2022-06-8
