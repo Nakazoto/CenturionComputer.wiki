@@ -132,9 +132,10 @@ If you want to double check how the reverse engineering process is going, please
 | M9.10  | VCC, top half of board (7-15) ||
 | M9.12  | VCC, GND, top half of board (7-15) ||
 | M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||
-| M13.1 | F7, F9 ||
-| M13.2 | F7, F9 ||
-| M13.3 | F7, F9 ||
+| M13.1 | F7, F9  ||
+| M13.2 | F7, F9  ||
+| M13.3 | F7, F9  ||
+| M13.7 |         ||
 | M13.13 | F7, F9 ||
 | M14.19 | GND ||
 | M15.1  | GND ||
