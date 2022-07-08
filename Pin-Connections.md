@@ -7,116 +7,15 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
-| A10.2    | B10 ||
-| A10.5    | B10 ||
-| A14.3    | Edge Connector       ||
-| A1.3     | Edge Connector, Column A, top half of board ||
-| A8.11 | D9 ||
-| A8.6  | F9, F7 ||
-| A8.5  | D9 ||
-| A8.2  | D9 ||
-| B7.5     | C8, B1-B10, C1-C6    ||
-| B8.2     | Recheck B9, B10      ||
-| B8.3     | Recheck B9, B10      ||
-| B11.9    | B10, B9              ||
-| B11.10   | B10, B9              ||
-| C7.9     | B9, B10              ||
-| C10.5    | D9 ||
-||||
-| D6.10  | Self pin 3, B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) ||
-| D7.1   | sockets and connectors ||
-| D7.4   | VCC, GND ||
-| D7.12  | VCC, GND ||
-| D7.11  | E7-15, F11-15, H11-15, J9-15, K9-15, L10-15 ||
-| D8.1   | Top half (7-15) of board ||
-| D8.4   | Top half (7-15) of board ||
-| D8.9   | Top half (7-15) of board ||
-| D8.13  | Top half (7-15) of board ||
-| D9.14  | F7, F9 ||
-| D10.3 | C13.2 ||
-| D10.6 | C13 ||
-| D11.3 | F7, F9 ||
-| D11.6 | F7, F9 ||
-| D12.1 | Top half of board (7-15) ||
-| D12.2 | Top half of board (7-15) ||
-| D12.4 | Top half of board (7-15) ||
-| D12.9 | Top half of board (7-15) ||
-| D12.12 | Top half of board (7-15) ||
-| D13.13 | D14, D15 ||
-| D14.19 | GND ||
-| D14.17 | VCC ||
-| D14.18 | GND ||
-| D14.9  | C9, Top half Column J (7-15) ||
-| D14.11 | C9, Top half Column J (7-15) ||
-| D14.13 | C9, Top half Column J (7-15) ||
-| D14.15 | C9, Top half Column J (7-15) ||
-| D15.17 | VCC ||
-| D15.18 | GND ||
-| D15.19 | GND ||
-| D15.9  | C9, Top half Column J (7-15) ||
-| D15.11 | C9, Top half Column J (7-15) ||
-| D15.13 | C9, Top half Column J (7-15) ||
-| D15.15 | C9, Top half Column J (7-15) ||
-||||
-| E10.5 | Top half of board (7-15) ||
-| E10.9 | Self, Resistor Packs, Dip Switches, Top half of board (7-15) ||
-| E11.1 | Top half of board (7-15) ||
-| E11.4 | Top half of board (7-15) ||
-| E11.11| Top half of board (7-15) ||
-| E12.3 | P10 socket (F15), Top half of board (7-15)
-| E14.3 | E10, Top half of board (7-15) ||
-| E14.5 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
-| E14.9 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) ||
-| E15.2 | VCC, GND, Self, B15, C15, C8, Top half of board ||
-| E15.4 | Verify E14.12, VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
-| E15.12 | VCC, GND, Self, B15, C15, C8, Top half of board (7-15) ||
-||||
-| F12.2  | VCC, GND, Self, Top half of board (7-15) ||
-| F12.10 | Self, VCC, E15 Top half of board (7-15) ||
-| F12.13 | Self, VCC, D4, F14, Top half of board (7-15) ||
-| F13.1  | D4, VCC, Top half of board (7-15) ||
-| F14.4  | Self, F13,F12,F11 Top half of board (7-15) ||
-| F14.5  | Self, F13,F12,F11 Top half of board (7-15) ||
-||||
-| H12.1  | E14.10 (verify) ||
-| H12.4  | VCC, GND, Top half of board (7-15) ||
-| H12.15 | Self pin 1, VCC, GND, Top half of board (7-15) ||
-| H12.12 | Self pin 4, VCC, GND, Top half of board (7-15) ||
-| H13.12 | K11.3, Top half of board (7-15) ||
-| H14.4  | K13, D14, D15, Top half of board (7-15) ||
-| H14.6  | K13, D14, D15, Top half of board (7-15) ||
-| H14.10 | M7, Top half of board (7-15) ||
-| H14.15 | Self, GND, F11, K13, M13 ||
-||||
-| J9.11  | F7 ||
-| J9.14  | Self pin 2 ||
-| J10.1  | F7, F9, J9-15, K9-15 ||
-| J10.9  | L9 ||
-| J11.4  | C9 ||
-| J11.3  | VCC ||
-| J11.1  | F7, F9, J9-15, K9-15 ||
-| J11.14 | VCC ||
-| J11.12 | F7, F9, J9-15, K9-15 ||
-| J12.6  | M12 ||
 | J12.5  | J9 ||
-| J12.4  | C9 ||
 | J12.1  | GND, self, top half of board (7-15) ||
 | J12.10 | M12 ||
-| J12.12 | C9  ||
 | J12.11 | J9  ||
 | J12.15 | GND, self, top half of board (7-15) ||
-| J13.6  | J9 ||
-| J13/4
-| J13.4  | J9-15, K9-15, M12, top half of board (7-15) ||
-| J13.3  | GND ||
-| J13.11 | J9-15, K9-15, M12, top half of board (7-15) ||
-| J13.13 | GND ||
-||||
+| J13.6  | J9 | J9.5 |
+|
 | K11.5  | Self pin 4, GND, top half of board (7-15) ||
 | K11.6  | VCC, top half of board (7-15) ||
-| K13.3  | GND ||
-| K13.13 | GND ||
-| K13.10 | M12, F13, VCC, GND, top half of board (7-15) ||
 ||||
 | **L9.3** | VCC, E6.9, J7.1 (2909), K7.1 (2909) ||
 | **L9.10** | K6 ||
@@ -143,14 +42,6 @@ If you want to double check how the reverse engineering process is going, please
 | M15.13 | D11 ||
 ||||
 | K6.4 | L5, K5 ||
-| F6.6 | GND ||
-| F6.5 | VCC ||
-| F6.4 | J9  ||
-| F6.3 | GND, VCC, J9-15, K9-15, M12 ||
-| F6.1 | H5, F5 ||
-| H6.5 | J9 ||
-| H6.10 | VCC, GND, J9-15, K9-15, M12 ||
-| H6.13 | VCC, GND, J9-15, K9-15, M12 ||
 ||||
 | A12.13 | F9, F7 ||
 | A12.7  | F9, F7 ||
@@ -224,6 +115,128 @@ If you want to double check how the reverse engineering process is going, please
 | D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found |
 | M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
 | K11.11 | | Not Found, believed to be NC |
+| H14.15 | Self, GND, F11, K13, M13 | Not Found |
+
+## Verified 2022-06-8
+
+| Chip.Pin | Area   | Connections |
+| -------- | ------ | ----------- |
+| A10.2    | B10 | B10.16 |
+| A10.5    | B10 | B10.14 |
+| A14.3    | Edge Connector       |T8|
+| A1.3     | Edge Connector, Column A, top half of board | A3.1, E10.12 |
+| A8.11 | D9 | D9.5 |
+| A8.6  | F9, F7 | F7.23 |
+| A8.5  | D9 | D9.15 |
+| A8.2  | D9 | D9.12 |
+| B7.5     | C8, B1-B10, C1-C6    | C8.8 |
+| B8.2     | Recheck B9, B10      | B9.16|
+| B8.3     | Recheck B9, B10      | B9.16|
+| B11.9    | B10, B9              | B10.16 |
+| B11.10   | B10, B9              | B10.14 |
+| C7.9     | B9, B10              | B9.14|
+| C10.5    | D9 | F11.4 |
+||||
+| D6.10  | Self pin 3, B7-B15, C7-C15, D7-D15 (seem to have missed this in the last session) | B11.6 |
+| D7.1   | sockets and connectors | R14 |
+| D7.4   | VCC, GND | GND |
+| D7.12  | VCC, GND | GND |
+| D7.11  | E7-15, F11-15, H11-15, J9-15, K9-15, L10-15 | M9.3 |
+| D8.1   | Top half (7-15) of board | D12.13, E11.4, M8.14 |
+| D8.4   | Top half (7-15) of board | M8.12 |
+| D8.9   | Top half (7-15) of board | M8.6 |
+| D8.13  | Top half (7-15) of board | D12.4 |
+| D9.14  | F7, F9 | JP1 3, C8.6 |
+| D10.3 | C13.2 | C13.2 |
+| D10.6 | C13 | C13.12 |
+| D11.3 | F7, F9 | F9.38 |
+| D11.6 | F7, F9 | F9.36 |
+| D12.1 | Top half of board (7-15) | B12.11 |
+| D12.2 | Top half of board (7-15) | D8.9, M8.6, P2.11 |
+| D12.4 | Top half of board (7-15) | B12.12, C8.6|
+| D12.9 | Top half of board (7-15) | C10.12 |
+| D12.12 | Top half of board (7-15) | B12.3 |
+| D13.13 | D14, D15 | D15.16 |
+| D14.19 | GND | GND |
+| D14.17 | VCC | VCC |
+| D14.18 | GND | GND |
+| D14.9  | C9, Top half Column J (7-15) | C9.19, J12.12 |
+| D14.11 | C9, Top half Column J (7-15) | C9.16, J12.4 |
+| D14.13 | C9, Top half Column J (7-15) | C9.15, J11.4, J11.15 |
+| D14.15 | C9, Top half Column J (7-15) | C9.12, J10.15 |
+| D15.17 | VCC | VCC |
+| D15.18 | GND | GND |
+| D15.19 | GND | GND |
+| D15.9  | C9, Top half Column J (7-15) | C9.9 |
+| D15.11 | C9, Top half Column J (7-15) | C9.6 |
+| D15.13 | C9, Top half Column J (7-15) | C9.5 |
+| D15.15 | C9, Top half Column J (7-15) | C9.2 |
+||||
+| E10.5 | Top half of board (7-15) | B15.9 |
+| E10.9 | Self, Resistor Packs, Dip Switches, Top half of board (7-15) | M14.9 |
+| E11.1 | Top half of board (7-15) | E14.2, E11.2 |
+| E11.4 | Top half of board (7-15) | M8.14 |
+| E11.11| Top half of board (7-15) | E14.9, E8.12 |
+| E12.3 | P10 socket (F15), Top half of board (7-15) | P4.7 |
+| E14.3 | E10, Top half of board (7-15) | E10.12 |
+| E14.5 | E15, D14-H14, E12-E7, C14-C7, Top half of board (7-15) | E14.4 |
+| E15.2 | VCC, GND, Self, B15, C15, C8, Top half of board | GND |
+| E15.4 | Verify E14.12, VCC, GND, Self, B15, C15, C8, Top half of board (7-15) | E14.12 |
+| E15.12 | VCC, GND, Self, B15, C15, C8, Top half of board (7-15) | GND |
+||||
+| F12.2  | VCC, GND, Self, Top half of board (7-15) | GND |
+| F12.10 | Self, VCC, E15 Top half of board (7-15) | VCC |
+| F12.13 | Self, VCC, D4, F14, Top half of board (7-15) | VCC |
+| F13.1  | D4, VCC, Top half of board (7-15) | VCC |
+| F14.4  | Self, F13,F12,F11 Top half of board (7-15) | F14.5, F13.5 |
+| F14.5  | Self, F13,F12,F11 Top half of board (7-15) | F14.4 ,F13.5 |
+||||
+| H12.1  | E14.10 (verify) | E14.10 |
+| H12.4  | VCC, GND, Top half of board (7-15) | GND |
+| H12.15 | Self pin 1, VCC, GND, Top half of board (7-15) | GND |
+| H12.12 | Self pin 4, VCC, GND, Top half of board (7-15) | GND |
+| H13.12 | K11.3, Top half of board (7-15) | K11.3 |
+| H14.4  | K13, D14, D15, Top half of board (7-15) | K13.3, GND|
+| H14.6  | K13, D14, D15, Top half of board (7-15) | P3.9 |
+| H14.10 | M7, Top half of board (7-15) | A14.4 |
+| H14.7  | F9.24 |
+| 
+| H14.15 | Self, GND, F11, K13, M13 | Not Found |
+||||
+| J9.11  | F7 | F7.33 |
+| J9.14  | Self pin 2 | J9.2 |
+| J10.1  | F7, F9, J9-15, K9-15 | F7.30 |
+| J10.9  | L9 | L9.7 |
+| J11.4  | C9 | C9.15|
+| J11.3  | VCC | VCC |
+| J11.1  | F7, F9, J9-15, K9-15 | GND |
+| J11.14 | VCC | VCC |
+| J11.12 | F7, F9, J9-15, K9-15 |VCC |
+| J12.6  | M12 | M12.5 |
+| J12.5  | J9 ||
+| J12.1  | GND, self, top half of board (7-15) ||
+| J12.10 | M12 ||
+| J12.11 | J9  ||
+| J12.15 | GND, self, top half of board (7-15) ||
+| J13.6  | J9 | J9.5 |
+| J13.4  | J9-15, K9-15, M12, top half of board (7-15) | C8.6 |
+| J13.3  | GND | GND |
+| J13.11 | J9-15, K9-15, M12, top half of board (7-15) | J9.7 |
+| J13.13 | GND | GND |
+||||
+| K11.5  | Self pin 4, GND, top half of board (7-15) ||
+| K11.6  | VCC, top half of board (7-15) ||
+| K13.3  | GND | GND | 
+| K13.13 | GND | GND |
+| K13.10 | M12, F13, VCC, GND, top half of board (7-15) | F11.4 |
+| F6.6 | GND | GND |
+| F6.5 | VCC | VCC |
+| F6.4 | J9  | J9.10 |
+| F6.3 | GND, VCC, J9-15, K9-15, M12 | GND |
+| F6.1 | H5, F5 | GND |
+| H6.5 | J9 | J9.10 |
+| H6.10 | VCC, GND, J9-15, K9-15, M12 | GND |
+| H6.13 | VCC, GND, J9-15, K9-15, M12 | VCC |
 
 ## Verified 2022-06-24
 
