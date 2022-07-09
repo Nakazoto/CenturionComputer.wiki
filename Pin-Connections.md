@@ -45,7 +45,7 @@ If you want to double check how the reverse engineering process is going, please
 ||||
 | K6.4 | L5, K5 ||
 ||||
-| M14.9 | P3 Connector, P2 Connector, Possibly NC ||
+| M14.11 | P3 Connector, P2 Connector, Dip Switches, Top half of board (7-15) ||
 ||||
 | D7.1   | Sweep the board ||
 ||||
