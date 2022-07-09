@@ -99,6 +99,8 @@ The PIX80 is a very cool little homebrew designed by PixelBrush. It's designed t
 
 [Check out PixelBrush's Wiki on the PIX80 here!](https://github.com/OfficialPixelBrush/Pix80/wiki)
 
+[There's a few videos up on Youtube about the homebrew here!](https://www.youtube.com/playlist?list=PL2TEgXwpSFIoTt8jV052S2-uTyImZ0Mm-)
+
 Code: 
 
 `3E 38 D3 00 3E 38 D3 00 3E 38 D3 00 3E 38 D3 00 `
@@ -114,9 +116,9 @@ Code:
 # The PJ5
 The PJ5 is one of my favorite homebrews because it's just so aesthetically pleasing - I mean, just look at that gorgeous display! But, the PJ5 is also one awesome little computer. It's a proper one instruction per clock cycle RISC CPU with an 8x8 hardware multiply and 8x8 hardware divide, as well as shift/rotate and the obligatory 74181 based ALU. It features 16 registers and can run at up to 4MIPS and 4MHz. It is custom architecture and instruction set built from TTL logic chips not based on anything else out there. 
 
-[Check out this homebrew running Hellorld here](https://youtu.be/-qPy9ntTjf0)!
+[Check out this homebrew running Hellorld here!](https://youtu.be/-qPy9ntTjf0)
 
-[The PJ5 also has a website with more information here](https://pj5cpu.wordpress.com/).
+[The PJ5 also has a website with more information here!](https://pj5cpu.wordpress.com/)
 
 Code:
 
