@@ -7,6 +7,8 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
+| D9.14  | F7, F9 |  |
+||||
 | J12.5  | J9 ||
 | J12.1  | GND, self, top half of board (7-15) ||
 | J12.10 | M12 ||
@@ -30,11 +32,10 @@ If you want to double check how the reverse engineering process is going, please
 | M9.10  | VCC, top half of board (7-15) ||
 | M9.12  | VCC, GND, top half of board (7-15) ||
 | M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||
-| M13.1 | F7, F9  ||
-| M13.2 | F7, F9  ||
-| M13.3 | F7, F9  ||
-| M13.7 |         ||
-| M13.13 | F7, F9 ||
+| M13.1 | F7, F9   ||
+| M13.2 | F7, F9   ||
+| M13.3 | F7, F9   ||
+| M13.13 | F7, F9  ||
 | M14.19 | GND ||
 | M15.1  | GND ||
 | M15.19 | GND ||
@@ -146,8 +147,7 @@ If you want to double check how the reverse engineering process is going, please
 | D8.1   | Top half (7-15) of board | D12.13, E11.4, M8.14 |
 | D8.4   | Top half (7-15) of board | M8.12 |
 | D8.9   | Top half (7-15) of board | M8.6 |
-| D8.13  | Top half (7-15) of board | D12.4 |
-| D9.14  | F7, F9 | JP1 3, C8.6 |
+| D8.13  | Top half (7-15) of board | D12.4, JP1.3, C8.6 |
 | D10.3 | C13.2 | C13.2 |
 | D10.6 | C13 | C13.12 |
 | D11.3 | F7, F9 | F9.38 |
