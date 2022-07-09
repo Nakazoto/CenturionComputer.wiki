@@ -219,8 +219,6 @@ If you want to double check how the reverse engineering process is going, please
 | J13.11 | J9-15, K9-15, M12, top half of board (7-15) | J9.7 |
 | J13.13 | GND | GND |
 ||||
-| K11.5  | Self pin 4, GND, top half of board (7-15) ||
-| K11.6  | VCC, top half of board (7-15) ||
 | K13.3  | GND | GND | 
 | K13.13 | GND | GND |
 | K13.10 | M12, F13, VCC, GND, top half of board (7-15) | F11.4 |
