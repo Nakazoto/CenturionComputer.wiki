@@ -111,6 +111,32 @@ Code:
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_PIX80.jpg)
 
+# The PJ5
+The PJ5 is one of my favorite homebrews because it's just so aesthetically pleasing - I mean, just look at that gorgeous display! But, the PJ5 is also one awesome little computer. It's a proper one instruction per clock cycle RISC CPU with an 8x8 hardware multiply and 8x8 hardware divide, as well as shift/rotate and the obligatory 74181 based ALU. It features 16 registers and can run at up to 4MIPS and 4MHz. It is custom architecture and instruction set built from TTL logic chips not based on anything else out there. 
+
+[Check out this homebrew running Hellorld here](https://youtu.be/-qPy9ntTjf0)!
+
+[The PJ5 also has a website with more information here](https://pj5cpu.wordpress.com/).
+
+Code:
+
+`10 00 02 02 00 00 90 02 80 90 03 00 90 04 F0 90 05 00 90 06 09 90 07 00 90 08 00 90 09 00 90 0A 00 90 0B 00 90 0C 00 90 0D 00 `
+
+`90 0E 00 90 0F 00 90 0A 01 90 0B 01 90 0C 01 90 0D 01 90 0E 01 40 96 61 90 05 00 90 03 19 10 00 32 50 0A A1 50 0B B1 50 0C C1 `
+
+`50 0D D1 50 0E E1 90 05 00 90 03 21 10 00 55 42 60 E2 12 00 15 42 66 61 90 05 00 90 03 27 10 00 32 51 0A A1 51 0B B1 51 0C C1 `
+
+`51 0D D1 51 0E E1 90 05 00 90 03 2F 10 00 55 42 60 E1 12 00 23 10 00 15 80 08 60 90 0F 20 32 00 8F 42 68 81 90 0F 48 32 00 8F `
+
+`42 68 81 90 0F 65 32 00 8F 42 68 81 90 0F 6C 32 00 8F 42 68 81 90 0F 6C 32 00 8F 42 68 81 90 0F 6F 32 00 8F 42 68 81 90 0F 72 `
+
+`32 00 8F 42 68 81 90 0F 6C 32 00 8F 42 68 81 90 0F 64 32 00 8F 42 68 81 90 0F 21 32 00 8F 42 68 81 90 0F 20 32 00 8F 42 68 81 `
+
+`18 00 35 90 09 FF 42 69 91 42 60 91 12 00 56 18 00 35`
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_PJ5.jpg)
+
+
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
 
