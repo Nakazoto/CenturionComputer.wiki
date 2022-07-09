@@ -8,6 +8,8 @@ If you want to double check how the reverse engineering process is going, please
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
 | D9.14  | F7, F9 |  |
+| C11.4  | F7, F9 |  |
+| C11.6  | F7, F9 |  |
 ||||
 | J12.5  | J9 ||
 | J12.1  | GND, self, top half of board (7-15) ||
@@ -78,14 +80,6 @@ If you want to double check how the reverse engineering process is going, please
 | C3.15 | GND    ||
 | C4.13 | C9     ||
 | C4.15 | GND    ||
-| C11.3 | F9, F7| |
-| C11.4 | F9, F7| |
-| C11.5 | F9, F7| |
-| C11.6 | F9, F7| |
-| C12.11 | C11 | |
-| C12.12 | C11 | |
-| C12.13 | C11 | |
-| C11.14 | C11 | |
 | D9.8 | possibly NC ||
 | D9.11 | possibly NC ||
 | E8.8  | possibly NC ||
