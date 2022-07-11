@@ -191,8 +191,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 39 | 0011 1001 | DCAW | | | Decrement word of implicit AW register |
 | 3A | 0011 1010 | CLAW | | | Clear word of implicit AW register |
 | 3B | 0011 1011 | IVAW | | | Invert word of implicit AW register |
-| 3C | 0011 1100 | SRAW | | | Shift word of implicit AW register left |
-| 3D | 0011 1101 | SLAW | | | Shift word of implicit AW register right |
+| 3C | 0011 1100 | SRAW | | | Shift word of implicit AW register right |
+| 3D | 0011 1101 | SLAW | | | Shift word of implicit AW register left |
 | 3E | 0011 1110 | INX | | | Increment word of implicit X register |
 | 3F | 0011 1111 | DCX | | | Decrement word of implicit X register |
 | | | | | | |
