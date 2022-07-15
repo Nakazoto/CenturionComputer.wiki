@@ -10,6 +10,7 @@ If you want to double check how the reverse engineering process is going, please
 | D9.14  | F7, F9 |  |
 | C11.4  | F7, F9 |  |
 | C11.6  | F7, F9 |  |
+| J10.1  | Recheck - should be VCC or SL instruction won't work? | |
 ||||
 | J12.5  | J9 ||
 | J12.1  | GND, self, top half of board (7-15) ||
