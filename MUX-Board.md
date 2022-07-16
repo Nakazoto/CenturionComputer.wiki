@@ -16,7 +16,14 @@ Port 3: Default 300 baud, can be changed??
 
 
 # Schematic
-No schematic has been traced out for the MUX boards as of yet.
+Meisaka is doing incredible work to reverse engineer the MUX board. It's stunning what's been accomplished so far, without having the actual hardware at hand!
+
+[Meisaka's Github](https://github.com/Meisaka/CenMiniCom/tree/main/MUX)
+
+Right click and "Save As..." or "Open Image in New Tab" to see full resolution of schematics. Visit their Github for the original files to the most up to date and highest resolution files.
+
+Meisaka's WIP Schematic:
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/Schematics/MeisakaMUX_v1.png)
 
 
 # Notable ICs
