@@ -22,6 +22,7 @@ If you want to double check how the reverse engineering process is going, please
 | K11.6  | VCC, top half of board (7-15) ||
 ||||
 | **L9.3** | VCC, E6.9, J7.1 (2909), K7.1 (2909) ||
+| L9.4     | VCC, GND ||
 | **L9.10** | K6 ||
 | L13.1  | VCC ||
 | L13.2  | VCC, GND ||
@@ -47,8 +48,6 @@ If you want to double check how the reverse engineering process is going, please
 | K6.4 | L5, K5 ||
 ||||
 | M14.11 | P3 Connector, P2 Connector, Dip Switches, Top half of board (7-15) ||
-||||
-| D7.1   | Sweep the board ||
 ||||
 | A12.13 | F9, F7 ||
 | A12.7  | F9, F7 ||
@@ -93,6 +92,10 @@ If you want to double check how the reverse engineering process is going, please
 | H14.12 | Possibly NC ||
 | H14.14 | Possibly NC ||
 | H14.14 | VCC, Possibly NC ||
+| J7.6   | GND ||
+| J7.8   | GND ||
+| J7.10  | GND ||
+| J7.12  | GND ||
 | L13.11 | VCC, Possibly NC ||
 | L13.12 | Possibly NC ||
 | L13.13 | Possibly NC ||
