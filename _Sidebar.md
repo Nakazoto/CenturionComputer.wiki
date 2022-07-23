@@ -23,7 +23,7 @@
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
 **Reference**
-* Brochure
+* [Original Brochure](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochure)
 * CPU6 Programmer's Manual
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
