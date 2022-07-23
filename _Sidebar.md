@@ -24,7 +24,7 @@
 
 **[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
 * [Original Brochure](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochure)
-* CPU6 Programmer's Manual
+* [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
