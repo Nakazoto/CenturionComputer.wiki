@@ -33,7 +33,7 @@ Interrupts (or at least the one sample we have) are processed by a hardware trig
 
 ## Context Register
 
-The context register holds the previous IPL, the condition codes and the Page Table base register.
+The context register holds the previous IPL, the condition codes and the Page Table Map register.
 
 The register organisation is as follows
 
@@ -45,7 +45,7 @@ The register organisation is as follows
 | 6      | Minus (Sign) |
 | 5      | Fault (Overflow) |
 | 4      | Link (Carry) |
-| 3-0    | Page Table Base for context |
+| 3-0    | Page Table Map for context |
 
 # Instruction Organization
 Instructions are constructed a nibble at a time, like a Build a Bear. The high nibble of the high byte determines what kind of operation is being executed. It should be noted that the lowest bit of the high nibble determines whether we are doing a byte operation or a word operation (excluding Control, Branch, X register and Jump operations). For example, 0x8 is 1000 in binary and is a byte operation. 0x9 is 1001 in binary and is a word operation. Both operation load the A register, but the low bit being either "0" or "1" is what determines whether we are loading a byte or word.
@@ -140,10 +140,10 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 09 | 0000 1001 | RSR | | | Return from subroutine |
 | 0A | 0000 1010 | RI | | | Return from interrupt |
 | 0B | 0000 1011 | RIM| | | Return from Interrupt Modified. Possibly illegal instruction on the CPU6 |
-| 0C | 0000 1100 | ELO | | | Enable Link Out |
+| 0C | 0000 1100 | ELO | | | Enable Link Out on EE200. CPU6 will flash the ABT light on the front panel |
 | 0D | 0000 1101 | PCX | | | Transfer PC to X |
 | 0E | 0000 1110 | DLY | | | Delay 4.5 ms |
-| 0F | 0000 1111 | RSYS | | | Return from JSYS using stack. (pops a byte, PC <- X, then pops the new value of X, then the new IPL, then the new Page Table Base). See also JSYS |
+| 0F | 0000 1111 | RSYS | | | Return from JSYS using stack. (pops a byte, PC <- X, then pops the new value of X, then the new IPL, then the new Page Table Map). See also JSYS |
 | | | | | | |
 | 10 | 0001 0000 | BL | PC+N | | Branch if Link/Carry Set |
 | 11 | 0001 0001 | BNL | PC+N | | Branch if Link/Carry not Set|
@@ -159,7 +159,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 1B | 0001 1011 | BS2 | PC+N | | Branch if Sense Switch 2 Set |
 | 1C | 0001 1100 | BS3 | PC+N | | Branch if Sense Switch 3 Set |
 | 1D | 0001 1101 | BS4 | PC+N | | Branch if Sense Switch 4 Set |
-| 1E | 0001 1110 | BTM? | | | Branch on TTY Mark (Changed for CPU6?) |
+| 1E | 0001 1110 | BIE | | | Branch on interrupts enabled |
 | 1F | 0001 1111 | BEP? | | | Branch on Even Parity (Changed for CPU6? Branch on AH at interrupt level 1 bit 0 set. See instructions B6 and C6) |
 | | | | | | |
 | 20 | 0010 0000 | INR | Byte Register in high nibble, unsigned constant in low nibble | | Increment byte of explicit register by 1 + constant |
@@ -236,7 +236,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 63 | 0110 0011 | LDXW | PC+N | | Load direct Program Counter offset by N address into full word X|
 | 64 | 0110 0100 | LDXW | [PC+N] | | Load indirect Program Counter offset by N address into full word X|
 | 65 | 0110 0101 | LDXW | Word Register, Mod. | Offset | Load indexed mode register into full word X |
-| 66 | 0110 0110 | JSYS | #Literal| | System Call. Pushes CCR + Page Table Base, Current IPL, X, X <- PC, pushes literal as argument. Clears the Page Table Base and jumps to 0x0100. See also RSYS. |
+| 66 | 0110 0110 | JSYS | #Literal| | System Call. Pushes CCR + Page Table Map, Current IPL, X, X <- PC, pushes literal as argument. Clears the Page Table Map and jumps to 0x0100. See also RSYS. |
 | 67 | 0110 0111 | *See chart below | *See chart below | | Special two byte instruction |
 | 68 | 0110 1000 | STXW | Store Location| Store Location | Store word of XW register into PC address (PC)+ <- X. Opposite of 60 |
 | 69 | 0110 1001 | STXW | Direct | Direct | Store word of XW register into direct address |
@@ -437,7 +437,6 @@ This section describes the addressing modes for the 2e instruction. This is very
 
 For mode 2, the microcode indicates whether the register will be in the high nibble or low nibble of the relevant byte.
 
-The one example we have is 2E ssssC which would be first operand EA <- PC, second operand EA <- (PC). Note that how the PC is incremented is still unknown, but the assumption is that PC is the first byte following the two byte instruction.
 
 | Mode | Function    | Description |
 |------|-------------|-------------|
@@ -451,18 +450,18 @@ The one example we have is 2E ssssC which would be first operand EA <- PC, secon
 
 | Selector | Opcode | Operand 1 | Operand 2 | Description |
 |----------|--------|-----------|-----------|-------------|
-| 0    | WPF | Low 3 bits: page table base. High 5 bits: count | Address | Write Page File - write count page table entries with page table base from Operand 2 address |
-| 1    | RPF | Low 3 bits: page table base. High 5 bits: count | Address | Read Page File - read count page table entries with page table base to Operand 2 address. Set top bit from MSR |
-| 2    | WPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File 1 entry from Operand 2 address|
-| 3    | RPF1 | Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File 1 entry to Operand 2 address. Set top bit from MSR |
-| 4    | WPFH | Low 3 bits: page table base. High 5 bits: Page table index | Address | Write Page File High. Writes `32-index` entries from Operand 2 address|
-| 5    | RPFH | Low 3 bits: page table base. High 5 bits: Page table index | Address | Read Page File High.  Reads `32-index` entries to Operand 2 address. Set top bit from MSR |
+| 0    | WPF | Low 3 bits: page table map. High 5 bits: count | Address | Write Page File - write count page table entries with page table map from Operand 2 address |
+| 1    | RPF | Low 3 bits: page table map. High 5 bits: count | Address | Read Page File - read count page table entries with page table map to Operand 2 address. Set top bit from MSR |
+| 2    | WPF1 | Low 3 bits: page table map. High 5 bits: Page table index | Address | Write Page File 1 entry from Operand 2 address|
+| 3    | RPF1 | Low 3 bits: page table map. High 5 bits: Page table index | Address | Read Page File 1 entry to Operand 2 address. Set top bit from MSR |
+| 4    | WPFH | Low 3 bits: page table map. High 5 bits: Page table index | Address | Write Page File High. Writes `32-index` entries from Operand 2 address|
+| 5    | RPFH | Low 3 bits: page table map. High 5 bits: Page table index | Address | Read Page File High.  Reads `32-index` entries to Operand 2 address. Set top bit from MSR |
 | 6    | System call? | | Possibly just illegal |
 | 7    | System call? | | Possibly just illegal |
 
 ## 2f Instructions
 
-These instructions are mainly concerning DMA. There are eight DMA instructions and two instructions to set the internal status register. The instructions are of the form `2e rs` where `r` is a register and `s` is the instruction selector.
+These instructions are mainly concerning DMA. There are ten DMA instructions. The instructions are of the form `2e rs` where `r` is a register and `s` is the instruction selector.
 
 | Selector | Opcode  | Description |
 |----------|---------|-------------|
@@ -474,8 +473,8 @@ These instructions are mainly concerning DMA. There are eight DMA instructions a
 | 5        | SETDMAMR | Set DMA mode. Mode is read from register in register nibble. Will always use the low byte even if a high byte register is provided |
 | 6        | EDMA     | Enable DMA |
 | 7        | DDMA     | Disable DMA |
-| 8        | LDISR    | Load low three bits of Internal Status Register from register. Will always use the low byte even if a high byte register is provided |
-| 9        | STISR    | Store Internal Status Register to register. This instruction is buggy and will only store some of the bits depending on the register provided (the status register is masked on the inverse of the register number). Best results will be with AH. Will always use the low byte even if a high byte register is provided |
+| 8        | LDDMAMAP | Load low three bits of Internal Status Register from register. Will always use the low byte even if a high byte register is provided |
+| 9        | STDMAMAP | Store Internal Status Register to register. This instruction is buggy and will only store some of the bits depending on the register provided (the status register is masked on the inverse of the register number). Best results will be with AH. Will always use the low byte even if a high byte register is provided |
 
 ## 46 Instructions
 
