@@ -22,6 +22,10 @@
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
+**Reference
+* Brochure
+* CPU6 Programmer's Manual
+
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [Warrex Initial Program Loader (WIPL)](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL)
