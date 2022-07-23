@@ -22,7 +22,7 @@
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
-**Reference**
+**[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
 * [Original Brochure](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochure)
 * CPU6 Programmer's Manual
 
