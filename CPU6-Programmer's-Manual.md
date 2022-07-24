@@ -3,10 +3,10 @@ This manual was graciously provided by a former Centurion Dealer programmer who 
 
 Thank you so much Jeff!
 
-* [01. Utility Manual](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/01_UTILITY.pdf)
-* [02. Centurion Programming Language (CPL)](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/02_CPL.pdf)
-* [03. APLIB Application](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/03_APLIB.pdf)
-* [04. Debug Utility](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/04_DEBUG.pdf)
-* [05. System Generation Utility](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/05_SYSGEN.pdf)
+* [01. Utility Manual](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/01_UTILITY_ocr.pdf)
+* [02. Centurion Programming Language (CPL)](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/02_CPL_ocr.pdf)
+* [03. APLIB Application](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/03_APLIB_ocr.pdf)
+* [04. Debug Utility](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/04_DEBUG_ocr.pdf)
+* [05. System Generation Utility](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/05_SYSGEN_ocr.pdf)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/CPU6%20Programmer%20Manual/Cover_Remake.png)
