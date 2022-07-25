@@ -54,7 +54,7 @@ Below are two diagrams of the CPU6 data path with enable signals. The enable sig
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout1.png)
 
-And here is a layout data path layout overlaid onto the actual CPU6 board. This diagram was reverse engineered by the incredible Phire.
+And here is a layout data path layout overlaid onto the actual CPU6 board. This diagram was reverse engineered by the incredible Sjsoftware.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6_Functional.jpg)
 
