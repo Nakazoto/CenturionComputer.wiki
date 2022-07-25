@@ -48,10 +48,15 @@ The Centurion CPU6 is a [microcoded](https://en.wikipedia.org/wiki/Microcode) ar
 
 [Click here for more information on the Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture).
 
-Below is a diagram of the CPU6 data path with enable signals. The enable signals are all generated from the microsequencer pipeline register under microprogram control. This diagram was reverse engineered through truly mind-boggling work by Opposing_Solo. [Check out their Github on the project here!](https://github.com/msiddalingaiah/Centurion).
+Below are two diagrams of the CPU6 data path with enable signals. The enable signals are all generated from the microsequencer pipeline register under microprogram control. This diagram was reverse engineered through truly mind-boggling work by Opposing_Solo and Meisaka. 
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout.png)
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout1.png)
+
+And here is a layout data path layout overlaid onto the actual CPU6 board. This diagram was reverse engineered by the incredible Phire.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6_Functional.jpg)
 
 # Schematic
 Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. Their work has been absolutely mind-blowing, and it's stunning what they've been capable of.
