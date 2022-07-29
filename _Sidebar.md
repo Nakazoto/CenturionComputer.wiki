@@ -44,6 +44,6 @@
 **[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
 
 **[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
-* Meisaka's Web Based Emulator
+* [Meisaka's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Meisaka's-Web-Based-Emulator)
 * [Draco's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Draco's-Web-Based-Emulator)
 * [Msiddalingaiah's HDL Simulation](https://github.com/Nakazoto/CenturionComputer/wiki/Msiddalingaiah's-HDL-Simulation)
