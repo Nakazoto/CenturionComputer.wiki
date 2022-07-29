@@ -7,81 +7,83 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
-| B13.16| Self, sockets   ||
-| D9.14  | F7, F9 |  |
-| C11.4  | F7, F9 |  |
-| C11.6  | F7, F9 |  |
-| J10.1  | Recheck - should be VCC or SL instruction won't work? | |
+| B13.16| Self, sockets   | M13.7 |
+| D9.14  | F7, F9 | F7.38 |
+| C11.4  | F7, F9 | F7.22 |                                                                                                                                
+| C11.6  | F7, F9 | F7.25 |
+| J10.1  | Recheck - should be VCC or SL instruction won't work? | VCC |
 ||||
-| J12.5  | J9 ||
-| J12.1  | GND, self, top half of board (7-15) ||
-| J12.10 | M12 ||
-| J12.11 | J9  ||
-| J12.15 | GND, self, top half of board (7-15) ||
+| J12.5  | J9 | J9.5 |
+| J12.1  | GND, self, top half of board (7-15) | GND |
+| J12.10 | M12 | M12.2 |
+| J12.11 | J9  | J9.14 |
+| J12.15 | GND, self, top half of board (7-15) | GND |
 ||||
-| K11.5  | Self pin 4, GND, top half of board (7-15) ||
-| K11.6  | VCC, top half of board (7-15) ||
+| K11.5  | Self pin 4, GND, top half of board (7-15) | K11.4  |
+| K11.6  | VCC, top half of board (7-15) | VCC |
 ||||
-| **L9.3** | VCC, E6.9, J7.1 (2909), K7.1 (2909) ||
-| L9.4     | VCC, GND ||
-| **L9.10** | K6 ||
-| L13.1  | VCC ||
-| L13.2  | VCC, GND ||
+| **L9.3** | VCC, E6.9, J7.1 (2909), K7.1 (2909) | VCC |
+| L9.4     | VCC, GND | GND |
+| **L9.10** | K6 | K6.3 |
+| L13.1  | VCC | VCC |
+| L13.2  | VCC, GND | GND |
 ||||
-| M7.8   | Column M, dip switch, P2, P3 connectors ||
-| M8.1   | M13, GND, top half of board (7-15), P2 connector  ||
-| M8.19  | M13, GND, top half of board (7-15), P2 connector  ||
-| M9.1   | VCC, top half of board (7-15) ||
-| M9.2   | top half of board (7-15) ||
-| M9.4   | VCC, top half of board (7-15) ||
-| M9.10  | VCC, top half of board (7-15) ||
-| M9.12  | VCC, GND, top half of board (7-15) ||
-| M10.12 | L10.2, L10.9, L11.13, M7.2, P7.13, ResPack R7, Dipsw1 pin5 ("R") ||
-| M13.1 | F7, F9   ||
-| M13.2 | F7, F9   ||
-| M13.3 | F7, F9   ||
-| M13.13 | F7, F9  ||
-| M14.11 | Self. P3 Connector, P2 Connector, Dip Switches, Top half of board (7-15) ||
-| M14.19 | GND ||
-| M15.1  | GND ||
-| M15.19 | GND ||
-| M15.13 | D11 ||
+| M7.8   | Column M, dip switch, P2, P3 connectors | F13.15 |
+| M8.1   | M13, GND, top half of board (7-15), P2 connector  | GND |
+| M8.19  | M13, GND, top half of board (7-15), P2 connector  | GND |
+| M9.1   | VCC, top half of board (7-15) | D4.15 |
+| M9.2   | top half of board (7-15) | GND |
+| M9.4   | VCC, top half of board (7-15) | E11.6 |
+| M9.10  | VCC, top half of board (7-15) | VCC |
+| M9.12  | VCC, GND, top half of board (7-15) | VCC |
+| M10.12 | L10.2, L10.9, L11.13, ~M7.2~, P7.13, ~ResPack R7~, ~Dipsw1 pin5 ("R")~ | cut trace from resistor pack to P7 |
+| M12.9 || K10.6 |
+| M13.1 | F7, F9   | F7.18 |
+| M13.2 | F7, F9   | F7.19 |
+| M13.3 | F7, F9   | F7.20 |
+| M13.13 | F7, F9  | F7.17 |
+| M14.11 | Self. P3 Connector, P2 Connector, Dip Switches, Top half of board (7-15) | P2.12, R4.5 |
+| M14.19 | GND | GND |
+| M15.1  | GND | GND |
+| M15.19 | GND | GND |
+| M15.13 | D11 | D11.7 |
 ||||
-| K6.4 | L5, K5 ||
+| K6.4 | L5, K5 | |
 ||||
-| P2 Connector pins 14-26 | GND, VCC ||
-| P5 Connector even pins 4-46 | GND, VCC ||
-| P6 Connector even pins 4-46 | GND, VCC ||
-| E3.18 | P7 ||
-| P7.6  | GND, VCC, ??? ||
-| P7.7  | GND, VCC, ??? ||
-| P7.10 | GND, VCC, ??? ||
-| P7.11 | GND, VCC, ??? ||
-| P7.14 | GND, VCC, ??? ||
-| P8.1  | GND, VCC, ??? ||
-| P8.2  | GND, VCC, ??? ||
-| P8.11 | E3 ||
-| P8.14 | GND, VCC, ??? ||
-| P8.15 | GND, VCC, ??? ||
-| P8.16 | GND, VCC, ??? ||
-| P4.1  | GND, VCC, A8, ??? ||
-| P4.2  | GND, VCC, A8, ??? ||
-| P4.16 | GND, VCC, A8, ??? ||
-| P4.15 | GND, VCC, A8, ??? ||
-| P4.7  | GND, VCC, A8, ??? ||
-| P4.8  | GND, VCC, A8, ??? ||
-| P4.9  | GND, VCC, A8, ??? ||
-| P4.4  | F7, F9 ||
-| P10.1 | B9 ||
-| P10.3 | B9 ||
-| P10.9 | Self, GND, VCC, ??? ||
-| P10.10 | Self, GND, VCC, ??? ||
-| P10.11 | Self ||
-| P10.12 | Self ||
-| P10.13 | Self, GND, VCC, ??? ||
-| P10.14 | Self, GND, VCC, ??? ||
-| P10.15 | Self, GND, VCC, ??? ||
-| P10.16 | Self, GND, VCC, ??? ||
+| P2 Connector pins 14-26 | GND, VCC | GND |
+| P3 17-20 || GND |
+| P3 xxx   || VCC |
+| P5 Connector even pins 4-46 | GND, VCC | GND |
+| P6 Connector even pins 4-46 | GND, VCC | GND |
+| E3.19 | P7 | P7.14 |
+| P7.6  | GND, VCC, ??? | GND |
+| P7.7  | GND, VCC, ??? | GND |
+| P7.10 | GND, VCC, ??? | GND |
+| P7.11 | GND, VCC, ??? | GND |
+| P8.1  | GND, VCC, ??? | GND |
+| P8.2  | GND, VCC, ??? | GND |
+| P8.11 | E3 |E3.2 |
+| P8.14 | GND, VCC, ??? | **not found ** |
+| P8.15 | GND, VCC, ??? | GND |
+| P8.16 | GND, VCC, ??? | GND |
+| P4.1  | GND, VCC, A8, ??? |GND |
+| P4.2  | GND, VCC, A8, ??? |GND |
+| P4.16 | GND, VCC, A8, ??? | GND|
+| P4.15 | GND, VCC, A8, ??? | GND |
+| P4.7  | GND, VCC, A8, ??? | **not found ** |
+| P4.8  | GND, VCC, A8, ??? | VCC |
+| P4.9  | GND, VCC, A8, ??? | VCC |
+| P4.4  | F7, F9 | F9.37|
+| P10.1 | B9 | B9.16 |
+| P10.3 | B9 | B9.12 |
+| P10.9 | Self, GND, VCC, ??? | **not found **|
+| P10.10 | Self, GND, VCC, ??? | B9.7, B10.7 |
+| P10.11 | Self | P10.10 |
+| P10.12 | Self | P10.10 |
+| P10.13 | Self, GND, VCC, ??? |B9.6, B10.6|
+| P10.14 | Self, GND, VCC, ??? |B9.5, B10.5|
+| P10.15 | Self, GND, VCC, ??? |B9.21, B10.21|
+| P10.16 | Self, GND, VCC, ??? |B9.1, B10.1|
 ||||
 | A12.13 | F9, F7 ||
 | A12.7  | F9, F7 ||
