@@ -13,7 +13,8 @@ Unfortunately, it has been requested of me by the current IP holder to not freel
 3. Ensure the "DIAG ROMs Installed" checkbox is ticked.
 4. Click the "Run/Stop" button at the top.
 5. Click the "50k" button at the top to set the emulator speed to the fastest.
-6. Select the terminal screen and start typing away!
+6. Click the little blank button just to the right of "S1"
+7. Select the terminal screen and start typing away!
 
 Mxxxx = View and edit value at memory address xxxx
 
