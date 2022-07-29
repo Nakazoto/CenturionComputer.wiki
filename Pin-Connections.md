@@ -7,6 +7,7 @@ If you want to double check how the reverse engineering process is going, please
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
+| B13.16| Self, sockets   ||
 | D9.14  | F7, F9 |  |
 | C11.4  | F7, F9 |  |
 | C11.6  | F7, F9 |  |
@@ -40,6 +41,7 @@ If you want to double check how the reverse engineering process is going, please
 | M13.2 | F7, F9   ||
 | M13.3 | F7, F9   ||
 | M13.13 | F7, F9  ||
+| M14.11 | Self. P3 Connector, P2 Connector, Dip Switches, Top half of board (7-15) ||
 | M14.19 | GND ||
 | M15.1  | GND ||
 | M15.19 | GND ||
@@ -47,7 +49,39 @@ If you want to double check how the reverse engineering process is going, please
 ||||
 | K6.4 | L5, K5 ||
 ||||
-| M14.11 | P3 Connector, P2 Connector, Dip Switches, Top half of board (7-15) ||
+| P2 Connector pins 14-26 | GND, VCC ||
+| P5 Connector even pins 4-46 | GND, VCC ||
+| P6 Connector even pins 4-46 | GND, VCC ||
+| E3.18 | P7 ||
+| P7.6  | GND, VCC, ??? ||
+| P7.7  | GND, VCC, ??? ||
+| P7.10 | GND, VCC, ??? ||
+| P7.11 | GND, VCC, ??? ||
+| P7.14 | GND, VCC, ??? ||
+| P8.1  | GND, VCC, ??? ||
+| P8.2  | GND, VCC, ??? ||
+| P8.11 | E3 ||
+| P8.14 | GND, VCC, ??? ||
+| P8.15 | GND, VCC, ??? ||
+| P8.16 | GND, VCC, ??? ||
+| P4.1  | GND, VCC, A8, ??? ||
+| P4.2  | GND, VCC, A8, ??? ||
+| P4.16 | GND, VCC, A8, ??? ||
+| P4.15 | GND, VCC, A8, ??? ||
+| P4.7  | GND, VCC, A8, ??? ||
+| P4.8  | GND, VCC, A8, ??? ||
+| P4.9  | GND, VCC, A8, ??? ||
+| P4.4  | F7, F9 ||
+| P10.1 | B9 ||
+| P10.3 | B9 ||
+| P10.9 | Self, GND, VCC, ??? ||
+| P10.10 | Self, GND, VCC, ??? ||
+| P10.11 | Self ||
+| P10.12 | Self ||
+| P10.13 | Self, GND, VCC, ??? ||
+| P10.14 | Self, GND, VCC, ??? ||
+| P10.15 | Self, GND, VCC, ??? ||
+| P10.16 | Self, GND, VCC, ??? ||
 ||||
 | A12.13 | F9, F7 ||
 | A12.7  | F9, F7 ||
@@ -75,7 +109,6 @@ If you want to double check how the reverse engineering process is going, please
 | B3.15 | GND    ||
 | B4.13 | C9     ||
 | B4.15 | GND    ||
-| B13.16| Self   ||
 | C3.13 | C9     ||
 | C3.15 | GND    ||
 | C4.13 | C9     ||
