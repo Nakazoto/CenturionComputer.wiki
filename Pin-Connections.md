@@ -1,9 +1,82 @@
 # Pin Connections
-We are currently working through reverse engineering the CPU6 board as best as we can. Since it is almost impossible to check every connection, we are instead focusing on tracing as many connection visually as possible, and then the big question marks that can't be visually confirmed will be listed here for me to beep out with the multimeter as time permits. Since there are likely more than 1,000 potential connection points for each individual pin, it is incredibly important to have a general area to help me search. 
+We have beeped out 99.9% of the CPU6 board, except for some confirmations for bus connections or pins tied to VCC or GND.
+
+The remaining pins are listed for confirmation, for future verification of schematics.
 
 If you want to double check how the reverse engineering process is going, please check in with Sjsoftware, Meisaka or Chris Giorgi on the Discord. 
 
 **Not Found** indicates that the connection was not found from the suggestions
+
+| Chip.Pin | To Confirm | Connections |
+| -------- | ------ | ----------- |
+| A12.13 | F7.38 ||
+| A12.7  | F7.37 ||
+| A12.3  | F7.36 ||
+| A11.17 | F9.39 ||
+| A11.13 | F9.38 ||
+| A11.7  | F9.37 ||
+| A11.3  | F9.36 ||
+| A10.13 | F7.23 ||
+| A9.12 | Edge Connector B19 ||
+| A9.13 | F9.23 ||
+| A9.11 | B9.16 ||
+| A7.17 | C6.14 ||
+| A7.11 | C6.11 ||
+| A6.10 | F9.22 ||
+| A6.13 | F9.23 ||
+| A5.5  | C1.13 ||
+| A4.3  | F9.25 ||
+| A4.6  | F9.24 ||
+| A4.10 | F9.22 ||
+| A4.13 | F9.23 ||
+| B4.13 | C9.2     ||
+| B4.15 | GND    ||
+| C3.13 | C9.12     ||
+| C3.15 | GND    ||
+| C4.13 | C9.12     ||
+| C4.15 | GND    ||
+| J7.6   | GND ||
+| J7.8   | GND ||
+| J7.10  | GND ||
+| J7.12  | GND ||
+| H14.14 | VCC, Possibly NC ||
+| L13.11 | VCC, Possibly NC ||
+| L13.15 | VCC, Possibly NC ||
+| L13.12 | Possibly NC ||
+| L13.13 | Possibly NC ||
+| L13.14 | Possibly NC ||
+| L14.1  | Possibly NC ||
+| L14.2  | Possibly NC ||
+| L14.9  | Possibly NC ||
+| L14.10 | Possibly NC ||
+| A6.12 | possibly NC ||
+| D9.8 | possibly NC ||
+| D9.11 | possibly NC ||
+| E8.8  | possibly NC ||
+| E8.9  | possibly NC ||
+| E12.5 | Possibly NC ||
+| E12.9 | possibly NC ||
+| E12.11 | possibly NC ||
+| E12.13 | possibly NC ||
+| F13.6 | Possibly NC ||
+| H14.12 | Possibly NC ||
+| H14.14 | Possibly NC ||
+
+## Failures
+
+| Chip.Pin | Area | Connections |
+| -------- | ------ | ----------- |
+| P4.7  | GND, VCC, A8, ??? | Not found ** |
+| P8.14 | GND, VCC, ??? | Not found ** |
+| P10.9 | Self, GND, VCC, ??? | Not found **|
+| D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | ~Not found~ **DONE** |
+| M15.9  | AM2901s pins 22-25 | Not Found, believed to be NC |
+| K11.11 | | Not Found, believed to be NC |
+| H14.11 | AM2901s | Not found, believed to be NC |
+| H14.13 | AM2901s | Not found, believed to be NC |
+| D7.1   | sockets and connectors | R14, TTL connection not found |
+
+## Verified 2022-07-29
 
 | Chip.Pin | Area   | Connections |
 | -------- | ------ | ----------- |
@@ -12,6 +85,7 @@ If you want to double check how the reverse engineering process is going, please
 | C11.4  | F7, F9 | F7.22 |                                                                                                                                
 | C11.6  | F7, F9 | F7.25 |
 | J10.1  | Recheck - should be VCC or SL instruction won't work? | VCC |
+| E3.19 | P7 | P7.14 |
 ||||
 | J12.5  | J9 | J9.5 |
 | J12.1  | GND, self, top half of board (7-15) | GND |
@@ -48,14 +122,14 @@ If you want to double check how the reverse engineering process is going, please
 | M15.19 | GND | GND |
 | M15.13 | D11 | D11.7 |
 ||||
-| K6.4 | L5, K5 | |
+| K6.4 | L5, K5 | H5.19 |
+| L6.4 | | L5.9 |
 ||||
 | P2 Connector pins 14-26 | GND, VCC | GND |
 | P3 17-20 || GND |
-| P3 xxx   || VCC |
+| P3 21-26 || VCC |
 | P5 Connector even pins 4-46 | GND, VCC | GND |
 | P6 Connector even pins 4-46 | GND, VCC | GND |
-| E3.19 | P7 | P7.14 |
 | P7.6  | GND, VCC, ??? | GND |
 | P7.7  | GND, VCC, ??? | GND |
 | P7.10 | GND, VCC, ??? | GND |
@@ -63,20 +137,17 @@ If you want to double check how the reverse engineering process is going, please
 | P8.1  | GND, VCC, ??? | GND |
 | P8.2  | GND, VCC, ??? | GND |
 | P8.11 | E3 |E3.2 |
-| P8.14 | GND, VCC, ??? | **not found ** |
 | P8.15 | GND, VCC, ??? | GND |
 | P8.16 | GND, VCC, ??? | GND |
 | P4.1  | GND, VCC, A8, ??? |GND |
 | P4.2  | GND, VCC, A8, ??? |GND |
 | P4.16 | GND, VCC, A8, ??? | GND|
 | P4.15 | GND, VCC, A8, ??? | GND |
-| P4.7  | GND, VCC, A8, ??? | **not found ** |
 | P4.8  | GND, VCC, A8, ??? | VCC |
 | P4.9  | GND, VCC, A8, ??? | VCC |
 | P4.4  | F7, F9 | F9.37|
 | P10.1 | B9 | B9.16 |
 | P10.3 | B9 | B9.12 |
-| P10.9 | Self, GND, VCC, ??? | **not found **|
 | P10.10 | Self, GND, VCC, ??? | B9.7, B10.7 |
 | P10.11 | Self | P10.10 |
 | P10.12 | Self | P10.10 |
@@ -85,72 +156,19 @@ If you want to double check how the reverse engineering process is going, please
 | P10.15 | Self, GND, VCC, ??? |B9.21, B10.21|
 | P10.16 | Self, GND, VCC, ??? |B9.1, B10.1|
 ||||
-| A12.13 | F9, F7 ||
-| A12.7  | F9, F7 ||
-| A12.3  | F9, F7 ||
-| A11.17 | F9, F7 ||
-| A11.13 | F9, F7 ||
-| A11.7  | F9, F7 ||
-| A11.3  | F9, F7 ||
-| A10.13 | F9, F7 ||
-| A9.12 | Edge Connector ||
-| A9.13 | F9, F7 ||
-| A9.11 | B10, B9 ||
-| A7.17 | B1 - B6, C1 - C6 ||
-| A6.10 | F9, F7 ||
-| A6.12 | NC? Check edge connector ||
-| A6.13 | F9, F7 ||
-| A5.5  | B1 - B6, C1 - C6 ||
-| A5.9  | F11 (maybe already beeped) ||
-| A4.3  | F9, F7 ||
-| A4.6  | F9, F7 ||
-| A4.9  | F11 (maybe already beeped) ||
-| A4.10 | F9, F7 ||
-| A4.13 | F9, F7 ||
-| B3.13 | C9     ||
-| B3.15 | GND    ||
-| B4.13 | C9     ||
-| B4.15 | GND    ||
-| C3.13 | C9     ||
-| C3.15 | GND    ||
-| C4.13 | C9     ||
-| C4.15 | GND    ||
-| D9.8 | possibly NC ||
-| D9.11 | possibly NC ||
-| E8.8  | possibly NC ||
-| E8.9  | possibly NC ||
-| E12.5 | Possibly NC ||
-| E12.9 | possibly NC ||
-| E12.11 | possibly NC ||
-| E12.13 | possibly NC ||
-| F13.6 | Possibly NC ||
-| H14.12 | Possibly NC ||
-| H14.14 | Possibly NC ||
-| H14.14 | VCC, Possibly NC ||
-| J7.6   | GND ||
-| J7.8   | GND ||
-| J7.10  | GND ||
-| J7.12  | GND ||
-| L13.11 | VCC, Possibly NC ||
-| L13.12 | Possibly NC ||
-| L13.13 | Possibly NC ||
-| L13.14 | Possibly NC ||
-| L13.15 | VCC, Possibly NC ||
-| L14.1  | Possibly NC ||
-| L14.2  | Possibly NC ||
-| L14.9  | Possibly NC ||
-| L14.10 | Possibly NC ||
-
-## Failures
-
-| Chip.Pin | Area | Connections |
-| -------- | ------ | ----------- |
-| D10.3 | K5 pin 2 or 15, H11 outputs, K11 outputs, 2 chip radius (basic gates) | Not found **DONE** |
-| M15.9  | AM2901s pins 22-25 | Not Found? Potential broken trace? |
-| K11.11 | | Not Found, believed to be NC |
-| H14.11 | AM2901s | Not found, believed to be NC |
-| H14.13 | AM2901s | Not found, believed to be NC |
-| D7.1   | sockets and connectors | R14, TTL connection not found |
+| K12.5  |        | K12.6, L11.12 |
+| K12.4 || K12.2, K12.3 |
+| K12.1 || K12.11, K12.12 |
+| M12.9 || K10.6 |
+| M12.1 || E6.7 |
+| M8.16 || P2.5 |
+| DIP.O || P3.4 |
+| DIP.M | | Edge Connector B32 (!MRST) |
+| A5.9   || GND |
+| A4.9  || GND |
+| A6.9 || F11.5 |
+| B3.1   || C9.2 |
+| B3.15 || GND |
 
 ## Verified 2022-06-8
 
@@ -237,7 +255,7 @@ If you want to double check how the reverse engineering process is going, please
 ||||
 | J9.11  | F7 | F7.33 |
 | J9.14  | Self pin 2 | J9.2 |
-| J10.1  | F7, F9, J9-15, K9-15 | F7.30 |
+| J10.1  | F7, F9, J9-15, K9-15 | ~F7.30~ |
 | J10.9  | L9 | L9.7 |
 | J11.4  | C9 | C9.15|
 | J11.3  | VCC | VCC |
