@@ -59,7 +59,7 @@ And here is a layout data path layout overlaid onto the actual CPU6 board. This 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6_Functional.jpg)
 
 # Schematic
-Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. We're getting close enough that repair is becoming viable if necessary, and we're honestly not far away from getting working hardware emulations. Their work has been absolutely mind-blowing, and it's stunning what they've been capable of.
+Sjsoftware and Meisaka are doing incredible work to reverse engineer the CPU6. At this current point, I believe the CPU6 has been completely reverse engineered and below are full and complete schematics! Their work has been absolutely mind-blowing, and it's stunning what they've been capable of.
 
 [Sjsoftware's Github](https://github.com/sjsoftware/centurion-cpu6)
 
@@ -71,7 +71,7 @@ Sjsoftware's WIP Schematic:
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/SJS_Schema_v5.png)
 
 Meisaka's WIP Schematic:
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Meisaka_Schema_v6.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Meisaka_Schema_v7.png)
 
 # ROM Backups
 
