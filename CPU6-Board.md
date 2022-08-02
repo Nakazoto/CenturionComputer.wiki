@@ -54,7 +54,7 @@ Below are two diagrams of the CPU6 data path with enable signals. The enable sig
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/Layout1.png)
 
-And here is a layout data path layout overlaid onto the actual CPU6 board. This diagram was reverse engineered by the incredible Sjsoftware.
+And here are the functional blocks of the CPU6 overlaid onto the actual CPU6 board. Parts of functionality physically separated on the CPU6 board have common coloring. This diagram was reverse engineered by Sjsoftware.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU6%20Board/Schematics/CPU6_Functional.jpg)
 
@@ -88,7 +88,7 @@ The CPU6 contains 8 ROMs in total that are all part of the microcode used to emu
 | CPU6 | K3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_MWEK11) |
 | CPU6 | L3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_MWL311) |
 | CPU6 | M3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_MWM311) |
-| CPU6 | B13 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_B13) |
+| CPU6 | B13 | Combinatorial Logic for instruction decoding | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_B13) |
 
 # Notable ICs
 Here is a list of notable ICs used on the CPU6 with links to their datasheets. Standard 7400 series logic chips are not included in this list.
