@@ -66,6 +66,6 @@ Here is one more excerpt from a different brochure for the 927H Hawk Drive.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Hawk%20Drive/Brochure1.jpg)
 
 # Additional Information
-The Finch manuals are available on bitsavers. 
+The full manual for the Floppy is available on Bitsavers, but has also been uploaded to this Github for archival purposes.
 
-[Follow this link for more information.](http://www.bitsavers.org/pdf/cdc/discs/finch/)
+[Full Manual](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Hawk%20Drive/Hawk_9427H_BP11_Oct80.pdf)
