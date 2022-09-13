@@ -45,7 +45,7 @@ The only peripheral card we have come across is the Printer card, used to interf
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
 * [MEM Board](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board)
-* * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
+    * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
 * [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
