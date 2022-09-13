@@ -6,6 +6,8 @@ The Centurion was made of almost entirely TTL MSI logic on a handful of PC board
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer.jpg)
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/024.jpg)
+
 # Additional Information
 The large majority of the information presented here has been discovered through the help of an amazing team of retired Centurion employees and brilliant enthusiasts working together on the Discord chat server. Check out the link below for an invite to the server and notable messages that provide deeper insight into the history and inner workings of the Centurion.
 * [Discord Messages](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat)
