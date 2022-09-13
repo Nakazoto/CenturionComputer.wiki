@@ -19,6 +19,17 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/HiRes%20Photos/DSK2_HiRes_Scan_Back.jpg)
 
+# MMIO Control
+The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) addressing. Below is a table of the specific addresses and their functions.
+
+| Address | Usage |
+| ------------- | ------------- |
+| F148 | Command register write (00: Read; 01: Write; 02: Seek; 03: RTZ (Return Track Zero)) |
+| F145 | Hawk status register () |
+| F144 | Hawk status register (Disk format = 16 (400 byte) sectors / track; 2 tracks / cyl.; 405 cyl. (810 tracks / platter = 5MB) ) |
+| F141/F142 | Sector address register (Cyl#, Head#, Sector#; MSB(CCCCCCCCCCCHSSSS)LSB) |
+| F140 | Unit select register (00: drive 0, platter 0; 01: drive 0, platter 1; etc.) |
+
 # Schematics
 No schematics have been reverse engineered for this board at this time.
 
