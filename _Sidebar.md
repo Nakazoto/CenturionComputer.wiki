@@ -38,7 +38,7 @@
 * [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
 * [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive)
 * [CDC Finch Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive)
-* [Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Floppy-Drive)
+* [CDC Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)
 * [Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
 
 **[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
