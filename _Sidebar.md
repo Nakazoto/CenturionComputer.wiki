@@ -6,6 +6,7 @@
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
     * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+    * [Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/Reconstructions)
 * [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
