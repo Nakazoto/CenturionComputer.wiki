@@ -4,7 +4,7 @@ First things first, [click here to go to Tergav's Github for CCDP!](https://gith
 
 CCDP, or the [**Centurion Computer Diagnostic Package**](https://github.com/tergav17/CCDP), is a collection of software routines that allow for easier diagnostic program creation, execution, and data collection. The design philosophy of CCDP is based off of the similarly named [XXDP for the PDP-11](https://gunkies.org/wiki/XXDP_diagnostic_package). Like its namesake, it is designed to be able to run on a minimally equipped or partially nonfunctional system. To reduce technical complexity, the CCDP kernel only makes use of instructions found in the original EE200. The minimum that CCDP needs to be able to run in its current configuration is about 8K of unbanked RAM and 2 functional serial ports. CCDP was written in assembly using Alan Cox’s Centurion build tools. SerialDir is written in .NET CORE C#.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/CCDP/Images/CCDP_Prompt.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/CCDP_boot.jpg)
 
 On a technical level, CCDP is loosely based on the CP/M operating system. While significant differences exist, the memory setup, file I/O, and terminal communication methods share close similarities. Like CP/M, CCDP only supports block operations on files, meaning that files are broken up into a series of 256 byte blocks, which can only be operated on one at a time. The way that programs are run is also very similar, with the executable format simply being a binary image that is loaded verbatim into a specific space in memory. For those familiar with CP/M, it can help to think of CCDP as simply a very cut down version of it.
 
