@@ -1,5 +1,5 @@
 # Meisaka's Web Based Emulator
-Currently, this is the gold standard for Centurion emulators. Meisaka's has built one of the easiest to use and most fully featured emulators for the Centurion, and notably CPU6, yet. Not only is the emulator capable of running all the [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) tests, including TOS, it can also load up full disk images taken using [CCDP](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP) and execute them. This means that the operating is loading and functioning in the emulator!
+Currently, this is the gold standard for Centurion emulators. Meisaka's has built one of the easiest to use and most fully featured emulators for the Centurion, and notably CPU6, yet. Not only is the emulator capable of running all the [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) tests, including TOS, it can also load up full disk images taken using [CCDP](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP) and execute them. This means that the operating system is loading and functioning in the emulator!
 
 [Click this link to start using the emulator now!](https://eciv.net/meisaka/cen/cen.html)
 
