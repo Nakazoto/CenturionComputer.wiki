@@ -5,9 +5,9 @@ The [Control Data Corporation](https://en.wikipedia.org/wiki/Control_Data_Corpor
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Floppy/Floppies.jpg)
 
 # Connection Interface
-The pinout for the FFC command cable and the CDC 9400 Floppy Drive unfortunately do not match, requiring an adapter board or custom cable to be made. Here is a spreadsheet showing the Finch/FFC pinout on the left, the Floppy pinout in the center, and where the floppies will need to be routed to on the FFC board on the right.
+The pinout for the FFC command cable and the CDC 9400 Floppy Drive unfortunately do not match, requiring an adapter board or custom cable to be made. Here is a spreadsheet showing the Finch/FFC pinout on the left and the Floppy/FFC pinout on the right. The corresponding pin on the drive itself is shown in parenthesis.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Floppy/Cabling.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Floppy/Cabling_v2.png)
 
 # The Control Board
 The Floppy drives pictured above are the CDC Model 9400, were purchased from eBay and restored to mostly working order. The schematics for the control board are included in the manual (linked below), however for confirmation, as well as archival purposes, I took a high resolution scan of the control board when I had it off during troubleshooting.
