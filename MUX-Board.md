@@ -22,8 +22,8 @@ Meisaka is doing incredible work to reverse engineer the MUX board. It's stunnin
 
 Right click and "Save As..." or "Open Image in New Tab" to see full resolution of schematics. Visit their Github for the original files to the most up to date and highest resolution files.
 
-Meisaka's WIP Schematic:
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/Schematics/Meisaka_MUXSchema_v2.png)
+Meisaka's Schematic:
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/Schematics/Meisaka_MUXSchema_v3.png)
 
 
 # Notable ICs
