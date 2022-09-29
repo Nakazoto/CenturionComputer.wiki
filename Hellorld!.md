@@ -151,6 +151,19 @@ Code:
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Tholin.jpg)
 
+# 6502 Testbed
+Sometimes you gotta build a computer to test things for your computer. Catelyn did just that with the 6502 Testbed seen here. At the heart is a 65C02, which is hidden under the address decode board alongside a 65C22 and 32K of RAM (only 16k is accessible in the current configuration). Above that are two ROMs, one is 512k of Flash (though only 32k is currently accessible) and the other is decoder for the 7-segment displays. Over on the bottom right is a 16C550 UART chip, which, along with the address decoding logic board, is removable to allow for more configurability for testing. While it may just be a testbed for something even cooler in the works, it can still "Hellorld!" with the best of them!
+
+Code:
+
+`W2800: 48 65 6C 6C 6F 72 6C 64 21 0D 0A 00 00`
+
+`W2000: A9 28 A2 00 20 17 81 60`
+
+`G2000`
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Catemon.jpg)
+
 
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
@@ -160,16 +173,3 @@ Code:
 It's actually too long to paste here in its entirety, but check out the [full Assembly file by clicking here!](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SG1000_Code.asm)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_SG1000_ASM.png)
-
-# TI-99
-Here's "Hellorld!" on TI-BASIC for the TI-99!
-
-(Also, this was easy mode on the TI-99, next goal is to do it in pure hex using the TI-Bug software!)
-
-Code: 
-
-`10 PRINT "HELLORLD!"`
-`RUN`
-
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_TIBasic.jpg)
-
