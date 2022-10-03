@@ -42,6 +42,7 @@
 * [CDC Finch Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive)
 * [CDC Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)
 * [ODEC Line Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
+* [TI-810 Serial Printer](https://github.com/Nakazoto/CenturionComputer/wiki/TI-810-Serial-Printer)
 
 **[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
 
