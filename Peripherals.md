@@ -1,1 +1,26 @@
-More details about Centurion peripherals.
+# Peripherals
+The Centurion supported a number of different drives and peripherals. Click the links below to see more about each device.
+
+### [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Sykes/3220_Rack.jpg)
+
+### [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Hawk%20Drive/Hawk1.jpg)
+
+### [CDC Falcon Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Falcon-Drive)
+Picture of a CDC Falcon here.
+
+### [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive)
+Picture of a CDC Phoenix here.
+
+### [CDC Finch Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Finch%20Drive/Photos/Outside1.jpg)
+
+### [CDC Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Floppy/Floppies.jpg)
+
+### [ODEC Line Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
+Picture of ODEC Line Printer here.
+
+### [TI-810 Serial Printer](https://github.com/Nakazoto/CenturionComputer/wiki/TI-810-Serial-Printer)
+Picture of TI-810 Serial Printer here.
