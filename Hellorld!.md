@@ -164,6 +164,23 @@ Code:
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Catemon.jpg)
 
+# Zolatron64
+The Zolatron64, designed and built by the very capable MSpeculatrix, is easily one of the most beautiful homebrews I've seen yet.  But it's no slouch from a hardware perspective either. Here's a breakdown of each card:
+* CPU board: 65C02 processor; AS6C62256 32KB RAM chip; AT28C256 EEPROM (32KB in use); 1MHz oscillator; reset button
+* GPIO board: 65C22S VIA, providing 16 general-purpose I/O (GPIO) connections, timers and more
+* Serial board: 6551 ACIA to provide a serial connection which is used as main I/O
+* Dual UART board: NXP SC28L92 chip to provide two UARTs for serial applications (replaced by the Serial board)
+* Raspberry Pi board: Raspberry Pi Zero 2W which provides a serial console and mass storage
+* Parallel printer board: 65C22 VIA providing a Centronics compatible 25-pin connector for hooking up to a dot matrix printer
+* Extended memory board: 128KB SRAM chip, available to the computer as 16 8KB banks.
+
+That's all well and good, but can it Hellorld? You bet it can! 
+
+[Check the full assembly code here!](https://github.com/mspeculatrix/Zolatron64/blob/Dev/APPS/HELLORLD/HELLORLD.asm)
+
+[ Check out this website for more information on the Zolatron64!](https://mansfield-devine.com/speculatrix/projects/zolatron-64-6502-homebrew-microcomputer/)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Zolatron64.jpg)
 
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
