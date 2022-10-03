@@ -29,6 +29,7 @@
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
+* [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
 * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [Warrex Initial Program Loader (WIPL)](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL)
 * [LOAD (Second stage loader, and OS bootstrap)](https://github.com/Nakazoto/CenturionComputer/wiki/LOAD)
