@@ -9,10 +9,10 @@ This is the initial boot screen where you input the date and time and it finishe
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/BootedScreen.jpg)
 
 Once into the OS, type `.STA` to see the system status.
-https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/StatusDisplay.jpg
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/StatusDisplay.jpg)
 
 Type `.DIR #` to see a directory listing.
-https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/DirectoryListing.jpg
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/DirectoryListing.jpg)
 
 The SYSGEN utility is located in the "P" folder and can be used to modify the @OSN system configuration file.
-https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/SysgenUtility.jpg
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/SysgenUtility.jpg)
