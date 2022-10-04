@@ -14,4 +14,18 @@ TOS6 is a much more in-depth version of TOS, including more features, however it
 
 | Command | Operation |
 | ------- | ------- |
-| M###### | Modify the value stored at memory location 0x###### | 
+| O#### | Offset from end of program to beginning of debug utility |
+| G | Restart/continue program from last trap |
+|||
+|||
+|||
+|||
+|||
+|||
+||
+||
+||
+||
+||
+||
+||
