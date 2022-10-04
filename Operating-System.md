@@ -17,7 +17,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .LOG | ?? | Log some info to a device (CRT, printer, etc.) |
 | .NEW | Name | Creates a new file |
 | .NOLOG | ?? | Turns off log to CRT so unnecessary messages aren't seen |
-| .NOTIME | ?? | ?? |
+| .NOTIME | none | Disables printing timestamps after commands |
 | .PRI | ### | Sets current terminal priority (1 to 127) |
 | .REORG | ?? | Like FDISK and COPY *.*? Similar to windows Disk reorg |
 | .RUN | Name | Runs an executable |
@@ -26,7 +26,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .SKIP | ?? | Skip next instruction, skip number of lines, skip to a label, etc. |
 | .SKIPR | To # if # arg #  | Jump to argument 1 if argument 2? |
 | .STA | none | Shows the computer status |
-| .TIME | none | Shows the current time |
+| .TIME | none | Shows the current time / Enables printing timestamps after commands |
 | .USE | Name FOR Arg | Direct or redirect an input or output |
 | .VSPEC | ?? | Volume Specification |
 
