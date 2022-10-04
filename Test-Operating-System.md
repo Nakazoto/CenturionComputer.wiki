@@ -2,7 +2,7 @@
 TOS is essentially just a memory monitor that allows a technician debugging the system to modify memory locations, write custom programs to confirm operation of peripherals, or otherwise peek and poke every aspect of the machine. There are two different versions of TOS available.
 
 # DIAG TOS
-DIAG TOS is a bare bones memory monitor inlcuded on the ROMs of the DIAG board. It allows al lteh basic functionality needed, but lacks a lot of quality of life features.
+DIAG TOS is a bare bones memory monitor included on the ROMs of the [DIAG board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board). It allows all the basic functionality needed, but lacks a lot of quality of life features.
 
 | Command | Operation |
 | ------- | ------- |
@@ -28,3 +28,10 @@ TOS6 is a much more in-depth version of TOS, including more features, however it
 | (NN)#### | Integer display command? |
 | M#### | Display and modify the value stored at memory location 0x#### | 
 | R | Display and modify the value in register V, A, B, X, Y, Z, S, C or P |
+
+# Screenshots
+DIAG TOS displaying [Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Cent_Hex.jpg)
+
+TOS6 showing work on the MMIO for the Hawk drive. It's important to note that in TOS6 when doing MMIO like in this case, it is necessary to add `3` to the beginning of the address.
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/TOS6.jpg)
