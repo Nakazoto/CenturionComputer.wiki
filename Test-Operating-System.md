@@ -27,4 +27,4 @@ TOS6 is a much more in-depth version of TOS, including more features, however it
 | D####,YYYY | Display the contents of memory from 0x#### to 0xYYYY |
 | (NN)#### | Integer display command? |
 | M#### | Display and modify the value stored at memory location 0x#### | 
-| R# | Display and modify the value in register V, A, B, X, Y, Z, S, C or P |
+| R | Display and modify the value in register V, A, B, X, Y, Z, S, C or P |
