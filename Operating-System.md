@@ -6,29 +6,29 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 
 | JCL Command | Arguments | Usage |
 | ------------- | ------------- | ------------- |
-| .DEL | ?? | Deletes a file? Variable? |
+| .DEL | Name | Delete a file |
 | .DIR | (.FOLDER) # | Shows a directory listing (# = platter) |
 | .END | (none) | Ends currently running program |
 | .ENTER | # | Gets input from user and stores in variable #? |
 | .FORMAT | # | Formats the drive platter/disk at # |
-| .FSPEC | ?? | Gets information on a file? |
+| .FSPEC | Name | Get's specifications of a file |
 | .JOB | ?? | Sets up a job? |
-| .LOAD | Name | Loads something (to where and to do what with?) |
-| .LOG | ?? | ?? |
-| .NEW | ?? | Creates a new variable? File maybe? |
-| .NOLOG | ?? | ?? |
+| .LOAD | Name | Loads app module into current working space |
+| .LOG | ?? | Log some info to a device (CRT, printer, etc.) |
+| .NEW | Name | Creates a new file |
+| .NOLOG | ?? | Turns off log to CRT so unnecessary messages aren't seen |
 | .NOTIME | ?? | ?? |
 | .PRI | ### | Sets current terminal priority (1 to 127) |
-| .REORG | ?? | Like FDISK and COPY *.*? |
+| .REORG | ?? | Like FDISK and COPY *.*? Similar to windows Disk reorg |
 | .RUN | Name | Runs an executable |
-| .SETA | CC=#, DD=# | "DD=" sets current working drive, "CC=" ?? |
-| .SETC | CC=? | ?? |
-| .SKIP | ?? | Skip next instruction if condition is met? |
+| .SETA | CC=#, DD=# | Sets JCL variables, "DD=" working drive, "CC=" ?? |
+| .SETC | CC=? | Set's JCL variables |
+| .SKIP | ?? | Skip next instruction, skip number of lines, skip to a label, etc. |
 | .SKIPR | To # if # arg #  | Jump to argument 1 if argument 2? |
 | .STA | none | Shows the computer status |
 | .TIME | none | Shows the current time |
-| .USE | ?? | Use a variable for something? |
-| .VSPEC | ?? | ?? |
+| .USE | Name FOR Arg | Direct or redirect an input or output |
+| .VSPEC | ?? | Volume Specification |
 
 # Screenshots
 This is the initial boot screen where you input the date and time and it finishes loading fully into the OS.
