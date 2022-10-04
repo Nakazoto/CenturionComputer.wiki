@@ -6,8 +6,8 @@ DIAG TOS is a bare bones memory monitor inlcuded on the ROMs of the DIAG board. 
 
 | Command | Operation |
 | ------- | ------- |
-| M#### | Modify the value stored at memory location 0x#### | 
-| G#### | Got to memory location 0x#### and start executing | 
+| M#### | Display and modify the value stored at memory location 0x#### | 
+| G#### | Go to memory location 0x#### and start executing | 
 
 # TOS6
 TOS6 is a much more in-depth version of TOS, including more features, however it is only usable on CPU6 systems.
@@ -16,16 +16,15 @@ TOS6 is a much more in-depth version of TOS, including more features, however it
 | ------- | ------- |
 | O#### | Offset from end of program to beginning of debug utility |
 | G | Restart/continue program from last trap |
-|||
-|||
-|||
-|||
-|||
-|||
-||
-||
-||
-||
-||
-||
-||
+| G#### | Go to memory location 0x#### and start executing |
+| G,YYYY| Restart program at entry point and set trap at 0xYYYY |
+| G,YYYY,ZZZZ | Restart program at entry point and set two traps at 0xYYYY, 0xZZZZ |
+| G####,YYYY | Restart program at 0x#### and set trap at 0xYYYY |
+| G####,YYYY,ZZZZ | Restart program at 0x#### and set two traps at 0xYYYY, 0xZZZZ |
+| Q### | Quit and set completion value to ### |
+| H(expr) | Four function hexadecimal calculator |
+| F####,YYYY,ZZ | Fill 0x#### to 0xYYYY with value ZZ|
+| D####,YYYY | Display the contents of memory from 0x#### to 0xYYYY |
+| (NN)#### | Integer display command? |
+| M#### | Display and modify the value stored at memory location 0x#### | 
+| R# | Display and modify the value in register V, A, B, X, Y, Z, S, C or P |
