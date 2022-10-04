@@ -6,12 +6,12 @@ DIAG TOS is a bare bones memory monitor inlcuded on the ROMs of the DIAG board. 
 
 | Command | Operation |
 | ------- | ------- |
-| M#### | Modify the value ad memory location 0x#### | 
-
+| M#### | Modify the value stored at memory location 0x#### | 
+| G#### | Got to memory location 0x#### and start executing | 
 
 # TOS6
 TOS6 is a much more in-depth version of TOS, including more features, however it is only usable on CPU6 systems.
 
 | Command | Operation |
 | ------- | ------- |
-| M#### | Modify the value ad memory location 0x#### | 
+| M###### | Modify the value stored at memory location 0x###### | 
