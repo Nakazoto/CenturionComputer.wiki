@@ -31,7 +31,7 @@ To initiate a test, use the DIP switch to select the test, then press the button
 | 07 | Hawk Drive Test | |
 | 08 | Hawk Drive Test | |
 | 09 | Hawk Drive Test | |
-| 0A | TOS - Test Operating System | See below for more details |
+| 0A | TOS - Test Operating System | [Click here for more details](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System) |
 | 0B | Copy of Bootstrap ROM | Only includes support for Hawk and Finch drives |
 | 0C | DIAG Board Self Test | 1C if checksum fails, 2C if RAM fails, all LEDs on if passes |
 | 0D | Auxiliary Tests | See below for more details |
