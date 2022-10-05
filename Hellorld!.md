@@ -188,6 +188,7 @@ Here's the code using a command to directly poke bytes and get it printing!
 
 [ Check out this website for more information on the Zolatron64!](https://mansfield-devine.com/speculatrix/projects/zolatron-64-6502-homebrew-microcomputer/)
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Zolatron64_alt.jpg)
 
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
