@@ -176,7 +176,15 @@ The Zolatron64, designed and built by the very capable MSpeculatrix, is easily o
 
 That's all well and good, but can it Hellorld? You bet it can! 
 
-[Check the full assembly code here!](https://github.com/mspeculatrix/Zolatron64/blob/Dev/APPS/HELLORLD/HELLORLD.asm)
+Here's the code using a command to directly poke bytes and get it printing!
+
+`! 2000 A2 00 BD 11 20 F0 07 20 1E FF E8 4C 02 20 4C 0E`
+
+`! 2010 20 48 45 4C 4C 4F 52 4C 44 21 10 00`
+
+`JMP 2000`
+
+[Or, check the full assembly code here!](https://github.com/mspeculatrix/Zolatron64/blob/Dev/APPS/HELLORLD/HELLORLD.asm)
 
 [ Check out this website for more information on the Zolatron64!](https://mansfield-devine.com/speculatrix/projects/zolatron-64-6502-homebrew-microcomputer/)
 
