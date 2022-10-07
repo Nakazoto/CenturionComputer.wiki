@@ -190,6 +190,35 @@ Here's the code using a command to directly poke bytes and get it printing!
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_Zolatron64_alt.jpg)
 
+# RC2014 Pro
+This particular RC2014 Pro was built by the talented Frank, and boy it sure is a looker, especially when it's running a Hellorld! program in CP/M! The RC2014 itself is a beautiful little modular machine with individual cards that plug into a backplane. This particular version is running a Pi Pico VGA terminal module in slot 4, a dual clock module in slot 5, a dual serial module in slot 6, the Z80 CPU module in slot 7, a 64k RAM module in slot 8, a pageable ROM module in slot 9, and a compact flash module in slot 10.
+
+The code for "Hellorld!" is written in assembly and executed through CP/M!
+
+[Click here for more details on the RC2014.](https://rc2014.co.uk/)
+
+[Click here for this specific kit.](https://z80kits.com/shop/rc2014-pro/)
+
+Code:
+
+`org 100h`
+
+`bdos equ 005h`
+
+`start: mvi c,9`
+
+`lxi d,msg$`
+
+`call bdos`
+
+`ret`
+
+`msg$: db 'Hellorld!$'`
+
+`end`
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Hellorld/Hellorld_RC2014Pro.jpg)
+
 # Sega SG-1000
 The Sega SG-1000 is the predecessor the famous Master System and rocks the venerable Zilog Z80 with a TMS9918 VDP. Seatsafetyswitch over on the Discord got fired up about writing some assembly for it and came up with this masterpiece! The assembly could potentially run on a Master System or Genesis if, and I quote, "you're willing to get really weird with it." I'm 100% on-board if someone wants to get "weird" with it and get some Hellorld! on a Genesis!
 
