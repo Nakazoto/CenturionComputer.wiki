@@ -1,7 +1,9 @@
 # Software
 
 ## Operating System
-Unfortunately, it has been requested of me by the current IP holder to not freely distribute the OS images that we have backed up. It has been saved in multiple locations throughout the World so we will not be losing the OS anytime soon, however I can't publicly post it up here. However, if you are actively developing new software or hardware for the Centurion and need the OS to continue, please contact me through Discord. 
+Unfortunately, it has been requested of me by the current IP holder to not freely distribute the OS images that we have backed up. It has been saved in multiple locations throughout the World so we will not be losing the OS anytime soon, however I can't publicly post it up here. However, if you are actively developing new software or hardware for the Centurion and need the OS to continue, please contact me through Discord. What we have discovered about the OS and what we can post freely is available at the link below.
+
+[Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
 
 ## CCDP
 CCDP is a custom diagnostic package developed for the Centurion by Tergav. It has proved to be insanely useful, allowing us to copy the contents of several Hawk platters and back them up on a modern machine.
