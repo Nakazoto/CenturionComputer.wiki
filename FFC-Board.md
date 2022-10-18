@@ -16,7 +16,67 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 # AM2901 Micro-architecture
 The architecture of the FFC board is very similar to the [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) and [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) boards, utilizing an AM2901 based [microcoded](https://en.wikipedia.org/wiki/Microcode) architecture, with the microcode stored in a series of ROM chips. Unfortunately, as of this moment, very little is known about the FFC architecture or internal design.
 
+## FFC Error Codes
+
+| Error Code | Drive | Text | Comments |
+| ---------- | ----- | ------------| -------- |
+| 11         | Floppy | COMMAND STRING OVF ||
+| 12         | Floppy | INVALID COMMAND/FUNCTION ||
+| 13         | Floppy | COMMAND SEQ. ERROR ||
+| 14         | Floppy | COMMAND STRING OVERRUN ||
+| 15         | Floppy | INVALID MICRO-DEVICE ||
+| 16         | Floppy | INVALID BUSS ID | sic |
+| 17         | Floppy | UNIT SELECT ERROR ||
+| 18         | Floppy | INVALID TRACK NUMBER ||
+| 19         ||||
+| 1a         ||||
+| 1b         ||||
+| 1c         ||||
+| 1d         ||||
+| 1e         ||||
+| 1f         ||||
+| 20         ||||
+| 21         | Floppy | RECORD NOT FOUND | FFC not synced to data on track |
+| 22         | Floppy | KEY LENGTH ERROR | ID Key length on drive does not match request |
+| 23         | Floppy | DMA LAG          | DMA terminal raised before DMA ended |
+| 24         | Floppy | WRITE FAULT      | |
+| 31         | Floppy | SEEK ERROR       ||
+| 32         | Floppy | SEEK TO TRACK ZERO ERROR ||
+| 33         | Floppy | ON WRONG TRACK ||
+| 34         | Floppy | ADDRESS FORMAT ERROR ||
+| 35         | Floppy | ADDRESS CRC ERROR ||
+| 36         | Floppy | DATA PULSE MISSING ||
+| 37         | Floppy | MISSING CLOCK PULSE ||
+| 38         | FLOPPY | CLOCK BIT ERROR ||
+| 39         | Floppy | CLOCK GENERATOR ERROR ||
+| 3a         | Floppy | Verify Error ||
+| 3b         | Floppy | DATA CRC ERROR ||
+| 3c         | Floppy | TRACK ENDED WHILE WRITING ||
+| 41         | Floppy | DRIVE NOT READY ||
+| 42         | Floppy | DISC WRITE PROTECTD ||
+| 43         | Floppy | LOAD COMMAND STRING ERROR ||
+| 44 ||||
+| 45         | EXECUTE COMMNAD STRING ERROR ||
+
+
+
+
+
+# Basic Layout               ||
+
+
+
+
+
 # Basic Layout
+Basic layout information here.
+
+# Schematic
+Meisaka has once again done some staggeringly good reverse engineering work on the FFC cards. We believe the schematic is 99% done with only minor things left to verify. The quality of the PNG created for display here is lacking, [so click this link here to view the full SVG file.](https://github.com/Meisaka/CenMiniCom/tree/main/FFC)
+
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
+![](https://github.com/Nakazot
 Basic layout information here.
 
 # Schematic
