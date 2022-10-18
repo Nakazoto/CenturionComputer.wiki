@@ -56,7 +56,7 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 | 42         | Floppy | DISC WRITE PROTECTD ||
 | 43         | Floppy | LOAD COMMAND STRING ERROR ||
 | 44 ||||
-| 45         | EXECUTE COMMNAD STRING ERROR ||
+| 45         | Floppy | EXECUTE COMMNAD STRING ERROR ||
 
 
 
