@@ -58,16 +58,6 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 | 44 ||||
 | 45         | Floppy | EXECUTE COMMAND STRING ERROR ||
 
-
-
-
-
-# Basic Layout               ||
-
-
-
-
-
 # Basic Layout
 Basic layout information here.
 
