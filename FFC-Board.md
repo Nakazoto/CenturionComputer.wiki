@@ -20,43 +20,39 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 
 | Error Code | Drive | Text | Comments |
 | ---------- | ----- | ------------| -------- |
-| 11         | Floppy | COMMAND STRING OVF ||
-| 12         | Floppy | INVALID COMMAND/FUNCTION ||
-| 13         | Floppy | COMMAND SEQ. ERROR ||
-| 14         | Floppy | COMMAND STRING OVERRUN ||
-| 15         | Floppy | INVALID MICRO-DEVICE ||
-| 16         | Floppy | INVALID BUSS ID | sic |
-| 17         | Floppy | UNIT SELECT ERROR ||
-| 18         | Floppy | INVALID TRACK NUMBER ||
-| 19         ||||
-| 1a         ||||
-| 1b         ||||
-| 1c         ||||
-| 1d         ||||
-| 1e         ||||
-| 1f         ||||
-| 20         ||||
-| 21         | Floppy | RECORD NOT FOUND | FFC not synced to data on track |
-| 22         | Floppy | KEY LENGTH ERROR | ID Key length on drive does not match request |
-| 23         | Floppy | DMA LAG          | DMA terminal raised before DMA ended |
-| 24         | Floppy | WRITE FAULT      | |
-| 31         | Floppy | SEEK ERROR       ||
-| 32         | Floppy | SEEK TO TRACK ZERO ERROR ||
-| 33         | Floppy | ON WRONG TRACK ||
-| 34         | Floppy | ADDRESS FORMAT ERROR ||
-| 35         | Floppy | ADDRESS CRC ERROR ||
-| 36         | Floppy | DATA PULSE MISSING ||
-| 37         | Floppy | MISSING CLOCK PULSE ||
-| 38         | FLOPPY | CLOCK BIT ERROR ||
-| 39         | Floppy | CLOCK GENERATOR ERROR ||
-| 3a         | Floppy | Verify Error ||
-| 3b         | Floppy | DATA CRC ERROR ||
-| 3c         | Floppy | TRACK ENDED WHILE WRITING ||
-| 41         | Floppy | DRIVE NOT READY ||
-| 42         | Floppy | DISC WRITE PROTECTD ||
-| 43         | Floppy | LOAD COMMAND STRING ERROR ||
-| 44 ||||
-| 45         | Floppy | EXECUTE COMMAND STRING ERROR ||
+| 11         | Floppy/Finch | COMMAND STRING OVF ||
+| 12         | Floppy/Finch | INVALID COMMAND/FUNCTION ||
+| 13         | Floppy/Finch | COMMAND SEQ. ERROR ||
+| 14         | Floppy/Finch | COMMAND STRING OVERRUN ||
+| 15         | Floppy/Finch | INVALID MICRO-DEVICE ||
+| 16         | Floppy/Finch | INVALID BUSS ID | sic |
+| 17         | Floppy/Finch | UNIT SELECT ERROR ||
+| 18         | Floppy/Finch | INVALID TRACK NUMBER ||
+| 19         | Finch        | INVALID HEAD SELECT ||
+| 1a         | Finch        | BUFFER ADDRESS ERROR ||
+| 1b         | Finch        | DATA MARK ERROR ||
+| 1c         | Finch        | ADDRESS MARK ERROR ||
+| 1d         | Finch        | TIMEOUT ERROR ||
+| 21         | Floppy/Finch | RECORD NOT FOUND | FFC not synced to data on track |
+| 22         | Floppy/Finch | KEY LENGTH ERROR | ID Key length on drive does not match request |
+| 23         | Floppy/Finch | DMA LAG          | DMA terminal raised before DMA ended |
+| 24         | Floppy/Finch | WRITE FAULT      | |
+| 31         | Floppy/Finch | SEEK ERROR       ||
+| 32         | Floppy/Finch | SEEK TO TRACK ZERO ERROR ||
+| 33         | Floppy/Finch | ON WRONG TRACK ||
+| 34         | Floppy/Finch | ADDRESS FORMAT ERROR ||
+| 35         | Floppy/Finch | ADDRESS CRC ERROR ||
+| 36         | Floppy/Finch | DATA PULSE MISSING ||
+| 37         | Floppy/Finch | MISSING CLOCK PULSE ||
+| 38         | Floppy/Finch | CLOCK BIT ERROR ||
+| 39         | Floppy/Finch | CLOCK GENERATOR ERROR ||
+| 3a         | Floppy/Finch | VERIFY ERROR ||
+| 3b         | Floppy/Finch | DATA CRC ERROR ||
+| 3c         | Floppy/Finch | TRACK ENDED WHILE WRITING ||
+| 41         | Floppy/Finch | DRIVE NOT READY ||
+| 42         | Floppy/Finch | DISC WRITE PROTECTED ||
+| 43         | Floppy/Finch | LOAD COMMAND STRING ERROR ||
+| 45         | Floppy/Finch | EXECUTE COMMAND STRING ERROR ||
 
 # Basic Layout
 Basic layout information here.
