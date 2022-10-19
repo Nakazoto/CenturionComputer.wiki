@@ -62,14 +62,6 @@ Meisaka has once again done some staggeringly good reverse engineering work on t
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
-![](https://github.com/Nakazot
-Basic layout information here.
-
-# Schematic
-Meisaka has once again done some staggeringly good reverse engineering work on the FFC cards. We believe the schematic is 99% done with only minor things left to verify. The quality of the PNG created for display here is lacking, [so click this link here to view the full SVG file.](https://github.com/Meisaka/CenMiniCom/tree/main/FFC)
-
-Right click and "Save As..." or "Open Image in New Tab" for full resolution.
-
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/FFC%20Board/Schematics/Meisaka_FFC_Schema_v3.png)
 
 # ROM Backups
