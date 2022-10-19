@@ -25,7 +25,7 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 | 13         | Floppy/Finch | COMMAND SEQ. ERROR ||
 | 14         | Floppy/Finch | COMMAND STRING OVERRUN ||
 | 15         | Floppy/Finch | INVALID MICRO-DEVICE ||
-| 16         | Floppy/Finch | INVALID BUSS ID | sic |
+| 16         | Floppy       | INVALID BUSS ID | sic |
 | 17         | Floppy/Finch | UNIT SELECT ERROR ||
 | 18         | Floppy/Finch | INVALID TRACK NUMBER ||
 | 19         | Finch        | INVALID HEAD SELECT ||
