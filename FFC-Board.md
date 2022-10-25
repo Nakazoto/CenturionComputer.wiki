@@ -1,5 +1,5 @@
 # FFC Board
-FFC stands for "Finch Floppy Controller," which means that this board is a controller board for both the CDC Finch Drive as well as a CDC Floppy drive. I believe a single FFC card could control up to three drives using a 50-pin ribbon cable and a 26-pin ribbon cable. However currently, I am unsure on what exact combinations could be supported. A common configuration was two floppy drives and a Finch drive. As long as the Finch was the final drive in the daisy chain. It is plausible that three floppy drives, three Finch drives, or any combination was supported.
+FFC stands for "Finch Floppy Controller," which means that this board is a controller board for both the CDC Finch Drive as well as a CDC Floppy drive. The FFC hardware supports one Floppy drive and up to three Finch drives, although there appears to be a bug in the FFC firmware/microcode which would cause a Floppy drive to conflict with a third Finch drive potentially leading to data loss.
 
 The FFC card is actually composed of two cards connected through five connectors oriented between the boards. The connectors are actually just IC sockets soldered into place, and then there are five screws (four at the corners, one offset from center) that hold both boards firmly together. Only one board has the card edge connector. Even though the board only occupies one slot and one connector on the backplane, it is wide enough that no other cards can be placed in the next slot. This construction was done because this board uses the same AM2901 bit-slice architecture as the [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) and [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) boards, however it does not utilize the multiwire construction technique. Using just standard two-layer boards would not allow the same density possible as multiwire, which resulted in the ICs having to be split across two boards.
 
@@ -13,10 +13,172 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/FFC%20Board/HiResPhotos/FFC_Sec_HiRes_Scan_Back.jpg)
 
-# AM2901 Micro-architecture
-The architecture of the FFC board is very similar to the [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) and [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) boards, utilizing an AM2901 based [microcoded](https://en.wikipedia.org/wiki/Microcode) architecture, with the microcode stored in a series of ROM chips. Unfortunately, as of this moment, very little is known about the FFC architecture or internal design.
+# FFC Board Architecture
+The architecture of the FFC board is very similar to the [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) and [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) boards, utilizing an AM2901 based [microcoded](https://en.wikipedia.org/wiki/Microcode) architecture, with the microcode stored in a series of ROM chips.
+
+## Front Side Board
+
+The front board interfaces with the CPU backplane bus and provides the board microcontroller (AM2901 ALUs, Signetics 8X02 sequencer, 1024 x 64 bits of microcode ROM and associated control logic), the DMA interface and 4096 bytes of SRAM. The RAM is used for the drive control command buffer, the Finch drive read/write buffer and some internal registers.
+
+### CPU Interface
+
+The FFC interface address is set by a small PROM which can be swapped to allow multiple FFC cards to be used in a Centurion system. The FFC card we have is configured to an address of F800. There are two directly accessible registers, the Command/Data register at address F800 and the Status register at address F801. The Command/Data register is bi-directional, the Status register is read only. Writing to the Status register will reset the FFC card. The register designations have been determined by reverse engineering the FFC and don't match the Centurion documentation.
+
+The Status register is a four bit register used to inform the CPU of the current status of the FFC. The status register appears to have been consistently implemented across the Centurion disk IO cards.
+
+| Bit | Meaning |
+| --- | ------- |
+| 0 (lsb) | Data in Command/Data register waiting to be read by CPU. The FFC sets this bit when data is available in the Command/Data register to be read by the CPU and resets this bit once it has been read. Includes data provided by the FFC during DMA. The Centurion drive control code we have reverse engineered names this bit FOUT |
+| 1       | Data in Command/Data register waiting to be read by FFC. The FFC sets this bit on a write to the Command/Data register from the CPU to the FFC and resets it when a new byte to the Command/Data register can be written by the CPU. Includes data provided by the CPU during DMA. The Centurion drive control code we have reverse engineered names this bit FIN |
+| 2       | This bit is unused by the FFC and is always 0 |
+| 3 (msb) | The FFC card is busy processing an instruction. FIN and FOUT can and will change while the FFC is busy. The Centurion drive control code we have reverse engineered names this bit BUSY |
+
+The Command/Data register is used to provide instruction to the microcontroller, and is also used as the bus interface during DMA operations. Several commands require additional bytes to be provided through the register. Any errors from the FFC operation are also returned in the Command/Data register. A value of zero (0) indicates that there was no error.
+
+The valid commands are documented in the table below.
+
+| Command Byte (Hex) | Meaning | Additional Bytes required | Additional Notes |
+| -------------| ------- | ------------------------- | ---------------- |
+| 1x           | Read FFC RAM from address in low nibble | none | Only addresses 0-fh supported |
+| 41           | Set CRC seed | none | Possibly used for copy protection schemes |
+| 43           | DMA command into command buffer | none (command string provided through DMA) | Command buffer is from 11h to c2h in the FFC RAM |
+| 45           | Execute command in command buffer | none ||
+| 46           | DMA CPU to FFC | Two bytes for FFC RAM address; two bytes for length | MSB in first additional byte for both address and length |
+| 47           | DMA FFC to CPU | Two bytes for FFC RAM address; two bytes for length | MSB in first additional byte for both address and length |
+| 50           | Read Drive Status Register 1 | none | DSR1 byte provided in Command/Data register |
+| 51           | Read Drive Status Register 3 | none | DSR3 byte provided in Command/Data register |
+| 52           | Read Drive Ready Status      | none | Drive Ready status provided in Command/Data register. Low nibble is used for units 0 to 3 |
+| 53           | Read Floppy Clock Register   | none | Floppy Clock Register provided in Command/Data register (Shift Register 1) |
+| 54           | Read Floppy Data Register    | none | Floppy Data Register provided in Command/Data register (Shift Register 2) |
+| 55           | Read Floppy Double Sided     | none | Command/Data register is negative (msb set) if floppy drive is double sided |
+| 56 - 5f      | Unsupported                  | none | These command bytes won't directly error, but will have unsupported effects which could damage data |
+| 60           | Load Drive Control Register 1 | Byte to load |
+| 61 - 6f      | Load Drive Control Register 2 | Byte to load |
+
+Any other value provided as a command byte will result in an "INVALID COMMAND/FUNCTION" error.
+
+### FFC Commands
+
+tbd
+
+### FFC Memory Map
+
+The FFC has 4096 bytes of RAM available for variables/internal registers and buffers.
+
+| RAM address | Size (Bytes) | Description |
+| ----------- | ---- | ----------- |
+| 000h        | 1 | Floppy track number |
+| 001h        | 2 | Finch 1 cylinder number |
+| 003h        | 2 | Finch 2 cylinder number |
+| 005h        | 1 | Unused. We believe this is due to a bug in the microcode and should be the location of the Finch 3 cylinder number |
+| 006h        | 2 | Finch 3 cylinder number |
+| 007h        | 1 | Unknown Purpose Floppy register. This overlaps with the Finch 3 cylinder number, so appears to be a bug in the microcode |
+| 008h        | 1 | The last error recorded from the FFC operation |
+| 009h        | 1 | Unknown |
+| 00ah        | 2 | Sector size |
+| 00bh        | 1 | IRQ level. This overlaps with the Sector size, so appears to be a bug in the microcode and is evidence that Bus Interrupts weren't fully implemented |
+| 00ch        | 1 | Command Buffer Index |
+| 00dh        | 1 | Command Buffer Length |
+| 00eh        | 1 | Command State (used to determine out of order command sequence - see Error Code 13h) |
+| 00fh        | 2 | CRC seed (possibly used for copy protection schemes) |
+| 011h        | 178 (b2h) | Command Buffer |
+| 0c3h        | 3901 (f3dh) | Finch read/write buffer |
+
+### FFC Bus Interrupts
+
+The FFC has circuitry to provide bus interrupts. However we believe that this was never fully implemented on the FFC card. There is no way of directly setting the IRQ level of the FFC card, and there appears to be a bug where the sector size location in the FFC RAM overlaps with the IRQ level. The FFC microcode will trigger an interrupt at the end of executing a command string if the IRQ level is greater than the current interrupt level. The steps required during interrupt handling to reset the FFC to a state where interrupts aren't repeatedly generated would be complex.
+
+Because of the size of the board due to the twin board construction and circuitry on the board, the FFC would need to be located in the slot nearest the CPU to allow interrupts to function correctly. The information we have is that the FFC was often located away from the CPU, which would result in a gap between cards and would mean that interrupts from the FFC card would not function correctly.
+
+This evidence suggests that the interrupt capability of the FFC card was never fully implemented.
+
+## Back Side Board
+
+The back board contains the circuitry for controlling and reading/writing the drives and includes the drive interface connectors.
+
+The functionality includes:
+* Floppy drive clock synchronization;
+* Timing for the microcontroller and read/write data;
+* Drive status and control registers;
+* MFM encoding and write pre-compensation for the floppy drive;
+* CRC calculation and checking;
+* Floppy Drive read and write shift registers;
+* Finch Drive read and write shift registers;
+* Finch Drive data verification;
+* Finch Drive sector byte count.
+
+### Drive Status Register 1
+
+The designation of Drive Status Register 1 is from the reverse engineering of the FFC card and probably doesn't match the Centurion documentation.
+
+| Bit | Meaning |
+| --- | ------- |
+| 0 (lsb) | Unit 0 (Floppy) selected |
+| 1       | Unit 1 selected |
+| 2       | Unit 2 selected |
+| 3       | Unit 3 selected |
+| 4       | Clock bit error (Floppy) |
+| 5       | CRC error       |
+| 6       | Read enabled (Finch) |
+| 7 (msb) | Fault Reset enabled |
+
+### Drive Status Register 2
+
+The designation of Drive Status Register 2 is from the reverse engineering of the FFC card and probably doesn't match the Centurion documentation.
+
+| Bit | Meaning |
+| --- | ------- |
+| 0 (lsb) | The selected drive is ready |
+| 1       | Drive Head Count bit 0 (lsb) |
+| 2       | Drive Head Count bit 1 |
+| 3       | Drive Head Count bit 2 (msb) |
+| 4       | Index signal active     |
+| 5       | Track/cylinder 0 active |
+| 6       | Write Fault active |
+| 7 (msb) | Write Protect active |
+
+### Drive Status Register 3
+
+The designation of Drive Status Register 3 is from the reverse engineering of the FFC card and probably doesn't match the Centurion documentation.
+
+| Bit | Meaning |
+| --- | ------- |
+| 0 (lsb) | The step signal is active|
+| 1       | The direction signal is active |
+
+### Drive Control Register 1
+
+The designation of Drive Control Register 1 is from the reverse engineering of the FFC card and probably doesn't match the Centurion documentation.
+
+| Bit | Meaning |
+| --- | ------- |
+| 0 (lsb) | Disable Floppy data input to shift registers |
+| 1       | Enable check of Floppy MFM clock generator errors |
+| 2       | Finch Read Enable |
+| 3       | Fault Reset |
+| 4       | Drive Select Unit 0 |
+| 5       | Drive Select Unit 1 |
+| 6       | Drive Select Unit 2 |
+| 7 (msb) | Drive Select Unit 3 |
+
+### Drive Control Register 2
+
+The designation of Drive Control Register 2 is from the reverse engineering of the FFC card and probably doesn't match the Centurion documentation.
+
+| Bit | Meaning |
+| --- | ------- |
+| 0 (lsb) | Finch/Floppy Head Select bit 0 (lsb) |
+| 1       | Head Load (Floppy)/RTZ (Finch) |
+| 2       | Direction (Step direction) |
+| 3       | Step |
+| 4       | Floppy Write Data Enable (gate data from shift registers) |
+| 5       | Finch Head Select bit 1 |
+| 6       | Floppy low current (high track)/Finch Head Select bit 2 (msb) |
+| 7 (msb) | Finch/Floppy Write Enable |
 
 ## FFC Error Codes
+
+If there is an illegal operation or unexpected result from the drives, the FFC will return an error code in the Command/Data register. These error codes are extracted from the FLEX and FINCH utilities from the Hawk drive SOFTERM platter.
 
 | Error Code | Drive | Text | Comments |
 | ---------- | ----- | ------------| -------- |
@@ -35,7 +197,7 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 | 1d         | Finch        | TIMEOUT ERROR ||
 | 21         | Floppy/Finch | RECORD NOT FOUND | FFC not synced to data on track |
 | 22         | Floppy/Finch | KEY LENGTH ERROR | ID Key length on drive does not match request |
-| 23         | Floppy/Finch | DMA LAG          | DMA terminal raised before DMA ended |
+| 23         | Floppy/Finch | DMA LAG          | Any DMA error detected by the FFC |
 | 24         | Floppy/Finch | WRITE FAULT      | |
 | 31         | Floppy/Finch | SEEK ERROR       ||
 | 32         | Floppy/Finch | SEEK TO TRACK ZERO ERROR ||
@@ -50,7 +212,7 @@ The architecture of the FFC board is very similar to the [CPU6](https://github.c
 | 3b         | Floppy/Finch | DATA CRC ERROR ||
 | 3c         | Floppy/Finch | TRACK ENDED WHILE WRITING ||
 | 41         | Floppy/Finch | DRIVE NOT READY ||
-| 42         | Floppy/Finch | DISC WRITE PROTECTED ||
+| 42         | Floppy/Finch | DISC WRITE PROTECTED | sic |
 | 43         | Floppy/Finch | LOAD COMMAND STRING ERROR ||
 | 45         | Floppy/Finch | EXECUTE COMMAND STRING ERROR ||
 
