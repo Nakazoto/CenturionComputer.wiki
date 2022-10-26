@@ -22,7 +22,7 @@ The front board interfaces with the CPU backplane bus and provides the board mic
 
 ### CPU Interface
 
-The FFC interface address is set by a small PROM which can be swapped to allow multiple FFC cards to be used in a Centurion system. The FFC card we have is configured to an address of F800. There are two directly accessible registers, the Command/Data register at address F800 and the Status register at address F801. The Command/Data register is bi-directional, the Status register is read only. Writing to the Status register will reset the FFC card. The register designations have been determined by reverse engineering the FFC and don't match the Centurion documentation.
+The FFC interface address is set by a small PROM which can be swapped to allow multiple FFC cards to be used in a Centurion system. The FFC card we have is configured to an address of F800. There are two directly accessible registers, the Command/Data register at address F800 and the Status register at address F801. The Command/Data register is bi-directional, the Status register is read only. Writing to the Status register will reset the FFC card. The register designations have been determined by reverse engineering the FFC and probably don't match the Centurion documentation.
 
 The Status register is a four bit register used to inform the CPU of the current status of the FFC. The status register appears to have been consistently implemented across the Centurion disk IO cards.
 
@@ -31,7 +31,7 @@ The Status register is a four bit register used to inform the CPU of the current
 | 0 (lsb) | Data in Command/Data register waiting to be read by CPU. The FFC sets this bit when data is available in the Command/Data register to be read by the CPU and resets this bit once it has been read. Includes data provided by the FFC during DMA. The Centurion drive control code we have reverse engineered names this bit FOUT |
 | 1       | Data in Command/Data register waiting to be read by FFC. The FFC sets this bit on a write to the Command/Data register from the CPU to the FFC and resets it when a new byte to the Command/Data register can be written by the CPU. Includes data provided by the CPU during DMA. The Centurion drive control code we have reverse engineered names this bit FIN |
 | 2       | This bit is unused by the FFC and is always 0 |
-| 3 (msb) | The FFC card is busy processing an instruction. FIN and FOUT can and will change while the FFC is busy. The Centurion drive control code we have reverse engineered names this bit BUSY |
+| 3 (msb) | The FFC card is busy processing an instruction. FIN and FOUT can and will change while the FFC is busy. The Centurion drive control code we have reverse engineered names this bit BUSY. We think that the CPU should not attempt to directly write data to the Command/Data register while this bit is active unless it is required for the completion of a previous command. |
 
 The Command/Data register is used to provide instruction to the microcontroller, and is also used as the bus interface during DMA operations. Several commands require additional bytes to be provided through the register. Any errors from the FFC operation are also returned in the Command/Data register. A value of zero (0) indicates that there was no error.
 
@@ -39,8 +39,8 @@ The valid commands are documented in the table below.
 
 | Command Byte (Hex) | Meaning | Additional Bytes required | Additional Notes |
 | -------------| ------- | ------------------------- | ---------------- |
-| 1x           | Read FFC RAM from address in low nibble | none | Only addresses 0-fh supported |
-| 41           | Set CRC seed | none | Possibly used for copy protection schemes |
+| 1x           | Read FFC RAM from address in low nibble | none | Only addresses 0-fh supported. RAM byte provided in Command/Data register |
+| 41           | Set CRC seed | Two bytes for CRC seed | Possibly used for copy protection schemes or similar |
 | 43           | DMA command into command buffer | none (command string provided through DMA) | Command buffer is from 11h to c2h in the FFC RAM |
 | 45           | Execute command in command buffer | none ||
 | 46           | DMA CPU to FFC | Two bytes for FFC RAM address; two bytes for length | MSB in first additional byte for both address and length |
@@ -58,6 +58,26 @@ The valid commands are documented in the table below.
 Any other value provided as a command byte will result in an "INVALID COMMAND/FUNCTION" error.
 
 ### FFC Commands
+
+The usual way of controlling the drives is by providing a command string to the FFC and executing it. The Finch and Floppy drives have slightly different command string structures and completely different drive access commands. The command buffer length is 178 bytes long.
+
+#### Floppy Drive Commands
+
+Floppy drive commands start with a unit select followed by a track select. RTZ is a valid track select of track zero. The Floppy Unit Select is $2^0$ or 1. Following the track select, there are options for Format, Verify, Read and Write. Operations on the Floppy drives which read or write data use DMA directly for the read or write of the byte from the drive. The speed of the drive is slow enough that the data is not required to be buffered on the FFC.
+
+| Command (Hex) | Additional Bytes | Description |
+| ------------- | ---------------- | ----------- |
+| 81            | 1                | Unit Select. Must be first in the command string |
+| 82            | 0                | RTZ. Must be second in the command string |
+| 83            | 1                | Track. Must be second in the command string. For double sided drives, tracks 4eh to 99h are used for side 2 |
+| 88            | 4                | Read Sector. The Sector data is provided through DMA to the CPU. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-track access |
+| 8e            | 4                | Verify Sector. The Sector is compared with data provided through DMA from the CPU. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-track access |
+| 8f            | 4                | Format Track/First Sector. Must be third in command string. The sector is formatted with the data provided from the CPU via DMA. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Additional sectors are formatted with the 92 command byte |
+| 92            | 4                | Format Sector. Can only follow an 8f command byte. The sector is formatted with the data provided from the CPU via DMA. Additional bytes are Sector number, key length (unknown meaning currently), sector size. |
+
+Complete list of command bytes for Floppy drive access still to be determined.
+
+#### FFC Drive Commands
 
 tbd
 
@@ -80,7 +100,7 @@ The FFC has 4096 bytes of RAM available for variables/internal registers and buf
 | 00ch        | 1 | Command Buffer Index |
 | 00dh        | 1 | Command Buffer Length |
 | 00eh        | 1 | Command State (used to determine out of order command sequence - see Error Code 13h) |
-| 00fh        | 2 | CRC seed (possibly used for copy protection schemes) |
+| 00fh        | 2 | CRC seed (possibly used for copy protection schemes or similar) |
 | 011h        | 178 (b2h) | Command Buffer |
 | 0c3h        | 3901 (f3dh) | Finch read/write buffer |
 
