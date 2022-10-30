@@ -12,6 +12,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .ENTER | # | Gets input from user and stores in variable #? |
 | .FORMAT | # | Formats the drive platter/disk at # |
 | .FSPEC | Name | Get's specifications of a file |
+| .GUARD | # | Applies software protection preventing format/newdsk/etc. (# = platter) |
 | .JOB | ?? | Sets up a job? |
 | .LOAD | Name | Loads app module into current working space |
 | .LOG | ?? | Log some info to a device (CRT, printer, etc.) |
