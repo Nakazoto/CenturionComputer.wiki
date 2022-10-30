@@ -236,9 +236,6 @@ If there is an illegal operation or unexpected result from the drives, the FFC w
 | 43         | Floppy/Finch | LOAD COMMAND STRING ERROR ||
 | 45         | Floppy/Finch | EXECUTE COMMAND STRING ERROR ||
 
-# Basic Layout
-Basic layout information here.
-
 # Schematic
 Meisaka has once again done some staggeringly good reverse engineering work on the FFC cards. We believe the schematic is 99% done with only minor things left to verify. The quality of the PNG created for display here is lacking, [so click this link here to view the full SVG file.](https://github.com/Meisaka/CenMiniCom/tree/main/FFC)
 
@@ -267,6 +264,3 @@ The FFC board contains 12 ROMs in total, 9 on the primary board, and 3 on the se
 | FFC | A4 | Microcode/Logic? | TBP28L22 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC(B)_A4) |
 | FFC | B3 | Microcode/Logic? | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC(B)_B3) |
 | FFC | J7 | Microcode/Logic? | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/FFC(B)_J7) |
-
-# Notable ICs
-Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
