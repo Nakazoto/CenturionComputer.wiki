@@ -16,7 +16,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .JOB | ?? | Sets up a job? |
 | .LOAD | Name | Loads app module into current working space |
 | .LOG | ?? | Log some info to a device (CRT, printer, etc.) |
-| .NEW | Name | Creates a new file |
+| .NEW | Name # ?? | Creates a new file |
 | .NOGUARD | # | Removes software protection allowing format/newdsk/etc. (# = platter) |
 | .NOLOG | ?? | Turns off log to CRT so unnecessary messages aren't seen |
 | .NOTIME | none | Disables printing timestamps after commands |
