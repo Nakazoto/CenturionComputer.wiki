@@ -31,7 +31,7 @@ The Status register is a four bit register used to inform the CPU of the current
 | 0 (lsb) | Data in Command/Data register waiting to be read by CPU. The FFC sets this bit when data is available in the Command/Data register to be read by the CPU and resets this bit once it has been read. Includes data provided by the FFC during DMA. The Centurion drive control code we have reverse engineered names this bit FOUT |
 | 1       | Data in Command/Data register waiting to be read by FFC. The FFC sets this bit on a write to the Command/Data register from the CPU to the FFC and resets it when a new byte to the Command/Data register can be written by the CPU. Includes data provided by the CPU during DMA. The Centurion drive control code we have reverse engineered names this bit FIN |
 | 2       | This bit is unused by the FFC and is always 0 |
-| 3 (msb) | The FFC card is busy processing an instruction. FIN and FOUT can and will change while the FFC is busy. The Centurion drive control code we have reverse engineered names this bit BUSY. We think that the CPU should not attempt to directly write data to the Command/Data register while this bit is active unless it is required for the completion of a previous command. |
+| 3 (msb) | The FFC card is busy processing an instruction. FIN and FOUT can and will change while the FFC is busy. The Centurion drive control code we have reverse engineered names this bit BUSY. We think that the CPU should not attempt to directly read or write data to the Command/Data register while this bit is active unless it is required for the completion of a previous command. |
 
 The Command/Data register is used to provide instruction to the microcontroller, and is also used as the bus interface during DMA operations. Several commands require additional bytes to be provided through the register. Any errors from the FFC operation are also returned in the Command/Data register. A value of zero (0) indicates that there was no error.
 
@@ -70,14 +70,15 @@ Floppy drive commands start with a unit select followed by a track select. RTZ i
 | 81            | 1                | Unit Select. Must be first in the command string |
 | 82            | 0                | RTZ. Must be second in the command string |
 | 83            | 1                | Track. Must be second in the command string. For double sided drives, tracks 4eh to 99h are used for side 2 |
-| 88            | 4                | Read Sector. The Sector data is provided through DMA to the CPU. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-track access |
-| 8e            | 4                | Verify Sector. The Sector is compared with data provided through DMA from the CPU. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-track access |
+| 88            | 4                | Read Sector. The Sector data is provided through DMA to the CPU. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-sector access |
+| 8e            | 4                | Verify Sector. The Sector is compared with data provided through DMA from the CPU. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-sector access |
 | 8f            | 4                | Format Track/First Sector. Must be third in command string. The sector is formatted with the data provided from the CPU via DMA. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Additional sectors are formatted with the 92 command byte |
+| 91            | 4                | Write Sector. The sector is formatted with the data provided from the CPU via DMA. Additional bytes are Sector number, key length (unknown meaning currently), sector size. Command byte and additional bytes are repeated for multi-sector access |
 | 92            | 4                | Format Sector. Can only follow an 8f command byte. The sector is formatted with the data provided from the CPU via DMA. Additional bytes are Sector number, key length (unknown meaning currently), sector size. |
 
 Complete list of command bytes for Floppy drive access still to be determined.
 
-#### FFC Drive Commands
+#### Finch Drive Commands
 
 tbd
 
@@ -151,11 +152,11 @@ The designation of Drive Status Register 2 is from the reverse engineering of th
 | 0 (lsb) | The selected drive is ready |
 | 1       | Drive Head Count bit 0 (lsb) |
 | 2       | Drive Head Count bit 1 |
-| 3       | Drive Head Count bit 2 (msb) |
-| 4       | Index signal active     |
-| 5       | Track/cylinder 0 active |
-| 6       | Write Fault active |
-| 7 (msb) | Write Protect active |
+| 3       | (Finch data signal) |
+| 4       | Write Protect active |
+| 5       | Write Fault active |
+| 6       | Track/cylinder 0 active |
+| 7 (msb) | Index signal active     |
 
 ### Drive Status Register 3
 
@@ -187,14 +188,14 @@ The designation of Drive Control Register 2 is from the reverse engineering of t
 
 | Bit | Meaning |
 | --- | ------- |
-| 0 (lsb) | Finch/Floppy Head Select bit 0 (lsb) |
-| 1       | Head Load (Floppy)/RTZ (Finch) |
-| 2       | Direction (Step direction) |
-| 3       | Step |
-| 4       | Floppy Write Data Enable (gate data from shift registers) |
-| 5       | Finch Head Select bit 1 |
-| 6       | Floppy low current (high track)/Finch Head Select bit 2 (msb) |
-| 7 (msb) | Finch/Floppy Write Enable |
+| 0 (lsb) | Step |
+| 1       | Direction (Step direction) |
+| 2       | Head Load (Floppy)/RTZ (Finch) |
+| 3       | Finch/Floppy Head Select bit 0 (lsb) |
+| 4       | Finch/Floppy Write Enable |
+| 5       | Floppy low current (high track)/Finch Head Select bit 2 (msb) |
+| 6       | Finch Head Select bit 1 |
+| 7 (msb) | Floppy Write Data Enable (gate data from shift registers) |
 
 ## FFC Error Codes
 
