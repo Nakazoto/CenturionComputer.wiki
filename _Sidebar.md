@@ -36,6 +36,7 @@
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
+* [ADDS Regent 100 Terminal](https://github.com/Nakazoto/CenturionComputer/wiki/ADDS-Regent-100-Terminal)
 * [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
 * [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
 * [CDC Falcon Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Falcon-Drive)
