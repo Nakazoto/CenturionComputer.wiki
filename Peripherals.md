@@ -8,7 +8,7 @@ The Centurion supported a number of different drives and peripherals. Click the 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Hawk%20Drive/Hawk1.jpg)
 
 ### [CDC Falcon Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Falcon-Drive)
-Picture of a CDC Falcon here.
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Falcon%20Drive/Falcon1.jpg)
 
 ### [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive)
 Picture of a CDC Phoenix here.
