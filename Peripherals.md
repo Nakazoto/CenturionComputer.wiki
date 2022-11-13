@@ -1,6 +1,9 @@
 # Peripherals
 The Centurion supported a number of different drives and peripherals. Click the links below to see more about each device.
 
+### [ADDS Regent 100 Data Terminal](https://github.com/Nakazoto/CenturionComputer/wiki/ADDS-Regent-100-Terminal)
+![](https://raw.githubusercontent.com/Nakazoto/CenturionComputer/main/Terminals/Photos/IMG_5799.JPG)
+
 ### [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Drives/Sykes/3220_Rack.jpg)
 
