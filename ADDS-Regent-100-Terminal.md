@@ -11,17 +11,15 @@ One problem that we ran into very early on is that this terminal does not have a
 # Main Board
 The next time the terminal is opened up, I will grab high resolution pictures of the main board.
 
+# Font
+The Regent 100 terminal showcased here and the later Regent 25 use an incredibly similar, if not identical font. Discord member Draco did some excellent work and managed to convert the font saved in the character ROM to a proper True Type Font usable one Windows. It works wonderfully well and is available for download at the link below.
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Terminals/font.png)
+[ Click here to download the terminal font.](https://github.com/Nakazoto/CenturionComputer/blob/main/Terminals/CenturionTerm81.ttf)
+
 # Advertisement
 This is an original advertisement for the ADDS Regent 100.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Terminals/Manuals/ADDS_Regent_100.jpg)
-
-# Font
-The Regent 100 terminal showcased here and the later Regent 25 use an incredibly similar, if not identical font. Discord member Draco did some excellent work and managed to convert the font saved in the character ROM to a proper True Type Font usable one Windows. It works wonderfully well and is available for download at the link below.
-
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Terminals/font.png)
-
-[ Click here to download the terminal font.](https://github.com/Nakazoto/CenturionComputer/blob/main/Terminals/CenturionTerm81.ttf)
 
 # Manual
 This is the manual for the ADDS Regent 200, which is largely the same as the Regent 100, only it features a few additional features, like an auxiliary port on the back.
