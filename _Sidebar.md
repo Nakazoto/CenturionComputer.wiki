@@ -13,6 +13,7 @@
 * [MEM Board](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board)
     * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
 * [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
+    * [Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Reconstructions)
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
