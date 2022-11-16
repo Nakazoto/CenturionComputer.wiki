@@ -219,8 +219,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 53 | 0101 0011 | ORI | Word Register, Word Register | | OR word of two explicit registers (left OR right stored in right). Using an odd register for either operand will operate on memory. |
 | 54 | 0101 0100 | ORE | Word Register, Word Register | | XOR word of two explicit registers (left XOR right stored in right). Using an odd register for either operand will operate on memory. |
 | 55 | 0101 0101 | XFR | Word Register, Word Register | | Copy word of one explicit register into other explicit register (left into right). Using an odd register for either operand will operate on memory. |
-| 56 | 0101 0110 | ?? | | | Set high bit in internal status register |
-| 57 | 0101 0111 | ?? | | | Clear high bit in internal status register |
+| 56 | 0101 0110 | ?? | | | Set high bit in internal status register. (possibly trap on buffer overflow on string instructions) |
+| 57 | 0101 0111 | ?? | | | Clear high bit in internal status register. (possibly trap on buffer overflow on string instructions) |
 | 58 | 0101 1000 | AABW | | | Add word of implicit AW and BW (AW plus BW stored in BW) |
 | 59 | 0101 1001 | SABW | | | Subtract word of implicit AW and BW (AW minus BW stored in BW) |
 | 5A | 0101 1010 | NABW | | | AND word of implicit AW and BW (AW AND BW stored in BW) |
@@ -254,8 +254,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
 | 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
 | 76 | 0111 0110 | ?? | | | Enable Parity Checking |
-| 77 | 0111 0111 | MUL | Word Register, Word Register | | Multiply Using an odd register for either operand will operate on memory.|
-| 78 | 0111 1000 | DIV | Word Register, Word Register | | Divide Using an odd register for either operand will operate on memory.|
+| 77 | 0111 0111 | MUL | Word Register, Word Register | | Multiply Using an odd register for either operand will operate on memory. 32 bit result is stored in adjacent registers. |
+| 78 | 0111 1000 | DIV | Word Register, Word Register | | Divide Using an odd register for either operand will operate on memory. Link flag is set for zero remainder. Result stored as remainder, quotient in adjacent 16 bit registers. |
 | 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
 | 7A | 0111 1010 | JSR | [Indirect] | [Indirect] | Jump to subroutine at indirect address |
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
@@ -287,7 +287,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 93 | 1001 0011 | LDAW | PC+N | | Load direct Program Counter offset by N address into full word of AW register |
 | 94 | 1001 0100 | LDAW | [PC+N] | | Load indirect Program Counter offset by N address into full word of AW register |
 | 95 | 1001 0101 | LDAW | Word Register, Mod. | Offset | Load indexed register into full word of AW register |
-| 96 | 1001 0110 | ?? | | | Turn off CPU Line 4 |
+| 96 | 1001 0110 | ?? | | | Set even parity? |
 | 97 | 1001 0111 | ?? | | | Illegal? |
 | 98 | 1001 1000 | LAWA | | | Load word from memory address stored in implicit AW into AW register |
 | 99 | 1001 1001 | LAWB | | | Load word from memory address stored in implicit BW into AW register |
@@ -304,7 +304,7 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | A3 | 1010 0011 | STAL | PC+N | | Store byte of AL register into direct Program Counter offset by N address |
 | A4 | 1010 0100 | STAL | [PC+N] | | Store byte of AL register into indirect Program Counter offset by N address |
 | A5 | 1010 0101 | STAL | Word Register, Mod. | Offset | Store byte of AL register into indexed register |
-| A6 | 1010 0110 | ?? | | | Turn on CPU line 4 |
+| A6 | 1010 0110 | ?? | | | Set odd parity? |
 | A7 | 1010 0111 | ?? | | | Illegal? |
 | A8 | 1010 1000 | SALA | | | Store byte from implicit AW register to memory address stored in AW |
 | A9 | 1010 1001 | SALB | | | Store byte from implicit AW register to memory address stored in BW |
@@ -425,7 +425,16 @@ If either of the register nibbles are odd for a 5x instruction, then extended ad
 * Left Register even, Right Register odd - dest <- src op (direct)
 * Left Register odd, Right Register odd - dest <- src(index) op dest
 
-Note that 55 will ignore the non-memory operand.
+Note that subtraction, division and XFR vary from the register to register variants. Examples are given in the table below.
+
+| Opcode | Operation | High nibble (src) | Low nibble (dest) | Meaning |
+| ------ | --------- | ----------------- | ----------------- | ------- |
+| 51     | SUB       | Even              | Odd               | dest <- direct - src |
+| 51     | SUB       | Odd               | Odd               | dest <- src(index) - dest |
+| 55     | XFR       | Odd               | Even              | dest <- #literal |
+| 78     | DIV       | Even              | Odd               | dest <- src / direct |
+| 78     | DIV       | Odd               | Odd               | dest <- dest / src |
+
 
 ## 2e Instructions
 
