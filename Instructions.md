@@ -254,8 +254,8 @@ Note: Despite saying "completeness" in the previous sentence, this list is very 
 | 74 | 0111 0100 | JMP | [PC+N] | | Jump to indirect Program Counter offset by N address |
 | 75 | 0111 0101 | JMP | Word Register, Mod. | Offset | Jump to indexed mode register |
 | 76 | 0111 0110 | ?? | | | Enable Parity Checking |
-| 77 | 0111 0111 | MUL | Word Register, Word Register | | Multiply Using an odd register for either operand will operate on memory. 32 bit result is stored in adjacent registers. |
-| 78 | 0111 1000 | DIV | Word Register, Word Register | | Divide Using an odd register for either operand will operate on memory. Link flag is set for zero remainder. Result stored as remainder, quotient in adjacent 16 bit registers. |
+| 77 | 0111 0111 | MULU | Word Register, Word Register | | Unsigned multiply Using an odd register for either operand will operate on memory. 32 bit result is stored in adjacent registers. |
+| 78 | 0111 1000 | DIVU | Word Register, Word Register | | Unsigned divide Using an odd register for either operand will operate on memory. Link flag is set for zero remainder. Result stored as remainder, quotient in adjacent 16 bit registers. |
 | 79 | 0111 1001 | JSR | Direct  | Direct  | Jump to subroutine at direct address (Careful with JSR, check S register) |
 | 7A | 0111 1010 | JSR | [Indirect] | [Indirect] | Jump to subroutine at indirect address |
 | 7B | 0111 1011 | JSR | PC+N | | Jump to subroutine at Program Counter offset by N address |
@@ -465,8 +465,6 @@ For mode 2, the microcode indicates whether the register will be in the high nib
 | 3    | RPF1 | Low 3 bits: page table map. High 5 bits: Page table index | Address | Read Page File 1 entry to Operand 2 address. Set top bit from MSR |
 | 4    | WPFH | Low 3 bits: page table map. High 5 bits: Page table index | Address | Write Page File High. Writes `32-index` entries from Operand 2 address|
 | 5    | RPFH | Low 3 bits: page table map. High 5 bits: Page table index | Address | Read Page File High.  Reads `32-index` entries to Operand 2 address. Set top bit from MSR |
-| 6    | System call? | | Possibly just illegal |
-| 7    | System call? | | Possibly just illegal |
 
 ## 2f Instructions
 
@@ -493,20 +491,14 @@ These instructions are big number operations. The instruction form is `46 llllkk
 |----------|---------|-------------|
 | 0        | ADDBIG  | Adds two big numbers. Dest = Src + Dest |
 | 1        | SUBBIG  | Subtracts two big numbers. Dest = Src - Dest |
-| 2        | CMPBIG? | WIP, Set flags based on subtraction? |
-| 3        | ?? ||
-| 4        |||
-| 5        | MULBIG | Multiplies two big numbers. |
-| 6        |||
-| 7        | DIVBIG | Divides two big numbers. |
-| 8        |||
-| 9        | BASECOV? | WIP, helps converts from bignum to a base 10 or base 16 ascii string |
-| a        |||
-| b        |||
-| c        |||
-| d        |||
-| e        |||
-| f        |||
+| 2        | CMPBIG  | Set flags based on subtraction |
+| 3        | XFRBIG  | Assigns a big number |
+| 4        | NEGBIG  | Negates a big number |
+| 5        | MULBIG | Multiplies two big numbers (signed). Zero results where one operand is negative are unreliable |
+| 6        | DIVBIG  | Divides two big numbers (signed). Remainder is not stored|
+| 7        | DIVBIGR | Divides two big numbers (signed). Remainder is written to address pointed to by AW Link flag is set for zero remainder |
+| 8        | IBASECONV | Binary Coded Base string to Big number. Base can be from 2 to 17 |
+| 9        | OBASECONV | Big number to a Binary Coded Base string. Base can be from 2 to 17. Operand 1 is destination, Operand 2 is source. Base is length field of Operand 1. Operand 1 length is provided in AL. AW holds address of result following operation |
 
 ## 47 and 67 Instructions
 
