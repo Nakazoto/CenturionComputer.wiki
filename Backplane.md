@@ -10,7 +10,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 # Schematic
 This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/Schematics/BPN_Schema.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/Schematics/BPN_Schema_v2.png)
 
 It is important to note that the layout for the first slot is different than the rest. The first slot is reserved for the CPU6, the remaining slots are identical and the order of cards should not matter. However, there is a daisy chain interrupt pin that requires an unbroken string of cards to work appropriately (the pin is connected through the card and not through the backplane). 
 
@@ -19,7 +19,7 @@ Additionally, a NE567 is used to create a phase shifted sine wave based on the m
 # Connector Pinout
 This is the connector pinout for the non-CPU6 slots.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CardEdgeConnectorPinout.png)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CardEdgeConnectorPinout_v2.png)
 
 # ROM Backups
 The only ROM on the backplane is the TBP18S42 (or 6349) mask ROM that contains the bootstrap code for CPU5 and CPU6 systems.
