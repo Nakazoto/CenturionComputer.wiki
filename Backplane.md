@@ -17,7 +17,7 @@ It is important to note that the layout for the first slot is different than the
 Additionally, a NE567 is used to create a phase shifted sine wave based on the mains frequency for an internal clock.
 
 # Connector Pinout
-This is the connector pinout for the non-CPU6 slots.
+This is the connector pinout as best as we currently understand it.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CardEdgeConnectorPinout_v2.png)
 
