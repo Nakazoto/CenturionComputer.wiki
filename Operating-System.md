@@ -32,6 +32,10 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .USE | Name FOR Arg | Direct or redirect an input or output |
 | .VSPEC | ?? | Volume Specification |
 
+If a job file has already been created and saved as an ASCII file, that job file can be executed by typing the name of the file followed by "ON #", where the # is the disk the file is stored on. For example, if there is a job file called "ORDERF" located on the removable platter (disk 0) and the OS is installed on the fixed platter (disk 1), you would execute that job by typing the following:
+
+`ORDERF ON 0`
+
 # Screenshots
 This is the initial boot screen where you input the date and time and it finishes loading fully into the OS.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/BootedScreen.jpg)
