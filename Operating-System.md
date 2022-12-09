@@ -36,6 +36,10 @@ If a job file has already been created and saved as an ASCII file, that job file
 
 `ORDERF ON 0`
 
+If a job file is located within a folder you can execute that job file by typing the folder name followed by a period then the name of the job file. For example, KOMPOZ is the Centurion built text editor and it is stored in the "S" folder, and if that folder is stored on the fixed platter (disk 1), typing the following will execute that program:
+
+`S.KOIMPOZ ON 1`
+
 # Screenshots
 This is the initial boot screen where you input the date and time and it finishes loading fully into the OS.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Operating%20System/BootedScreen.jpg)
