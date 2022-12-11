@@ -36,3 +36,16 @@ Once at the KOMPOZ main prompt, all actions are enacted through shortcut keys. U
 | X | Save? | Swaps in and out files, reads+writes (remaining buffer?) |
 | Y | Illegal parameter | No action/not supported? |
 | Z | ??? | Seems to copy some? of input buffer to the output buffer (different from W though) |
+
+# S.TXT
+TXT is very similar in usage to KOMPOZ, however, you must create a new file before entering the program. This can be done using the [JCL command](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) ".NEW". Here is an example for creating a file called "USAGI" in the folder called "O" on the fixed platter disk #1 with the file type of ASCII and (I believe) a size of 1 track:
+
+`.NEW O.USAGI ON 1 'A' 1T`
+
+After the new file has been created, S.TXT can be started. However, the file and disk that the file is stored on must be specified.
+
+`S.TXT USAGI 1`
+
+After TXT has started, it will ask for the current folder where the file is stored, at this prompt type we will type "O" as that is where our file is stored. This will get us to main prompt of TXT (screenshots taken using [Meisaka's brilliant emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Meisaka's-Web-Based-Emulator)).
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Kompoz/TXT.jpg)
