@@ -13,11 +13,11 @@ Once at the KOMPOZ main prompt, all actions are enacted through shortcut keys. U
 | A | Illegal parameter | No action/not supported? |
 | B | Illegal parameter | No action/not supported? |
 | C | ??? | One parameter, looks through file for a line and moves to it in some way |
-| D | Illegal parameter | One parameter, scans for it in the current line or "equality not found" |
+| D | ??? | One parameter, scans for it in the current line or "equality not found" |
 | E | End of File | Writes to IO file? Can be used to delete contents in the file |
 | F | Find | Find Y/N prompt, Y takes parameter |
 | G | Illegal parameter | No action/not supported? |
-| H | ??? | One optional parameter (a stop word). "TAB=/" number parameter (>=0 ?) (amount of indent). "TAB CHARACTER=/" 1 optional char (newline for none). Switches to edit mode. If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode, if TAB CHARACTER is pressed while in edit mode, writes TAB number of spaces instead. Ctrl-J to exit edit mode and return to command mode. |
+| H | Illegal parameter | No action/not supported? |
 | I | ??? | One parameter, string that must be in the current line (else ends), 1 parameter to replace with? Also seems to write the entire file to the output buffer! |
 | J | Sys Number? | One parameter: "SYS number", number must be > 1 and be bound from JCL before run |
 | K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
@@ -49,3 +49,34 @@ After the new file has been created, S.TXT can be started. However, the file and
 After TXT has started, it will ask for the current folder where the file is stored, at this prompt type we will type "O" as that is where our file is stored. This will get us to main prompt of TXT (screenshots taken using [Meisaka's brilliant emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Meisaka's-Web-Based-Emulator)).
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Kompoz/TXT.jpg)
+
+Once at the TXT main prompt, all actions are enacted through shortcut keys. Unfortunately, we do not have any documentation for either KOMPOZ or TXT, so these have been figured out through trial and error.
+
+| Key | Action | Notes |
+| ------------- | ------------- | ------------- |
+| A | Illegal parameter | No action/not supported? |
+| B | Illegal parameter | No action/not supported? |
+| C | ??? | One parameter, looks through file for a line and moves to it in some way |
+| D | ??? | One parameter, unsure of what it does |
+| E | End of File | Writes to IO file? Can be used to delete contents in the file |
+| F | Find | Find Y/N prompt, Y takes parameter |
+| G | Illegal parameter | No action/not supported? |
+| H | ??? | One optional parameter (a stop word). "TAB=/" number parameter (>=0 ?) (amount of indent). "TAB CHARACTER=/" 1 optional char (newline for none). Switches to edit mode. If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode, if TAB CHARACTER is pressed while in edit mode, writes TAB number of spaces instead. Ctrl-J to exit edit mode and return to command mode. |
+| I | ??? | One parameter, string that must be in the current line (else ends), 1 parameter to replace with? Also seems to write the entire file to the output buffer! |
+| J | Sys Number? | One parameter: "SYS number", number must be > 1 and be bound from JCL before run |
+| K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
+| L | Illegal parameter | No action/not supported? |
+| M | Illegal parameter | No action/not supported? |
+| N | ??? | Prints lines of file and moves forward by a line in some way (until input EOF) |
+| O | Output | Asks the following: "Continuous forms?" (Answer Y or N), "Inserts?" (Answer Y or N), "Enter copies" (Answer with a number), "Enter starting page" (Answer with a number), "Console display?"  (Answer Y or N), "Wait?"  (Answer Y or N), "Align forms, type CR"  (Answer Y or N). It then prints out the currently opened file and scrolls past. This might be for printing on an external printer? |
+| P | Print current line? | One parameter, show file up to entered string and move insert point |
+| Q | Quit KOMPOZ | Does what it says on the tin |
+| R | Nothing? | Does nothing? |
+| S | Substitute | Gives a second prompt to enter word, gives a third prompt to enter word, somehow you can finish the substitution setup, then asks "Wait?" (Answer Y or N). Then says "Substitutions = 0" (or number of substitutions). Still unsure of actual operation. |
+| T | Top | Rewind and re-read file, any changes are discarded) |
+| U | File Number | Prints the file numbers: i.e "IN=SYS000, OUT=SYS001" |
+| V | Illegal parameter | No action/not supported? |
+| W | ??? | Copies some of the input buffer to the output buffer? |
+| X | Save? | Swaps in and out files, reads+writes (remaining buffer?) |
+| Y | Illegal parameter | No action/not supported? |
+| Z | ??? | Seems to copy some? of input buffer to the output buffer (different from W though) |
