@@ -6,8 +6,8 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 
 | JCL Command | Arguments | Usage |
 | ------------- | ------------- | ------------- |
-| .DEL | (Folder.)File # | Delete a file (# = platter) |
-| .DIR | (.Folder) # | Shows a directory listing (# = platter) |
+| .DEL | (Folder.)File on # | Delete a file (# = platter) |
+| .DIR | (.Folder) on # | Shows a directory listing (# = platter) |
 | .END | (none) | Ends currently running program |
 | .ENTER | # | Gets input from user and stores in variable #? |
 | .FORMAT | # | Formats the drive platter/disk at # |
@@ -16,7 +16,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .JOB | ?? | Sets up a job? |
 | .LOAD | Name | Loads app module into current working space |
 | .LOG | ?? | Log some info to a device (CRT, printer, etc.) |
-| .NEW | Lib.Name on # 'Typ' 1T | Creates a new file. Specify library, name, disk #, type (A=ASCII) and size? |
+| .NEW | (Folder.)File on # 'Typ' 1T | Creates a new file. Specify library, name, disk #, type (A=ASCII) and size? |
 | .NOGUARD | # | Removes software protection allowing format/newdsk/etc. (# = platter) |
 | .NOLOG | ?? | Turns off log to CRT so unnecessary messages aren't seen |
 | .NOTIME | none | Disables printing timestamps after commands |
