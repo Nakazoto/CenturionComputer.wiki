@@ -22,14 +22,14 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .NOTIME | none | Disables printing timestamps after commands |
 | .PRI | ### | Sets current terminal priority (1 to 127) |
 | .REORG | ?? | Like FDISK and COPY *.*? Similar to windows Disk reorg |
-| .RUN | Name | Runs an executable |
+| .RUN | (Folder.)Name | Runs an executable |
 | .SETA | CC=#, DD=# | Sets JCL variables, "DD=" working drive, "CC=" ?? |
 | .SETC | CC=? | Set's JCL variables |
-| .SKIP | ?? | Skip next instruction, skip number of lines, skip to a label, etc. |
+| .SKIP | To Location | Skip next instruction, skip number of lines, skip to a label, etc. |
 | .SKIPR | To # if # arg #  | Jump to argument 1 if argument 2? |
 | .STA | none | Shows the computer status |
 | .TIME | none | Shows the current time / Enables printing timestamps after commands |
-| .USE | Name FOR Arg | Direct or redirect an input or output |
+| .USE | (Folder.)File on # Sys0 Shar | Direct or redirect an input or output |
 | .VSPEC | ?? | Volume Specification |
 
 If a job file has already been created and saved as an ASCII file, that job file can be executed by typing the name of the file followed by "ON #", where the # is the disk the file is stored on. For example, if there is a job file called "ORDERF" located on the removable platter (disk 0) and the OS is installed on the fixed platter (disk 1), you would execute that job by typing the following:
