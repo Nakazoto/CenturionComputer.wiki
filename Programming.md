@@ -28,18 +28,6 @@ The following is an example CPL program that prints "Hellorld!" on the screen.
 
 `END`
 
-* TITLE "HELLORLD! IN CPL ON A CENTURION"
-* SYSTEM ZHELLORLD (MAIN,EXP=D)
-* FILE CRT:SYSIPT,CLASS=0,SEQ
-* DEFINE M00:'HELLORLD!'
-* FORMAT F00:C132
-* ENTRYPOINT CRT
-* ENTRY
-* OPEN IO CRT
-* WRITE (CRT,F00)M00
-* STOP 0
-* END
-
 To actually compile this program, it must first be typed up in an ASCII file. Follow the steps below to create hte ASCII file, edit it, and then compile and execute the program.
 
 1. .NEW ZHELLO ON 1 'A' 1T
