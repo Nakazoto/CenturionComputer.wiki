@@ -6,7 +6,7 @@ CPL, or Centurion Programming Language, is the preferred method of programming o
 
 The following is an example CPL program that prints "Hellorld!" on the screen.
 
-`TITLE "HELLORLD! IN CPL ON A CENTURION"`
+`TITLE 'HELLORLD! IN CPL ON A CENTURION'`
 
 `SYSTEM ZHELLORLD (MAIN,EXP=D)`
 
