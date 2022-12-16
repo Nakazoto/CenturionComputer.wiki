@@ -23,7 +23,7 @@ Once at the KOMPOZ main prompt, all actions are enacted through shortcut keys. U
 | K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
 | L | Illegal parameter | No action/not supported? |
 | M | Illegal parameter | No action/not supported? |
-| N | ??? | Prints lines of file and moves forward by a line in some way (until input EOF) |
+| N | Next Line | Prints current line of file and moves forward to next line |
 | O | Output | Asks the following: "Continuous forms?" (Answer Y or N), "Inserts?" (Answer Y or N), "Enter copies" (Answer with a number), "Enter starting page" (Answer with a number), "Console display?"  (Answer Y or N), "Wait?"  (Answer Y or N), "Align forms, type CR"  (Answer Y or N). It then prints out the currently opened file and scrolls past. This might be for printing on an external printer? |
 | P | Print current line? | One parameter, show file up to entered string and move insert point |
 | Q | Quit KOMPOZ | Does what it says on the tin |
