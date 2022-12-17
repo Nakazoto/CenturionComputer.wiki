@@ -7,7 +7,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | JCL Command | Arguments | Usage |
 | ------------- | ------------- | ------------- |
 | .DEL | (Folder.)File on # | Delete a file (# = platter) |
-| .DIR | (.Folder) on # | Shows a directory listing (# = platter) |
+| .DIR | (Folder.) on # | Shows a directory listing (# = platter) |
 | .END | (none) | Ends currently running program |
 | .ENTER | # | Gets input from user and stores in variable #? |
 | .FORMAT | # | Formats the drive platter/disk at # |
