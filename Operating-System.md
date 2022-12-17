@@ -4,7 +4,7 @@ Unfortunately, it has been requested of me by the current IP holder to not freel
 # JCL
 Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. We haven't actually found a list of acceptable JCL commands, everything shown below has been pieced together by looking at how the OS actually works, and as such may be woefully incomplete or flat out incorrect.
 
-| JCL Command | Arguments | Usage | Example |
+| JCL Command | Arguments | Usage |     Example     |
 | ------------- | ------------- | ------------- | ------------- |
 | .DEL | (Folder.)File on # | Delete a file (# = platter) | .DEL S.KOMPOZ ON 1 |
 | .DIR | (Folder.) on # | Shows a directory listing (# = platter) | .DIR S. ON 1 |
