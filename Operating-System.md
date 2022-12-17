@@ -23,7 +23,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .PRI | ### | Sets current terminal priority (1 to 127) |
 | .REORG | ?? | Like FDISK and COPY *.*? Similar to windows Disk reorg |
 | .RUN | (Folder.)Name | Runs an executable |
-| .SETA | #=value | Sets JCL variables, # can be a number, or known value like DD (working drive) or CC (???) |
+| .SETA | #=value | Sets JCL variables up to 10 characters long. Use number for variables, letters are for known items. DD=Working Drive, CC=??. Also, parses mathematical statements. |
 | .SETC | CC=? | Set's JCL variables |
 | .SKIP | To Location | Skip next instruction, skip number of lines, skip to a label, etc. |
 | .SKIPR | To # if # arg #  | Jump to argument 1 if argument 2? |
