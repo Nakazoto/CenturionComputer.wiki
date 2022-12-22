@@ -32,7 +32,7 @@ This schematic was reverse engineered by tracing out each individual line on the
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Front%20Panel/Schematics/FrontPanelSchema.png)
 
-Note: The CL2 and CL3 LEDs are swapped from the wiring on the front panel, which gives incorrect indication of the interrupt level. We believe this may have been fixed by swapping the traces on the backplane on newer revisions. The counterfeit backplane which is a newer revision we think has these lines swapped to give a correct indication.
+Note: The CL2 and CL3 LEDs are swapped from the wiring on the front panel, which gives incorrect indication of the interrupt level. We believe this may have been fixed by swapping the traces on the [[backplane]] on newer revisions. The counterfeit backplane which is a newer revision we think has these lines swapped to give a correct indication.
 
 # Notable ICs
 Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
