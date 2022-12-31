@@ -8,6 +8,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 
 | JCL Command | Arguments | Usage |
 | ------------- | ------------- | ------------- |
+| .CLR | .CLR #0, VOL=#1 | Clears argument 0, renames with 1? I used this to rename a platter (.CLR 0, VOL=USAGI) |
 | .DEL | (Folder.)File on # | Delete a file (# = platter) |
 | .DIR | (Folder.) on # | Shows a directory listing (# = platter) |
 | .END | (none) | Ends currently running program | 
