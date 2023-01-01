@@ -13,17 +13,18 @@ Once at the KOMPOZ main prompt, all actions are enacted through shortcut keys. U
 | A | Illegal parameter | No action/not supported? |
 | B | Illegal parameter | No action/not supported? |
 | C | ??? | One parameter, looks through file for a line and moves to it in some way |
-| D | ??? | One parameter, scans for it in the current line or "equality not found" |
+| D | Delete/Replace Text | One/Two parameter(s), deletes the parameter text from the current line or "equality not found". Pressing ENTER deletes entire line. Second prompt replaces deleted text with the entered text. |
 | E | End of File | Writes to IO file? Can be used to delete contents in the file |
 | F | Find | Find Y/N prompt, Y takes parameter |
 | G | Illegal parameter | No action/not supported? |
 | H | Illegal parameter | No action/not supported? |
-| I | ??? | One parameter, string that must be in the current line (else ends), 1 parameter to replace with? Also seems to write the entire file to the output buffer! |
+| I | Insert Text | Two parameters, first prompt string defines where insert starts in the current line. Pressing ENTER starts inserting at end of line. 
+ Second prompt is the text to be inserted.  |
 | J | Sys Number? | One parameter: "SYS number", number must be > 1 and be bound from JCL before run |
 | K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
 | L | Illegal parameter | No action/not supported? |
 | M | Illegal parameter | No action/not supported? |
-| N | Next Line | Prints current line of file and moves forward to next line |
+| N | Next Line | Writes current line to output and reads next line for input to become the current line. |
 | O | Output | Asks the following: "Continuous forms?" (Answer Y or N), "Inserts?" (Answer Y or N), "Enter copies" (Answer with a number), "Enter starting page" (Answer with a number), "Console display?"  (Answer Y or N), "Wait?"  (Answer Y or N), "Align forms, type CR"  (Answer Y or N). It then prints out the currently opened file and scrolls past. This might be for printing on an external printer? |
 | P | Print current line? | One parameter, show file up to entered string and move insert point |
 | Q | Quit KOMPOZ | Does what it says on the tin |
@@ -57,17 +58,18 @@ Once at the TXT main prompt, all actions are enacted through shortcut keys. Unfo
 | A | Illegal parameter | No action/not supported? |
 | B | Illegal parameter | No action/not supported? |
 | C | ??? | One parameter, looks through file for a line and moves to it in some way |
-| D | ??? | One parameter, unsure of what it does |
+| D | Delete/Replace Text | One/Two parameter(s), deletes the parameter text from the current line or "equality not found". Pressing ENTER deletes entire line. Second prompt replaces deleted text with the entered text. |
 | E | End of File | Writes to IO file? Can be used to delete contents in the file |
 | F | Find | Find Y/N prompt, Y takes parameter |
 | G | Illegal parameter | No action/not supported? |
 | H | ??? | One optional parameter (a stop word). "TAB=/" number parameter (>=0 ?) (amount of indent). "TAB CHARACTER=/" 1 optional char (newline for none). Switches to edit mode. If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode, if TAB CHARACTER is pressed while in edit mode, writes TAB number of spaces instead. Ctrl-J to exit edit mode and return to command mode. |
-| I | ??? | One parameter, string that must be in the current line (else ends), 1 parameter to replace with? Also seems to write the entire file to the output buffer! |
+| I | Insert Text | Two parameters, first prompt string defines where insert starts in the current line. Pressing ENTER starts inserting at end of line. 
+ Second prompt is the text to be inserted.  |
 | J | Sys Number? | One parameter: "SYS number", number must be > 1 and be bound from JCL before run |
 | K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
 | L | Illegal parameter | No action/not supported? |
 | M | Illegal parameter | No action/not supported? |
-| N | ??? | Prints lines of file and moves forward by a line in some way (until input EOF) |
+| N | Next Line | Writes current line to output and reads next line for input to become the current line. |
 | O | Output | Asks the following: "Continuous forms?" (Answer Y or N), "Inserts?" (Answer Y or N), "Enter copies" (Answer with a number), "Enter starting page" (Answer with a number), "Console display?"  (Answer Y or N), "Wait?"  (Answer Y or N), "Align forms, type CR"  (Answer Y or N). It then prints out the currently opened file and scrolls past. This might be for printing on an external printer? |
 | P | Print current line? | One parameter, show file up to entered string and move insert point |
 | Q | Quit KOMPOZ | Does what it says on the tin |
