@@ -18,8 +18,7 @@ Once at the KOMPOZ main prompt, all actions are enacted through shortcut keys. U
 | F | Find | Find Y/N prompt, Y takes parameter |
 | G | Illegal parameter | No action/not supported? |
 | H | Illegal parameter | No action/not supported? |
-| I | Insert Text | Two parameters, first prompt string defines where insert starts in the current line. Pressing ENTER starts inserting at end of line. 
- Second prompt is the text to be inserted.  |
+| I | Insert Text | Two parameters, first prompt string defines where insert starts in the current line. Pressing ENTER starts inserting at end of line. Second prompt is the text to be inserted. |
 | J | Sys Number? | One parameter: "SYS number", number must be > 1 and be bound from JCL before run |
 | K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
 | L | Illegal parameter | No action/not supported? |
@@ -63,8 +62,7 @@ Once at the TXT main prompt, all actions are enacted through shortcut keys. Unfo
 | F | Find | Find Y/N prompt, Y takes parameter |
 | G | Illegal parameter | No action/not supported? |
 | H | ??? | One optional parameter (a stop word). "TAB=/" number parameter (>=0 ?) (amount of indent). "TAB CHARACTER=/" 1 optional char (newline for none). Switches to edit mode. If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode, if TAB CHARACTER is pressed while in edit mode, writes TAB number of spaces instead. Ctrl-J to exit edit mode and return to command mode. |
-| I | Insert Text | Two parameters, first prompt string defines where insert starts in the current line. Pressing ENTER starts inserting at end of line. 
- Second prompt is the text to be inserted.  |
+| I | Insert Text | Two parameters, first prompt string defines where insert starts in the current line. Pressing ENTER starts inserting at end of line. Second prompt is the text to be inserted.  |
 | J | Sys Number? | One parameter: "SYS number", number must be > 1 and be bound from JCL before run |
 | K | New Text/Pre-insert? | One optional parameter (a stop word). Switches to edit?/pre-insert mode (lines are entered into the buffer before the current line). If STOP WORD was specified and typed in edit mode, it is written to the buffer and returns to command mode. Ctrl-J to exit edit mode and return to command mode. |
 | L | Illegal parameter | No action/not supported? |
