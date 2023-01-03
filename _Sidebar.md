@@ -29,13 +29,16 @@
 * [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
-* [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
-* [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
-* [Programming](https://github.com/Nakazoto/CenturionComputer/wiki/Programming)
-* [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
-* [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [Warrex Initial Program Loader (WIPL)](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL)
 * [LOAD (Second stage loader, and OS bootstrap)](https://github.com/Nakazoto/CenturionComputer/wiki/LOAD)
+* [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
+* [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
+    * [CPL (Centurion Programming Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
+    * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)
+* [New Software]()
+    * [CED (Centurion EDitor)]()
+    * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
+* [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
