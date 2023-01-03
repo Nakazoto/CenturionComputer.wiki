@@ -17,6 +17,6 @@ More information about the computer and the company who built it is available be
 
 * [Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company) - History
 * [Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware) - Schematics, CPU architecture
-* [Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)
+* [Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software) - Operating system, programming
 * [Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals) - Drives, printers, terminals
 * [Emulators](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations) - Several open source emulators exist
