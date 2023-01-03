@@ -94,3 +94,13 @@ After compiling and running the above program, this is the result:
 | ADRLST | ADLST (address, address, ...) | |
 | BUFFER | BUFFER label (n) [, label (n), label (n), ...] |
 | CALL | CALL subroutine [(name, name, ...)] |
+| CLOSE | CLOSE file [,file, file, ...] | |
+| COPY | COPY label [SYSn] | |
+| CPL | CPL | |
+| CURB | CURB (file, number) | |
+| CURP | CURP (file, column, line) | |
+| CURS | CURS (file, number, string) | |
+| CURSOR | CURSOR (file, line, column) | |
+| DECODE |DECODE (string, format) variable, variable, ... | |
+| | | |
+| | | |
