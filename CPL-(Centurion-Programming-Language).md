@@ -86,3 +86,11 @@ END
 ```
 After compiling and running the above program, this is the result:
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/PE01_ans.jpg)
+
+# CPL Command Quick Reference List
+| Command | Usage | Notes |
+| ----------- | ----------- | ----------- | 
+| ABS | ABS (arg) | Absolute Value |
+| ADRLST | ADLST (address, address, ...) | |
+| BUFFER | BUFFER label (n) [, label (n), label (n), ...] |
+| CALL | CALL subroutine [(name, name, ...)] |
