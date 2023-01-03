@@ -84,3 +84,5 @@ CLOSE CRT    ; Closes that CRT file
 STOP 0    ; Return control to OS with completion code 0
 END
 ```
+After compiling and running the above program, this is the result:
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/PE01_ans.jpg)
