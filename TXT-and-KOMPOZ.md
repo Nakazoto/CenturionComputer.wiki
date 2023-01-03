@@ -41,21 +41,20 @@ Once at the KOMPOZ main prompt, all actions are enacted through shortcut keys. U
 If starting with a blank file, simply press `K`, then `NEWLINE` to get into insert / edit mode, and start typing your code. If your code has been typed in, but there is an error or an edit needs to be made, the process is a bit more involved.
 
 At the main prompt:
-1. Press 'T' to get to the top of the file
-2. Press 'P' and type in the line before the place you want to start editing
+1. Press `T` to get to the top of the file
+2. Press `P` and type in the line before the place you want to start editing
    * This will print all lines up to that point (effectively reading from Tape A and Writing to Tape B)
-3. Press 'K' and follow with 'NEWLINE' to get into insert mode
+3. Press `K` and follow with `NEWLINE` to get into insert mode
    * Type all new code to be inserted
-4. Press 'CTRL+J' or 'LINEFEED' to exit back to main prompt
-5. Press 'F' to find the first line of code after the existing code you want to remove
+4. Press `CTRL+J` or `LINE FEED` to exit back to main prompt
+5. Press `F` to find the first line of code after the existing code you want to remove
    * This will skip ahead to that line without printing any lines from Tape A, effectively deleting them
-6. Press 'P' and type in the second to last line of your code
+6. Press `P` and type in the second to last line of your code
    * The last line is often "END" which is too generic, and print will not print all the remaining code
-7. Press 'N' to go to the next line until you reach the end of the file
-8. Press 'X' to copy save the program
+7. Press `N` to go to the next line until you reach the end of the file
+8. Press `X` to save the program
    * This effectively copies Tape B back over to Tape A and rewinds both tapes
-9. Pres 'Q' to exit KOMPOZ
-
+9. Pres `Q` to exit KOMPOZ
 
 # S.TXT
 TXT is very similar in usage to KOMPOZ, however, you must create a new file before entering the program. This can be done using the [JCL command](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) ".NEW". Here is an example for creating a file called "USAGI" in the folder called "O" on the fixed platter disk #1 with the file type of ASCII and (I believe) a size of 1 track:
