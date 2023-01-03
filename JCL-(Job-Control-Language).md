@@ -41,8 +41,8 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 **T**
 > Drive number of ? Used in many scripts to determine which drive to put temporary files on.
 
-**U**
-> UPSI User-Programmable Switch Indicator. This variable can be accessed by CPL programs, both read and write. It allows a single argument to be passed to and from the executable. It is also possible to access the numeric variables from CPL. To read the value in JCL, use #U. To assign it, use .SETA UPSI=.
+**U, UPSI**
+> User-Programmable Switch Indicator. This variable can be accessed by CPL programs, both read and write. It allows a single argument to be passed to and from the executable. It is also possible to access the numeric variables from CPL. To read the value in JCL, use #U. To assign it, use .SETA UPSI=.
 
 **V**
 > Partition number? Usually seen in scripts to decide which CRT to use.
