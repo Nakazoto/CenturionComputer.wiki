@@ -1,8 +1,42 @@
 # Operating System
 Unfortunately, it has been requested of me by the current IP holder to not freely distribute the OS images that we have backed up. It has been saved in multiple locations throughout the World so we will not be losing the OS anytime soon, however I can't publicly post it up here. However, if you are actively developing new software or hardware for the Centurion and need the OS to continue, please contact me through Discord.
 
-# JOB Files
-If a job file has already been created and saved as an ASCII file, that job file can be executed by typing the name of the file followed by "ON #", where the # is the disk the file is stored on. For example, if there is a job file called "ORDERF" located on the removable platter (disk 0) and the OS is installed on the fixed platter (disk 1), you would execute that job by typing the following:
+# JCL and Job Files
+Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. The script files, or Job Files, often run an executable after getting a certain amount of input from the user and organizing variables for the executable. 
+
+[Click here for more information on JCL.](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
+
+The following is an example of a JCL Script file.
+
+`.NOLOG`
+
+`.NOTIME`
+
+`.JOB CRT ABORT=CANCEL`
+
+`.SETC 6='.'`
+
+`/ ENTER LIBRARY OR "NEWLINE" FOR NONE /`
+
+`.ENTER 5`
+
+`.SKIP 1 IF ? LE #5`
+
+`.SETC 5='' 6=''`
+
+`.USE #5#6#0 ON #1 FOR SYS0 SHAR`
+
+`.RUN S.XCRTVU`
+
+`.END`
+
+`.SETC 6=''`
+
+`S.CON`
+
+This is the S.CRT script. It takes the additional arguments when calling it, stores them in variables `0` and `1`, then it grabs an extra input from the user and store it in variable `5`. It then arranges all the inputs in the correct way and runs the executable `S.XCRTVU`. This script and executable together will display the contents of an ASCII file on the appropriate output device (CRT0, PRT0, etc.).
+
+This is how job files are created. They are just ASCII files and can be run simply by typing the name of the file followed by "ON #", where the # is the disk the file is stored on. For example, if there is a job file called "ORDERF" located on the removable platter (disk 0) and the OS is installed on the fixed platter (disk 1), you would execute that job by typing the following:
 
 `ORDERF ON 0`
 
