@@ -20,11 +20,11 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 - There are 10 main user variables, numbered 0-9. When a JCL script is run, the arguments to it are loaded in.
 - There are also a number of special variables with predefined meanings. Some are meant to be read only and others can be read and written.
 
-**C**
-> CC Completion Code. After an executable runs, this variable is set to the value returned via the CPL 'STOP' command. To read the value in JCL, use #C. To assign it, use .SETA CC=.
+**C, CC**
+> Completion Code. After an executable runs, this variable is set to the value returned via the CPL 'STOP' command. To read the value in JCL, use #C. To assign it, use .SETA CC=.
 
-**D**
-> DD Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=.
+**D, DD**
+> Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=.
 
 **I**
 > Input device number? This variable is used in many scripts to create temporary file names that are unique to the user.
