@@ -27,8 +27,8 @@ CED is a custom text editor to replace the quite frustrating to use [KOMPOZ](htt
 CCDP is a custom diagnostic package developed for the Centurion by Tergav. It has proved to be insanely useful, allowing us to copy the contents of several Hawk platters and back them up on a modern machine.
 
 [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
-    * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
-    * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
+  * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
+  * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 
 ## TXT and KOMPOZ
 S.TXT and S.KOMPOZ are two very similar text editing programs included with the original Centurion [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System). However, they were original developed under the auspice of being line editors for tape storage systems. As such, usage is a little confusing at first. Essentially, there are two tapes, Tape A and Tape B, and a combination of Tape A and insert edits is output to Tape B, and then B is copied over to A at the end. All edits must be done sequentially to the end and then the tapes rewound. This can baffling at first, but once you get the hang of it, it's only slightly infuriating.
