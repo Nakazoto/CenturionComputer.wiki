@@ -1,5 +1,6 @@
 # CPL
 CPL, or Centurion Programming Language, is the preferred method of programming on the Centurion. Unlike BASIC, CPL gets compiled down to machine code and an executable file is created that will run as fast as it can. CPL works very well for business oriented applications, similar to other languages like COBOL. For more information on CPL, refer to the [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual).
+
 CPL executable programs are only half of the story though. The executable programs are often called from [JCL Script Files](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)), which are written in ASCII files and run directly from within the [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System). 
 
 # Hellorld! Example
