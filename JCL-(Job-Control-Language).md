@@ -1,6 +1,67 @@
 # JCL
 Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. We haven't actually found a list of acceptable JCL commands, everything shown below has been pieced together by looking at how the OS actually works, and as such may be woefully incomplete or flat out incorrect.
 
+## Additional Notes
+- Commas between parameters appear to be optionally allowed in at least some situations but never seem to be required.
+- Some keywords like 'ON' are sometimes optional.
+- Sizes are specified in tracks (T suffix) or sectors (S suffix). The default without a suffix is tracks.
+- Libraries are files but a bit special so with some commands they can be treated like files and for some they cannot.
+- JCL works like MS-DOS and BAT (batch) files in the sense that there is a single environment. Running a JCL script does not introduce a new environment like Unix shells, so any changes to variables are kept when the script ends.
+- File, library, and volume names are all limited to 10 characters.
+- Lines starting with * are comments, which are not printed when logging is turned off.
+- Lines starting with / are echoed to the screen even if logging is turned off. Variables are expanded.
+- Running JCL scripts from JCL scripts is the same as running them from the main prompt: just use the name of the script.
+- Labels are used with .SKIP and .SKIPR and are created by an equal sign followed by the label name. Example: =ok
+
+## Variables
+- Variable values are limited to 10 characters. If arithmetic expressions result in bigger values, they are truncated on the left.
+- To assign a variable, use its name/number. To expand a variable to its value, precede it with #.
+- Variables are a single digit or letter so you can immediately follow a variable dereference with additional literal digits or letters.
+- There are 10 main user variables, numbered 0-9. When a JCL script is run, the arguments to it are loaded in.
+- There are also a number of special variables with predefined meanings. Some are meant to be read only and others can be read and written.
+
+**C**
+> CC Completion Code. After an executable runs, this variable is set to the value returned via the CPL 'STOP' command. To read the value in JCL, use #C. To assign it, use .SETA CC=.
+
+**D**
+> DD Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=.
+
+**I**
+> Input device number? This variable is used in many scripts to create temporary file names that are unique to the user.
+
+**L**
+> Drive number of ? Used in many scripts to determine which drive to put temporary files on.
+
+**M** 
+> Unknown?
+
+**S**
+> System drive number.
+
+**T**
+> Drive number of ? Used in many scripts to determine which drive to put temporary files on.
+
+**U**
+> UPSI User-Programmable Switch Indicator. This variable can be accessed by CPL programs, both read and write. It allows a single argument to be passed to and from the executable. It is also possible to access the numeric variables from CPL. To read the value in JCL, use #U. To assign it, use .SETA UPSI=.
+
+**V**
+> Partition number? Usually seen in scripts to decide which CRT to use.
+
+**W**
+> Drive number of ? Used in many scripts to determine which drive to put temporary files on.
+
+## Reading from the jobstream:
+SYSRDR is usually meant to read from the jobstream. The way this works is after a .RUN command there will be additional lines of text that the executable started by the .RUN can read from SYSRDR. There is typically an EOF indicator like the word END or the symbols /* to tell the executable when to stop reading. When control is returned to the JCL script, it returns after the part read by the executable.
+
+An example of this is seen with the S.DSORT executable in numerous scripts:
+```
+.RUN S.DSORT
+PRINT=ALL,RECSIZ=25,INPUT=1,OUTPUT=INP
+WORK=4,FILTYP=B,KEY=(5,20,AF)
+/*
+```
+The S.DSORT executable will read the three lines that follow to get the parameters it needs to perform the desired sorting operation.
+
 # Quick Reference JCL List
 
 | JCL Command | Usage |
@@ -610,3 +671,91 @@ Stops the current job. This is meant to stop background jobs like the printer sp
 .STOP
 ```
 See also: S.UNSPOOL JCL script.
+
+## .TIME
+Turns on timestamps in logging.
+```
+.TIME
+```
+Examples:
+```
+.TIME
+```
+  * Turns on timestamps.
+
+## .USE
+Set up a file to be used by an executable.
+```
+.USE <file> ON <drive> FOR <logunit> [shar] [pass]
+.USE <file> ON <drive> <logunit> [shar] [pass]
+.USE <special> <logunit>
+```
+Parameters:
+```
+<drive> = physical drive number.
+<file> = filename.
+<logunit> = logical unit. This is one of the following four reserved names or
+  a numbered unit with prefix SYS:
+    SYSIPT = system input device/file (console usually).
+    SYSLOG = system log device/file.
+    SYSLST = system list device/file.
+    SYSRDR = redirect? device/file.
+    SYSnnn = numbered unit where nnn = number up to the partition limit.
+<special> = a special device, which has a prefix and a number of the device.
+  Known devices are:
+    CRTn = console #n.
+    DUMMY = dummy device.
+    PRTn = printer #n.
+    shar = shared? Allow other partitions to open the same file?
+    pass = ?
+```
+Examples:
+```
+.USE MYFILE ON 0 SYS000
+```
+  * Set up MYFILE on drive 0 as SYS000.
+```
+.USE CRT0 SYSIPT
+```
+  * Use console 0 for system input.
+
+## .VSPEC
+Gets information about the disk volume.
+```
+.VSPEC <drive> [<var>=<param>]...
+```
+Parameters:
+```
+<drive> = physical drive number.
+<var> = variable number or name.
+<param> = volume parameter of interest. 
+  Possible parameters are:
+    ASTATUS = 1 if assigned, 0 if not assigned.
+    AVAIL = available space in sectors.
+    GSTATUS = 1 if guarded, 0 if not guarded.
+    USED = used space in sectors.
+    VOL = volume name.
+```
+Examples:
+```
+.VSPEC 0 8=VOL
+```
+  * Sets variable 8 to the volume name of drive 0.
+```
+.VSPEC 0 5=ASTATUS 6=AVAIL 7=GSTATUS 8=USED
+```
+  * Sets variable 5 to the assigned status, 6 to the available sectors, 7 to the guard status, and 8 to the used sectors.
+
+See also: .DIR JCL command and S.NEWDSK JCL script
+
+## .WIPLT
+Install WIPL on a drive.
+```
+.WIPLT <drive> [CODE=<code>]
+```
+Parameters:
+```
+<drive> = physical drive number.
+<code> = boot code.
+```
+See also: S.NEWDSK and S.LOADER JCL scripts.
