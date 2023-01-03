@@ -25,8 +25,7 @@
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
-* [Warrex Initial Program Loader (WIPL)](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL)
-* [LOAD (Second stage loader, and OS bootstrap)](https://github.com/Nakazoto/CenturionComputer/wiki/LOAD)
+* [WIPL and LOAD](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD)
 * [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
     * [CPL (Centurion Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
