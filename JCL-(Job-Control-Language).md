@@ -120,7 +120,7 @@ TYP = Type of file.
 TKS = Number of tracks allocated.
 SEC = Number of sectors allocated.
 FSI = File Size Increment. This is the allocation chunk size. 
-  The initial file size must be a multiple of this value; when the file grows it will grow in chunks this size.
+  Initial file size must be a multiple of this value; when the file grows it will grow in chunks this size.
 CLS = File class. This value is informational.
 DATE = File date.
 ```
@@ -143,3 +143,21 @@ Examples:
 .DIR S. 0 ( OK )
 ```
   * List the files in the S library on drive 0 that that have the second and third letters equal to OK.
+
+## .END 
+Denote the end of a JCL script. WARNING: Do not use .END without a preceding .JOB. Otherwise you are trying to end JCL as a whole.
+
+## .ENTER 
+Waits for input from the console.
+```
+.ENTER <var>
+```
+Parameters:
+```
+<var> = variable name or number to receive the input.
+```
+Examples:
+```
+.ENTER 3
+```
+  * Waits for input. Assigns the value entered to variable 3.
