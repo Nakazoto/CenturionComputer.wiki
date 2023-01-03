@@ -33,8 +33,8 @@ To actually compile this program, it must first be typed up in an ASCII file. Fo
 The following is the code for a fancy version of answering Project Euler question #1 with comments explaining the majority of lines. This program was typed into the real hardware on the episode about programming in CPL. [You can watch the full episode here](https://youtu.be/0CgafaxnQ9A).
 
 `TITLE 'PROJECT EULER IN CPL ON A CENTURION'`  
-`SYSTEM ZPE01 (MAIN,EXP=D,LL=80)				; Main=Not Subroutine, EXP=CPU5/6 Compatability (no comp), LL=Line Length`  
-`FILE CRT:SYSIPT,CLASS=0,SEQ					; File control block, maps to CRT class and sequential use`  
+`SYSTEM ZPE01 (MAIN,EXP=D,LL=80)			; Main=Not Subroutine, EXP=CPU5/6 Compatability (no comp), LL=Line Length`  
+`FILE CRT:SYSIPT,CLASS=0,SEQ				; File control block, maps to CRT class and sequential use`  
 `FORMAT FLIN:C80							; Set a format for printing: 80 characters (full line)`  
 `FORMAT FANS:N9							; Set a format for printing: 9 numbers (up to 999,999,999)`  
 `SET CNT:0								; Set and declare a variable`  
@@ -73,7 +73,7 @@ The following is the code for a fancy version of answering Project Euler questio
   `INCR CNT								; Increment main counter`  
 `END LOOP`  
 `WRITE(CRT,FLIN)''`  
-`WRITEN(CRT,FLIN)'THE ANSWER IS:'				; Write to the screen without hitting a newline`  
+`WRITEN(CRT,FLIN)'THE ANSWER IS:'			; Write to the screen without hitting a newline`  
 `WRITE(CRT,FANS)ANS`  
 `CLOSE CRT								; Closes that CRT file`  
 `STOP 0									; Return control to OS with completion code 0`  
