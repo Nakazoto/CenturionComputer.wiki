@@ -36,6 +36,10 @@ The following is an example of a JCL Script file.
 
 This is the S.CRT script. It takes the additional arguments when calling it, stores them in variables `0` and `1`, then it grabs an extra input from the user and store it in variable `5`. It then arranges all the inputs in the correct way and runs the executable `S.XCRTVU`. This script and executable together will display the contents of an ASCII file on the appropriate output device (CRT0, PRT0, etc.).
 
+The executable that is run was most likely programmed in CPL (Centurion Programming Language).
+
+[Click here for more information on CPL.](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
+
 This is how job files are created. They are just ASCII files and can be run simply by typing the name of the file followed by "ON #", where the # is the disk the file is stored on. For example, if there is a job file called "ORDERF" located on the removable platter (disk 0) and the OS is installed on the fixed platter (disk 1), you would execute that job by typing the following:
 
 `ORDERF ON 0`
