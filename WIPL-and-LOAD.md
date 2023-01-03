@@ -1,3 +1,20 @@
+# WIPL (Warrex Initial Program Loader)
+The Warrex Initial Program Loader is the first starting off point for getting further into the system and executing some genuine Centurion software. It is important to note that the WIPL requires the MUX card to be in an uninterrupted card chain from CPU6, because it relies on daisy chain interrupts. We're still working on fully disassembling the code to figure out exactly what is what.
+
+### WIPL Usage
+To use the WIPL, the name of the program is typed in and then the WIPL will search for the program on the disk. Here is a list of programs that we currently know (but have yet to successfully execute).
+
+| Name | Program | Notes |
+| ---- | ---------------- | ---------------- |
+| @OSN | Centurion Operating System | This will search for the OS on the Hawk drive and execute it if found |
+| ?MOST | Memory Self Test | We currently believe this is a more fully fledged memory test |
+| ?TOS | Test Operating System | This is similar to TOS on the [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board), but includes more features |
+| ?DISK | Hawk Drive and Disk Test | Currently unsure as to what exactly this tests |
+| DDUMP | Disk Dump | Disk image copy that dumps one platter to another for backups |
+
+### The Code
+This code was pulled directly off the platter using a special dump program. This is particularly important because the code does appear to have some parts that are self-modifying, but this code should be pre-modifications. The binary file [is available here](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Data%20Packs/WIPL_DMP.bin)
+
 # LOAD
 _Also known as LOS (Load OS?)_
 
