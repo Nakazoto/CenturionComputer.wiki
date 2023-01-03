@@ -24,10 +24,6 @@
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
-**[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
-* [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
-* [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
-
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [Warrex Initial Program Loader (WIPL)](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL)
 * [LOAD (Second stage loader, and OS bootstrap)](https://github.com/Nakazoto/CenturionComputer/wiki/LOAD)
@@ -41,6 +37,13 @@
 * [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 
+**[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
+* [Meisaka's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Meisaka's-Web-Based-Emulator)
+* [Draco's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Draco's-Web-Based-Emulator)
+* [Msiddalingaiah's HDL Simulation](https://github.com/Nakazoto/CenturionComputer/wiki/Msiddalingaiah's-HDL-Simulation)
+
+**[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
+
 **[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
 * [ADDS Regent 100 Terminal](https://github.com/Nakazoto/CenturionComputer/wiki/ADDS-Regent-100-Terminal)
 * [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
@@ -52,9 +55,6 @@
 * [ODEC Line Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
 * [TI-810 Serial Printer](https://github.com/Nakazoto/CenturionComputer/wiki/TI-810-Serial-Printer)
 
-**[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
-
-**[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
-* [Meisaka's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Meisaka's-Web-Based-Emulator)
-* [Draco's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Draco's-Web-Based-Emulator)
-* [Msiddalingaiah's HDL Simulation](https://github.com/Nakazoto/CenturionComputer/wiki/Msiddalingaiah's-HDL-Simulation)
+**[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
+* [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
+* [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
