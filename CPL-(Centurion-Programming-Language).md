@@ -29,7 +29,7 @@ To actually compile this program, it must first be typed up in an ASCII file. Fo
 4. P.CPL HELLO 1 CRT0 X
 5. .RUN XHELLO
 
-#Project Euler Question 01
+# Project Euler Question 01
 The following is the code for a fancy version of answering Project Euler question #1 with comments explaining the majority of lines. This program was typed into the real hardware on the episode about programming in CPL. [You can watch the full episode here](https://youtu.be/0CgafaxnQ9A).
 
 `TITLE 'PROJECT EULER IN CPL ON A CENTURION'`  
