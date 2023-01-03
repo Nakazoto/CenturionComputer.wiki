@@ -311,7 +311,8 @@ Parameters:
   L = Library.
   Q = Unknown.
 <size> = initial size allocation. Suffix T for tracks, S for sectors; default is T if not specified.
-<param> = Creation parameters. Some apply to any file type while others apply only to specific types. Choices are:
+<param> = Creation parameters. Some apply to any file type while others apply only to specific types. 
+  Choices are:
   FSI = File Size Increment. See the .DIR JCL command for more.
   KEYLEN = Key length. Only seen on type 'I' files.
   NOCLR = Unknown purpose. Only seen in P.BASIC. No value.
@@ -371,3 +372,241 @@ Examples:
 .PAUSE
 ```
   * Waits until newline is entered.
+
+## .PRI 
+Sets current terminal priority (1 to 127). This controls how many clock cycles that user gets priority over.
+```
+.PRI <val>
+```
+Parameters:
+```
+<val> = the priority from 1 to 127.
+```
+Examples:
+```
+.PRI 20
+```
+  * Sets the priority to 20.
+
+## .REL
+Release file?
+```
+.REL [<filespec>]...
+```
+Parameters:
+```
+<filespec> = file specification like SYS000, etc.
+```
+Examples:
+```
+.REL SYS000 SYS014
+```
+  * Releases SYS000 and SYS014.
+
+## .REORG
+Reorganize a physical drive. This defragments the disk by rewriting it completely to a new drive.
+```
+.REORG FROM <drive> TO <drive> DATE=<date> VOL=<vol>
+```
+Parameters:
+```
+<drive> = physical drive number.
+<date> = Y to check volume date, N to not check.
+<vol> = Y to check volume name, N to not check.
+```
+Examples:
+```
+.REORG FROM 0 TO 1 DATE=Y VOL=Y
+```
+  * Rewrite drive 0 on to drive 1 checking the volume date and name.
+
+See also: S.DUMP JCL script.
+
+## .RESTORE
+Restore from one drive to another. Requires ?
+```
+.RESTORE <drive> TO <drive>
+```
+Parameters:
+```
+<drive> = physical drive number.
+```
+Examples:
+```
+.RESTORE 1 TO 0
+```
+  * Restores drive 1 to drive 0.
+
+See also: S.SELREST JCL script.
+
+## .RUN
+Run an executable.
+```
+.RUN <file>
+.RUN <file> ON <drive>
+```
+Parameters:
+```
+<drive> = physical drive number.
+<file> = filename.
+```
+Examples:
+```
+.RUN S.XEJECT
+```
+  * Runs the S.XEJECT executable on the default drive.
+```
+.RUN S.XEJECT ON 0
+```
+  * Runs the S.XEJECT executable on drive 0.
+
+## .SETA
+Set a variable, evaluating arithmetic expressions.
+```
+.SETA [<var>=<expr>]...
+```
+Parameters:
+```
+<var> = variable number or name.
+<expr> = arithmetic expression. The +, -, *, and / operators work as expected.
+  Parentheses are supported to change the order of operations.
+```
+Examples:
+```
+.SETA 1=123 2=3+4
+```
+  * Sets variable 1 to 123 and variable 2 to 7.
+```
+.SETA 1=#2
+```
+  * Sets variable 1 to the value of variable 2.
+
+## .SETC
+Set a variable as a string.
+```
+.SETC [<var>=<expr>]...
+```
+Parameters:
+```
+<var> = variable number or name.
+<expr> = string. If special characters like . are in the string, it must be single-quoted.
+  Spaces are removed.
+```
+Examples:
+```
+.SETC 1=ABC 2='A B C'
+```
+  * Sets variables 1 and 2 to ABC.
+```
+.SETC 3='3.14' 4=''
+```
+  * Sets variable 3 to 3.14 and 4 to the empty string.
+
+## .SKIP
+Skips forward with an optional condition.
+```
+.SKIP <lines> [IF <expr> <op> <expr>]
+.SKIP TO <label> [IF <expr> <op> <expr>]
+```
+Parameters:
+```
+<lines> = number of lines to skip.
+<label> = label to skip to.
+<expr> = string or arithmetic expression. Both expressions must be of the same type.
+<op> = comparison operator. If the comparison is true, the skip is performed; 
+  otherwise the next line is processed. 
+  The operators are:
+    EQ = equal to.
+    NE = not equal to.
+    LT = less than.
+    LE = less than or equal to.
+    GT = greater than.
+    GE = greater than or equal to.
+```
+Examples:
+```
+.SKIP 1
+```
+  * Skips the next line. Processing continues at the line after that.
+```
+.SKIP 3 IF #1 NE 0
+```
+  * Skips the next three lines if variable 1 is not equal to zero. Does not skip otherwise.
+```
+.SKIP TO OK IF #2 GT 3
+```
+  * Skips to the label OK if variable 2 is greater than three.
+
+## .SKIPR
+Skips backwards (reverse/rewind) with an optional condition.
+```
+.SKIPR <lines> [IF <expr> <op> <expr>]
+.SKIPR TO <label> [IF <expr> <op> <expr>]
+```
+Parameters:
+```
+<lines> = number of lines to skip after rewinding to the beginning of the JCL script.
+<label> = label to skip to.
+<expr> = string or arithmetic expression. Both expressions must be of the same type.
+<op> = comparison operator. If the comparison is true, the skip is performed;
+  otherwise the next line is processed. 
+  The operators are:
+    EQ = equal to.
+    NE = not equal to.
+    LT = less than.
+    LE = less than or equal to.
+    GT = greater than.
+    GE = greater than or equal to.
+```
+Examples:
+```
+.SKIPR 1
+```
+  * Rewinds the script, then skips one line. Processing continues at line 2.
+```
+.SKIPR 0 IF #1 NE 0
+```
+  * If variable 1 is not equal to zero, processing restarts at the beginning of the script. Does not skip otherwise.
+```
+.SKIPR TO OK IF #2 GT 3
+```
+  * Skips to the label OK if variable 2 is greater than three.
+
+## .STA
+Displays operating system status.
+```
+.STA [<part>]
+```
+Parameters:
+```
+<part> = partition number preceded by P.
+```
+Examples:
+```
+.STA
+```
+  * Displays system status.
+```
+.STA P0
+```
+  * Displays system status.
+
+## .START
+Starts a blind task.
+```
+.START <part> <script> [<params>]
+```
+Parameters:
+```
+<part> = partition number preceded by P.
+<script> = script name.
+<params> = parameters for the script.
+```
+See also: S.START JCL script.
+
+## .STOP
+Stops the current job. This is meant to stop background jobs like the printer spooler.
+```
+.STOP
+```
+See also: S.UNSPOOL JCL script.
