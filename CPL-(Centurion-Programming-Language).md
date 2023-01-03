@@ -104,3 +104,14 @@ After compiling and running the above program, this is the result:
 | DECODE |DECODE (string, format) variable, variable, ... | |
 | | | |
 | | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
