@@ -161,3 +161,213 @@ Examples:
 .ENTER 3
 ```
   * Waits for input. Assigns the value entered to variable 3.
+
+## .FORMAT 
+Formats a physical drive. Allows you to set filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED.
+```
+.FORMAT <drive> [VOL=<vol>] [DSIZE=<d>] [USIZE=<u>] [FSIZE=<f>]
+```
+Parameters:
+```
+<drive> = physical drive number.
+<vol> = volume name (up to 10 characters).
+<d> = size of directory file.
+<u> = size of used-sectors file.
+<f> = size of free-sectors file.
+```
+Examples:
+```
+.FORMAT 1 VOL=MYDISK
+```
+  * Erase and reformat drive 1, name it MYDISK, use 1 sector each for the directory, used-sectors, and free-sectors files.
+```
+.FORMAT 1 VOL=MYDISK DSIZE=1T USIZE=1T FSIZE=8S
+```
+  * Erase and reformat drive 1, name it MYDISK, use 1 sector each for the directory and used-sectors files and 8 sectors for the free-sectors file.
+
+## .FSPEC
+Gets information about files.
+```
+.FSPEC <file> ON <drive> [<var>=<param>]...
+```
+Parameters:
+```
+<drive> = physical drive number.
+<file> = filename.
+<var> = variable number or name.
+<param> = file parameter of interest. Possible parameters are:
+          CLASS = File class.
+          DATE = File date.
+          FSI = File Size Incremeent.
+          SIZE = Size of file in sectors.
+          TYPE = Type of file.
+          USE = 1 if usable, not 1 if in use by another partition.
+```
+Examples:
+```
+.FSPEC @SYS ON 0 8=SIZE
+```
+  * Sets variable 8 to the size of @SYS.
+```
+.FSPEC S ON 0 5=CLASS 6=DATE 7=FSI 8=SIZE 9=TYPE
+```
+  * Sets variable 5 to the class, 6 to the date, 7 to the FSI, 8 to the size, and 9 to to the type of S.
+
+See also: .DIR JCL command.
+
+## .GUARD
+Turns on software guarding of a physical disk against formatting.
+```
+.GUARD <drive>
+```
+Parameters:
+```
+<drive> = physical drive number.
+```
+Examples:
+```
+.GUARD 0
+```
+  * Turns on software guard of drive 0.
+
+## .JOB
+Starts a JCL job, defining the job name and some parameters.
+```
+.JOB <name> [abort=cancel] [form=<form>] [memory=wait]
+```
+Parameters:
+```
+<name> = Job name.
+<form> = Form name for printing.
+```
+The meaning of the memory=wait is unknown. The abort=cancel is recommended so if you Control-C it will cancel the script and get you back to a good state.
+
+Examples:
+```
+.JOB MYJOB ABORT=CANCEL
+```
+
+##.LOAD
+Loads a module in to the current partition.
+```
+.LOAD <module>
+```
+Parameters:
+```
+<module> = module name.
+```
+Examples:
+```
+.LOAD BASIC
+```
+  * Loads the BASIC module, required for running BASIC programs.
+
+## .LOG
+Turns on logging.
+```
+.LOG
+```
+Examples:
+```
+.LOG
+```
+  * Turns on logging. All JCL statements will be printed before execution, with variables expanded.
+
+## .NAM 
+Renames a file.
+```
+.NAM <file> ON <drive> <newname>
+.NAM <file> <drive> <newname>
+```
+Parameters:
+```
+<drive> = physical drive number.
+<file> = filename.
+<newname> = new filename.
+```
+Examples:
+```
+.NAM ? ON 0 QUESTION
+```
+  * Renames the ? library on drive 0 to QUESTION.
+
+## .NEW
+Creates a file.
+```
+.NEW <file> ON <drive> '<type>' <size> [<param>=<val>]...
+.NEW <file> <drive> '<type>' <size> [<param>=<val>]...
+```
+Parameters:
+```
+<drive> = physical drive number.
+<file> = filename.
+<type> = file type. Choices are:
+  A = ASCII text file.
+  B = Binary sequential file.
+  C = Random access file.
+  D = Directory/system maintenance file (not intended for users).
+  E = Executable.
+  I = VSI (Variable Spanned Indexed) file (minimum size of 1T).
+  L = Library.
+  Q = Unknown.
+<size> = initial size allocation. Suffix T for tracks, S for sectors; default is T if not specified.
+<param> = Creation parameters. Some apply to any file type while others apply only to specific types. Choices are:
+  FSI = File Size Increment. See the .DIR JCL command for more.
+  KEYLEN = Key length. Only seen on type 'I' files.
+  NOCLR = Unknown purpose. Only seen in P.BASIC. No value.
+  PADDNG = Padding. Only seen on type 'I' files.
+  RECSIZ = Record size. Only seen on type 'I' files.
+<val> = Appropriate value for the parameter.
+```
+Examples:
+```
+.NEW MYTEXT ON 0 'A' 1S
+```
+
+## .NOGUARD
+Turns off software guarding of a physical disk against formatting.
+```
+.NOGUARD <drive>
+```
+Parameters:
+```
+<drive> = physical drive number.
+```
+Examples:
+```
+.NOGUARD 0
+```
+  * Turns off software guard of drive 0.
+
+## .NOLOG
+Turns off logging.
+```
+.NOLOG
+```
+Examples:
+```
+.NOLOG
+```
+  * Turns off logging. Only lines starting with / will be printed before execution, with variables expanded.
+
+## .NOTIME
+Turns off timestamps in logging.
+```
+.NOTIME
+```
+Examples:
+```
+.NOTIME
+```
+  * Turns off timestamps.
+
+## .PAUSE
+Waits for a newline.
+```
+.PAUSE
+```
+Examples:
+```
+.PAUSE
+```
+  * Waits until newline is entered.
