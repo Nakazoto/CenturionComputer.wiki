@@ -1,42 +1,97 @@
 # JCL
 Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. We haven't actually found a list of acceptable JCL commands, everything shown below has been pieced together by looking at how the OS actually works, and as such may be woefully incomplete or flat out incorrect.
 
-## Known JCL List
+## Quick Reference JCL List
 
-| JCL Command | Arguments | Usage |
-| ------------- | ------------- | ------------- |
-| .CLR | .CLR #0, VOL=#1 | Clears argument 0, renames with 1? I think this makes a new file system, but does not format the disk? |
-| .DEL | (Folder.)File on # | Delete a file (# = platter) |
-| .DIR | (Folder.) on # | Shows a directory listing (# = platter) |
-| .END | (none) | Ends currently running program | 
-| .ENTER | # | Gets input from user and stores in variable #? | 
-| .FORMAT | # | Formats the drive platter/disk at # | 
-| .FSPEC | Name | Get's specifications of a file |
-| .GUARD | # | Applies software protection preventing format/newdsk/etc. (# = platter) |
-| .JOB | ?? | Sets up a job? |
-| .LOAD | Name | Loads app module into current working space |
-| .LOG | ?? | Log some info to a device (CRT, printer, etc.) |
-| .NEW | (Folder.)File on # 'Typ' 1T | Creates a new file. Specify library, name, disk #, type (A=ASCII) and size? |
-| .NOGUARD | # | Removes software protection allowing format/newdsk/etc. (# = platter) |
-| .NOLOG | ?? | Turns off log to CRT so unnecessary messages aren't seen |
-| .NOTIME | none | Disables printing timestamps after commands |
-| .PRI | ### | Sets current terminal priority (1 to 127) |
-| .REORG | ?? | Like FDISK and COPY *.*? Similar to windows Disk reorg |
-| .RUN | (Folder.)Name | Runs an executable. Executable files start with the letter "X". | |
-| .SETA | #=value | Sets JCL variables up to 10 characters long. Use number for variables, letters are for known items. DD=Working Drive, CC=??. Also, parses mathematical statements. |
-| .SETC | CC=? | Set's JCL variables |
-| .SKIP | To Location | Skip next instruction, skip number of lines, skip to a label, etc. |
-| .SKIPR | To # if # arg #  | Jump to argument 1 if argument 2? |
-| .STA | none | Shows the computer status |
-| .TIME | none | Shows the current time / Enables printing timestamps after commands |
-| .USE | (Folder.)File on # Sys0 Shar | Direct or redirect an input or output |
-| .VSPEC | ?? | Volume Specification |
-
-## JCL Examples
-
-| Example | Result |
+| JCL Command | Usage |
 | ------------- | ------------- |
-| .DEL S.USAGI ON 1 | Deletes the file "USAGI" in the "S" folder on disk 1 |
-| .DIR S. ON 1 | Displays the directory of the "S" folder on disk 1 |
-| .NEW USAGI ON 1 'A' 1T | Creates a new ASCII file named "USAGI" on disk 1 with a size of 1 track |
-| .RUN S.XUSAGI ON 1 | Runs the executable "XUSAGI" in the "S" folder on disk 1 |
+| .CLR | Clears a physical drive or library. Allows you to reset filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. |
+| .DEL | Deletes a file or library. (# = platter) |
+| .DIR | Shows a directory listing (# = platter) |
+| .END | Denote the end of a JCL script. WARNING: Do not use .END without a preceding .JOB. Otherwise you are trying to end JCL as a whole. | 
+| .ENTER | Waits for input from the console and stores in variable #. | 
+| .FORMAT | Formats a physical drive. Allows you to set filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. | 
+| .FSPEC | Get's specifications of a file |
+| .GUARD | Applies software protection preventing format/newdsk/etc. |
+| .JOB | Starts a JCL job, defining the job name and some parameters. |
+| .LOAD | Loads a module in to the current partition. |
+| .LOG | Turns on logging (prints JCL information to a device (CRT, printer, etc.)) |
+| .NAM | Renames a file. |
+| .NEW | Creates a new file. |
+| .NOGUARD | Removes software protection allowing format/newdsk/etc. (# = platter) |
+| .NOLOG | Turns off log to CRT so unnecessary messages aren't seen |
+| .NOTIME | Turns off printing timestamps after commands |
+| .PAUSE | Waits for a newline input. |
+| .PRI | Sets current terminal priority (1 to 127). This controls how many clock cycles that user gets priority over. |
+| .REL | Release file? |
+| .REORG | Reorganize a physical drive. This defragments the disk by rewriting it completely to a new drive. |
+| .RESTORE | Restore from one drive to another. |
+| .RUN | Runs an executable. Executable files start with the letter "X". |
+| .SETA | Sets JCL variables up to 10 characters long and also parses mathematical statements. |
+| .SETC | Set a JCL variable as a string. |
+| .SKIP | Skips forward with an optional condition. |
+| .SKIPR | Skips backwards (reverse/rewind) with an optional condition. |
+| .STA | Displays operating system status. |
+| .START | Starts the printer spooler? |
+| .STOP | Stops the current job. This is meant to stop background jobs like the printer spooler. |
+| .TIME | Turns on timestamps in logging. |
+| .USE | Set up a file to be used by an executable. |
+| .VSPEC | Gets information about the disk volume. |
+| .WIPLT | Install WIPL on a drive? |
+
+## Full Explanation for Each JCL Command
+### .CLR
+Clears a physical drive or library. Allows you to reset filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED.
+
+Physical drive:
+```
+.CLR <drive> [VOL=<vol>] [DSIZE=<d>] [USIZE=<u>] [FSIZE=<f>]
+```
+Library:
+```
+.CLR <lib> ON <drive> [DSIZE=<d>] [USIZE=<u>] [FSIZE=<f>]
+.CLR <lib> <drive> [DSIZE=<d>] [USIZE=<u>] [FSIZE=<f>]
+```
+Parameters:
+```
+<drive> = physical drive number.
+<lib> = library name with trailing '.'.
+<vol> = volume name (up to 10 characters).
+<d> = size of directory file.
+<u> = size of used-sectors file.
+<f> = size of free-sectors file.
+```
+Examples:
+```
+.CLR 1 VOL=MYDISK
+```
+  * Erase and reformat drive 1, name it MYDISK, use 1 sector each for the directory, used-sectors, and free-sectors files.
+```
+.CLR S. ON 0 DSIZE=2T USIZE=2T FSIZE=1S
+```
+  * Erase the S library on drive 0, use 2 tracks for the directory and used sectors files and 1 sector for the free-sectors file.
+
+See also: .FORMAT JCL command.
+
+### .DEL 
+Deletes a file or library.
+```
+.DEL <file> ON <drive>
+.DEL <file> <drive>
+```
+Parameters:
+```
+<drive> = physical drive number.
+<file> = filename.
+```
+Examples:
+```
+.DEL MYFILE 0
+```
+  * Deletes the file MYFILE on drive 0.
+```
+  .DEL MYLIB 0
+```
+  * Deletes the library MYLIB on drive 0.
+
+See also: S.DEL script.
