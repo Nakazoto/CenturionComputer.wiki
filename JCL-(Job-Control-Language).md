@@ -32,7 +32,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .SKIP | Skips forward with an optional condition. |
 | .SKIPR | Skips backwards (reverse/rewind) with an optional condition. |
 | .STA | Displays operating system status. |
-| .START | Starts the printer spooler? |
+| .START | Starts a blind task. |
 | .STOP | Stops the current job. This is meant to stop background jobs like the printer spooler. |
 | .TIME | Turns on timestamps in logging. |
 | .USE | Set up a file to be used by an executable. |
