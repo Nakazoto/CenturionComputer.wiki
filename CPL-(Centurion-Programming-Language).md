@@ -142,12 +142,16 @@ After compiling and running the above program, this is the result:
 | IFSTRING-DO or IFS-DO | IFSTRING (string operator string) DO / actions / END DO | |
 | IFSTRING-DO-ELSE or IFS-DO-ELSE | IFSTRING (string operator string) DO / actions / END DO / ELSE action | |
 | IFSTRING-DO-ELSE DO or IFS-DO-ELSE DO | IFSTRING (string operator string) DO / actions / END DO / actions / END DO | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| IFSTRING-DO-Null-ELSE or IFS-DO-Null-ELSE | IFSTRING (string operator string) DO / actions / END DO / ELSE | |
+| IFSTRING-ELSE or IFS-ELSE | IFSTRING (string operator string) action / ELSE action | |
+| IFSTRING-ELSE DO or IFS-ELSE DO | IFSTRING (string operator string) action / ELSE DO / actions / END DO | |
+| IFSTRING-Null-ELSE or IFS-Null-ELSE | IFSTRING (string operator string) action / ELSE | |
+| INCR | INCR integer [,n] | |
+| INCREMENT |INCREMENT integer [,n] | |
+| INTEGER | INTEGER label [,label, label, ...] | |
+| LDATE | LDATE (form) [,label] | |
+| LEN | LEN (arg) | |
+| LOAD | LOAD (mask, label, option) [(name, name, ...)] | |
 | | | |
 | | | |
 | | | |
