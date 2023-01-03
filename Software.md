@@ -22,7 +22,7 @@ Developing new applications for the Operating System is done through the use of 
 ## New Software
 The Centurion project is very much so a long term project, and one of our goals is to develop new software for it, allowing use of the machine in ways the original engineers never imagined. So far, we have developed a lot of small utilities, but there have been two huge programs developed for the machine that are particularly stunning.
 
-CED is a custom text editor to replace the quite frustrating to use [KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ). Ren14500 has done an amazing job building this program using [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) and [CPL](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language).
+CED is a custom text editor to replace the quite frustrating to use [KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ). Ren14500 has done an amazing job building this program using [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) and [CPL](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language)).
 
 CCDP is a custom diagnostic package developed for the Centurion by Tergav. It has proved to be insanely useful, allowing us to copy the contents of several Hawk platters and back them up on a modern machine.
 
