@@ -1,5 +1,5 @@
 # JCL
-Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. We haven't actually found a list of acceptable JCL commands, everything shown below has been pieced together by looking at how the OS actually works, and as such may be woefully incomplete or flat out incorrect.
+Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. We are fairly confident this is a complete list of JCL commands, all reverse engineered by the incredibly talented Ren14500.
 
 ## Additional Notes
 - Commas between parameters appear to be optionally allowed in at least some situations but never seem to be required.
