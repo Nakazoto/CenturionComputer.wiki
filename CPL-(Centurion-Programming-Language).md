@@ -102,7 +102,46 @@ After compiling and running the above program, this is the result:
 | CURS | CURS (file, number, string) | |
 | CURSOR | CURSOR (file, line, column) | |
 | DECODE |DECODE (string, format) variable, variable, ... | |
-| | | |
+| DECR | DECR integer [,n] | |
+| DECREMENT | DECREMENT integer [,n] | |
+| DEFINE | DEFINE label:'string'[,label:'string', ...]| |
+| DIRECT | DIRECT | |
+| DUMP | DUMP (address1, address2) | |
+| EJECT | EJECT | |
+| ENCODE | ENCODE (string, format) variable, variable, ...| |
+| END | END | |
+| END DO | END DO | |
+| ENDFILE | ENDFILE file [,file, file, ...] | |
+| END LOOP | END LOOP | |
+| ENDREC | ENDREC | |
+| ENTRY | ENTRY | |
+| ENTRYPOINT | ENTRYPOINT label [,label, label, ...] | |
+| EQUATE | EQUATE label, expression | |
+| EXTERNAL | EXTERNAL label [,label, label, ...]  | |
+| FILE | FILE file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | |
+| FORMAT | FORMAT format: specification, specification, ... | |
+| FREE | FREE (file) | |
+| FRER | CALL FRER (file) | |
+| GETR | CALL GETR (file, record) | |
+| GO TO (Conditional) | GO TO (label, label, ...) ON expression | |
+| GO TO (Unconditional) | GO TO label | |
+| GTIME (Integer) | GTIME (INTEGER, integer) | |
+| GTIME (String) | GTIME (STRING, string) | |
+| HLDR | CALL HLDR (file) | |
+| HOLD | HOLD (file) | |
+| IF | IF (value operator value) action | |
+| IF-DO | IF (value operator value) DO / actions / END DO | |
+| IF-DO-ELSE | IF (value operator value) DO / actions / END DO / ELSE action | |
+| IF-DO-ELSE DO | IF (value operator value) DO / actions / END DO / ELSE DO / actions / END DO | |
+| IF-DO-Null-ELSE | IF (value operator value) DO / actions / END DO / ELSE | |
+| IF-ELSE | IF (value operator value) action / ELSE action | |
+| IF-ELSE DO | IF (value operator value) action / ELSE DO / actions / END DO | |
+| IF-Null-ELSE | IF (value operator value) action / ELSE | |
+| IF(x) | IF (value) action | |
+| IFSTRING or IFS | IFSTRING (string operator string) action | |
+| IFSTRING-DO or IFS-DO | IFSTRING (string operator string) DO / actions / END DO | |
+| IFSTRING-DO-ELSE or IFS-DO-ELSE | IFSTRING (string operator string) DO / actions / END DO / ELSE action | |
+| IFSTRING-DO-ELSE DO or IFS-DO-ELSE DO | IFSTRING (string operator string) DO / actions / END DO / actions / END DO | |
 | | | |
 | | | |
 | | | |
