@@ -1,7 +1,7 @@
 # JCL
 Using the OS can be confusing at times. There are a collection of JCL (Job Control Language) commands that can be executed at the prompt to perform basic operations. However, more complex jobs are executed from an ASCII script file that contains a collection of JCL commands. We haven't actually found a list of acceptable JCL commands, everything shown below has been pieced together by looking at how the OS actually works, and as such may be woefully incomplete or flat out incorrect.
 
-## Quick Reference JCL List
+# Quick Reference JCL List
 
 | JCL Command | Usage |
 | ------------- | ------------- |
@@ -39,8 +39,8 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 | .VSPEC | Gets information about the disk volume. |
 | .WIPLT | Install WIPL on a drive? |
 
-## Full Explanation for Each JCL Command
-### .CLR
+# Full Explanation for Each JCL Command
+## .CLR
 Clears a physical drive or library. Allows you to reset filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED.
 
 Physical drive:
@@ -73,7 +73,7 @@ Examples:
 
 See also: .FORMAT JCL command.
 
-### .DEL 
+## .DEL 
 Deletes a file or library.
 ```
 .DEL <file> ON <drive>
