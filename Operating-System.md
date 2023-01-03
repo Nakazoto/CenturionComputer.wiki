@@ -8,20 +8,21 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 
 The following is an example of the JCL Script file S.CRT:
 
-`.NOLOG`  
-`.NOTIME`  
-`.JOB CRT ABORT=CANCEL`  
-`.SETC 6='.'`  
-`/ ENTER LIBRARY OR "NEWLINE" FOR NONE /`  
-`.ENTER 5`  
-`.SKIP 1 IF ? LE #5`  
-`.SETC 5='' 6=''`  
-`.USE #5#6#0 ON #1 FOR SYS0 SHAR`  
-`.RUN S.XCRTVU`  
-`.END`  
-`.SETC 6=''`  
-`S.CON`  
-
+```
+.NOLOG
+.NOTIME
+.JOB CRT ABORT=CANCEL
+.SETC 6='.'
+/ ENTER LIBRARY OR "NEWLINE" FOR NONE /
+.ENTER 5
+.SKIP 1 IF ? LE #5
+.SETC 5='' 6=''
+.USE #5#6#0 ON #1 FOR SYS0 SHAR
+.RUN S.XCRTVU
+.END
+.SETC 6=''
+S.CON
+```
 This is the S.CRT script. It takes the additional arguments when calling it, stores them in variables `0` and `1`, then it grabs an extra input from the user and store it in variable `5`. It then arranges all the inputs in the correct way and runs the executable `S.XCRTVU`. This script and executable together will display the contents of an ASCII file on the appropriate output device (CRT0, PRT0, etc.).
 
 The executable that is run was most likely programmed in CPL (Centurion Programming Language).
