@@ -95,3 +95,51 @@ Examples:
   * Deletes the library MYLIB on drive 0.
 
 See also: S.DEL script.
+
+## .DIR 
+Displays a directory listing of a physical drive or library.
+
+Physical drive:
+```
+.DIR <drive> [(template)]
+```
+Library:
+```
+.DIR <lib> <drive> [(template)]
+```
+Parameters:
+```
+<drive> = physical drive number.
+<lib> = library name with trailing '.'.
+<template> = template to limit display to matches.
+```
+The display consists of 7 columns:
+```
+NAM = Name of file.
+TYP = Type of file.
+TKS = Number of tracks allocated.
+SEC = Number of sectors allocated.
+FSI = File Size Increment. This is the allocation chunk size. 
+  The initial file size must be a multiple of this value; when the file grows it will grow in chunks this size.
+CLS = File class. This value is informational.
+DATE = File date.
+```
+After the list of files is a summary listing the total tracks and sectors used, the tracks and sectors used by the listed files, and the tracks and sectors free.
+
+Examples:
+```
+.DIR 0
+```
+  * List the contents of drive 0.
+```
+.DIR S. 0
+```
+  * List the contents of the S library on drive 0.
+```
+.DIR S. 0 (X)
+```
+  * List the files in the S library on drive 0 that start with X.
+```
+.DIR S. 0 ( OK )
+```
+  * List the files in the S library on drive 0 that that have the second and third letters equal to OK.
