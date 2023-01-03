@@ -33,7 +33,7 @@
 * [LOAD (Second stage loader, and OS bootstrap)](https://github.com/Nakazoto/CenturionComputer/wiki/LOAD)
 * [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
-    * [CPL (Centurion Programming Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
+    * [CPL (Centurion Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
     * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
 * [New Software]()
     * [CED (Centurion EDitor)]()
