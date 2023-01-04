@@ -152,9 +152,11 @@ After compiling and running the above program, this is the result:
 | LDATE | LDATE (form) [,label] | |
 | LEN | LEN (arg) | |
 | LOAD | LOAD (mask, label, option) [(name, name, ...)] | |
-| | | |
-| | | |
-| | | |
+| LOOP | LOOP j (a, b, c) | |
+| LOOP WHILE | LOOP WHILE (value operator value) | |
+| MAX | MAX (arg1, arg2, ...) | |
+| MIN | MIN (arg1, arg2, ...) | |
+| MOD | MOD (arg1, arg2) | |
 | | | |
 | | | |
 | | | |
