@@ -157,6 +157,17 @@ After compiling and running the above program, this is the result:
 | MAX | MAX (arg1, arg2, ...) | |
 | MIN | MIN (arg1, arg2, ...) | |
 | MOD | MOD (arg1, arg2) | |
-| | | |
-| | | |
+| NOTE | NOTE (file, integer) | |
+| OPEN | OPEN access file / or / OPEN access (file, ...) [,access (file, ...) ,...] | |
+| ORIGIN | ORIGIN address | |
+| PAGE EJECT | PAGE EJECT | |
+| POINT | POINT (file, integer) | |
+| PRINT OFF | PRINT OFF | |
+| PRINT OFF,COM | PRINT OFF [,COM] | |
+| PRINT ON | PRINT ON | |
+| PUTR | CALL PUTR (file, record) | |
+| READ | READ (file, format) variable, variable, ... | |
+| READB | READB (file, record) | |
+| RECORD | RECORD record (n) | |
+| RESET | RESET file [,file,file,...] | |
 | | | |
