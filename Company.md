@@ -1,1 +1,8 @@
-More details about Warrex Computer Corporation.
+# Centurion Overview
+Text.
+
+# Known Dealers
+Text.
+
+# Full Timeline
+Text.
