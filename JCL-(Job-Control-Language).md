@@ -24,13 +24,13 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 > Completion Code. After an executable runs, this variable is set to the value returned via the CPL 'STOP' command. To read the value in JCL, use #C. To assign it, use .SETA CC=.
 
 **D, DD**
-> Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=.
+> Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=. To set the default for a partition, set the "D" disk default in P.SYSGEN.
 
 **I**
 > Input device number? This variable is used in many scripts to create temporary file names that are unique to the user.
 
 **L**
-> Drive number of ? Used in many scripts to determine which drive to put temporary files on.
+> The "L" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create libraries.
 
 **M** 
 > Unknown?
@@ -39,7 +39,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 > System drive number.
 
 **T**
-> Drive number of ? Used in many scripts to determine which drive to put temporary files on.
+> The "T" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create temporary files.
 
 **U, UPSI**
 > User-Programmable Switch Indicator. This variable can be accessed by CPL programs, both read and write. It allows a single argument to be passed to and from the executable. It is also possible to access the numeric variables from CPL. To read the value in JCL, use #U. To assign it, use .SETA UPSI=.
@@ -48,7 +48,7 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 > Partition number? Usually seen in scripts to decide which CRT to use.
 
 **W**
-> Drive number of ? Used in many scripts to determine which drive to put temporary files on.
+> The "W" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create work files.
 
 ## Reading from the jobstream:
 SYSRDR is usually meant to read from the jobstream. The way this works is after a .RUN command there will be additional lines of text that the executable started by the .RUN can read from SYSRDR. There is typically an EOF indicator like the word END or the symbols /* to tell the executable when to stop reading. When control is returned to the JCL script, it returns after the part read by the executable.
