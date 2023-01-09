@@ -15,7 +15,7 @@ The large majority of the information presented here has been discovered through
 # Links
 More information about the computer and the company who built it is available below:
 
-* [Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company) - History
+* [Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company) - History, Known Dealers, Timeline
 * [Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware) - Schematics, CPU architecture
 * [Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software) - Operating system, programming
 * [Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals) - Drives, printers, terminals
