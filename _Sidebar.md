@@ -1,5 +1,4 @@
 **[Home](https://github.com/Nakazoto/CenturionComputer/wiki)**
-* [Discord Chat](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat)
 
 **[Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company)**
 
@@ -57,3 +56,4 @@
 **[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
 * [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
 * [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
+* [Discord Chat](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat)
