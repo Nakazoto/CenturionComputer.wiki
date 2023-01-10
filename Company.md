@@ -97,11 +97,11 @@ The following is a list of known dealer locations, however this may not include 
   * Rumor is the employees liked the cop movie “The New Centurions”
 
 ## 1977 ~ 1978:
-* Steve Jobs and Bill Gates were at Comdex ’77 and approached Bud about implementing a GUI, however Bud declined
+* Steve Jobs and Bill Gates approached Bud at the [West Coast Computer Faire](https://en.wikipedia.org/wiki/West_Coast_Computer_Faire) about implementing a GUI, however Bud declined
 * The CPU5 was developed Steve Webking
-  * Much more evolved ISA based on AM2901 and microcode
-  * Two cards sandwiched together (like the FFC)
-* Jim McGee and Steve Pool were the OS Software engineers at around this time
+  * The CPU5 featured a much more evolved ISA based on the AM2901 using microcode
+  * It was constructed with two cards sandwiched together ([like the FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board))
+* Jim McGee and Steve Pool were the OS Software engineers around this time
  
 ## 1979:
 * The CPU6, developed by Steve WebKing, releases in the Centurion 6000 
