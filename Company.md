@@ -66,25 +66,32 @@ The following is a list of known dealer locations, however this may not include 
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
 
 ## 1974 ~ 1975:
-* Warrex was involved in some litigation with IBM in 1974, unsure as to what
+* Warrex was involved in some litigation [with IBM in 1974](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ads/Screen_Shot_2022-04-15_at_12.41.13_AM.png), unsure as to what
 
 ## 1975:
-* Ken Romaine joins Centurion as 6th employee and first non-family employee to 
+* Ken Romaine joins Centurion as 6th employee and first non-family employee
   * Ken worked with Centurion from August 1975 to March 1986
 * Warrex OEMed CPU1, 2, 3 and DMA cards from Fetter Data Systems and what we called the Hawk disk controller model “A” Disk Controller.
-  * The Fetter model “A” Hawk Disk Controller had design problems causing data to be written in the wrong disk sectors from time to time which forced Warrex to design our first PCB’s the DSK/AUT and DSK-II  ( p/n 1001 & pn 1002 ) to Read the Sector Address “before” writing data into a sector, no more data in the wrong sectors on the Hawk. ( Ken )
-* Warrex designed its first memory PCB to replace the ee200 4KB core memory & Fetter’s 16KB memory cards. 
-  * The Warrex 32KB memory p/n 1003 was a 4-layer PCB using TI’s 22 pin 4K bit DRAM memory chip. The 2nd engineering prototype 32K memory burned up damaging all DRAM chips because of a mod-wire error on the refresh timer circuit. 
-* Warrex designed its first 4-Port MUX, Parallel Printer Interface.
+  * Unclear as to the difference between the CPU1, 2, 3 and DMA cards from Fetter Data Systems and ElDorado Electrodat
+  * The Fetter model “A” Hawk Disk Controller had design problems causing data to occasionally be written in the wrong disk sectors
+  * This forced Warrex to design their first PCB’s the [DSK/AUT and DSK-II](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)  (p/n 1001 & pn 1002) 
+    * These would read the Sector Address “before” writing data into a sector, solving the problem
+* Warrex designed its first memory PCB to replace the EE200 4KB core memory & Fetter’s 16KB memory cards. 
+  * The Warrex 32KB memory board (p/n 1003) was a 4-layer PCB using TI’s 22 pin 4K bit DRAM memory chip.
+    * The 2nd engineering prototype 32K memory burned up damaging all DRAM chips because of a mod-wire error on the refresh timer circuit 
+* Warrex designed its first 4-Port MUX as well as Parallel Printer Interface
 
 ## 1976:
-* Warrex built its own wood cabinet tops and CRT tables in our woodworking shop.
-  * The shop caught fire and nearly bankrupted the company. We lost the CPU3 PCB artwork on the drafting  table at the time of the fire.
-  *As a result, Warrex designed replacement 4-layer PCBs for the CPU1, 2, 3 and DMA cards it had purchased from David Fetter at Fetter Data System. Now Warrex had its own CPU1, 2, 3 and DMA cards now on 4-layer PCB’s not 2-layer PCBs.
-* John Rex Warren killed in car crash
-  * Driving a 1975 C3 Corvette at triple digits through west Texas towards Odessa
-  * Vette had Firestone tires and Warren family got into legal battles with Firestone & GM
-  * Ken was supposed to join, but he had service calls in East TX that kept him to Midland / Odessa.  (whoa!)
+* Warrex built its own wood cabinet tops and CRT tables in their own dedicated woodworking shop
+  * The shop caught fire and nearly bankrupted the company
+    * The CPU3 PCB artwork was on the drafting table at the time of the fire and was subsequently lost in the fire
+  * As a result of the fire and loss of CPU3 artwork, Warrex designed replacement 4-layer PCBs for the CPU1, 2, 3 and DMA cards 
+    * These had been purchased from David Fetter at Fetter Data Systems
+  * Now Warrex had its own CPU1, 2, 3 and DMA cards now on 4-layer PCB’s not 2-layer PCBs
+* John Rex Warren was driving through west Texas when a tire blew and he was killed in a car crash
+  * John was driving a 1975 C3 Corvette at triple digits through west Texas towards Odessa
+  * The Vette had Firestone tires and the Warren family got into legal battles with Firestone & GM
+  * Ken Romaine was supposed to join John that night, but he had service calls in East TX that kept him to Midland / Odessa (whoa!)
 * After John’s death, the company name changed from Warrex to Centurion
   * Centurion is the “Guardian of the People’s Data” (according to Bud)
   * Rumor is the employees liked the cop movie “The New Centurions”
