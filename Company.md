@@ -13,6 +13,13 @@ After being sold to ZTRon and ZTron subsequently going bankrupt, Centurion was s
 
 Check out the full timeline below for a wild ride through the history of the company.
 
+# Key People to Building all this Information
+Everything here, and really, the large majority of information we have learned about the machine, is all thanks to a few key Centurion employees who have lent us their fantastic memory to help reconstruct the history of this company.
+* Ken Romaine: Field service engineer and manager (August 1975 to March 1986)
+* Dave Williams: Programmer and design engineer (September 1977 to May 1993)
+* Eric Lundquist: Programmer ()
+* Bud Smith: VP of Sales, CEO of Warrex and Ztron (1971 to 1986)
+
 # Warrex/Centurion/EDS-Centurion/ZTRON MFG-HQ Locations
 Below is a list of all the headquarter locations throughout Centurion's history. This list was possible due to Ken Romaine's stunningly good memory.
 
