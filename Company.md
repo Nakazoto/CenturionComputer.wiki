@@ -70,7 +70,7 @@ The following is a list of known dealer locations, however this may not include 
 * At some point in the early 1970s, Warrex relocated to Dallas, Texas
 * John Warren was a gifted programmer and wrote the random-access [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) (notably [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)))
 * Warrex needed hardware for their software and how they obtained that hardware is still a little murky
-  * We believe that Warrex approached David Fedder of Fedder Data Centers to purchase the CPU1, 2, 3 and DMA cards that made up the CPU4
+  * We believe that Warrex approached David Fedder of [Fedder Data Centers](https://trademarks.justia.com/722/43/fedder-data-centers-72243234.html) to purchase the CPU1, 2, 3 and DMA cards that made up the CPU4
   * These cards were being built by Fedder on license from [Eldorado Electrodata](http://www.bitsavers.org/pdf/eldoradoElectrodata/)
   * ElDorado had the EE200, which was a good piece of hardware, but they had no strong software for it so selling to Fedder and Warrex worked out
   * Warrex and ElDorado came to an agreement that allowed Warrex to license the hardware built by David Fedder for use in the first "Centurion" computers
