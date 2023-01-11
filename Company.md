@@ -1,5 +1,5 @@
 # Centurion Overview
-Warrex / Centurion had a very interesting business model backed by pretty capable hardware and application packages. What started as a small family startup by John Rex Warren and his brother-in-law Bud Smith, quickly grew into a large, capable minicomputer company employing at it's most approximately 300 people directly. The picture below shows, most notably, Bud Smith and John Warren on the right, standing in front of an early CPU4 system with a single Hawk drive. Unfortunately, John Warren lost his life in a high speed car accident just a few years into Centurion's run, after which Bud Smith became CEO.
+Warrex / Centurion had a very interesting business model backed by pretty capable hardware and application packages. What started as a small family startup by John Rex Warren and his brother-in-law Bud Smith, quickly grew into a large, capable minicomputer company employing at it's most approximately 300 people directly. The picture below shows from left to right, Terry Hall VP MFG., Henry Arnold III VP Eng., Bud Smith  VP. Sales  and John Rex Warren CEO, standing in front of an early CPU4 system with a single Hawk drive. Unfortunately, John Warren lost his life in a high speed car accident just a few years into Centurion's run, after which Bud Smith took over the reins as CEO.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/Terry-Henry-Bud-John.jpg)
 
@@ -68,12 +68,15 @@ The following is a list of known dealer locations, however this may not include 
 ## 1971 ~ 1973:
 * Warrex Computers created by John Rex Warren and his brother-in-law, Bud Smith in San Antonio, Texas
 * At some point in the early 1970s, Warrex relocated to Dallas, Texas
-* John Warren was a gifted programming and wrote the random-access [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) (notably [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)))
-* Warrex needed hardware for their software and so approached [Eldorado Electrodata](http://www.bitsavers.org/pdf/eldoradoElectrodata/) to use their hardware
-  * Eldorado had the EE200, which was a good piece of hardware, but they had no strong software for it
-  * Warrex and Eldorado came to an agreement that Warrex would license the hardware for use in the first "Centurion" computers
+* John Warren was a gifted programmer and wrote the random-access [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) (notably [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)))
+* Warrex needed hardware for their software and how they obtained that hardware is still a little murky
+  * We believe that Warrex approached David Fetter of Fetter Data Systems to purchase the CPU1, 2, 3 and DMA cards that made up the CPU4
+  * These cards were being built by Fetter on license from [Eldorado Electrodata](http://www.bitsavers.org/pdf/eldoradoElectrodata/)
+  * Eldorado had the EE200, which was a good piece of hardware, but they had no strong software for it so selling to Fetter and Warrex worked out
+  * Warrex and Eldorado came to an agreement that allowed Warrex to license the hardware built by David Fetter for use in the first "Centurion" computers
   * However, Eldorado couldn't stay solvent and went bankrupt, whereupon Warrex obtained the rights to hardware through litigation
-* The first CPU4 was released based on the [EE200](http://www.bitsavers.org/pdf/eldoradoElectrodata/ee200_Brochure_1972.pdf)
+  * Once Warrex had the rights to construct the EE200 hardware themselves, the relationship with Fetter Data Systems fell apart
+* The first CPU4 that Centurion used was heavily based on the [EE200](http://www.bitsavers.org/pdf/eldoradoElectrodata/ee200_Brochure_1972.pdf)
   * The EE200 had some random-access issues and required redesigning a bit to work better with Hawk
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
 
