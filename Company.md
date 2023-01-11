@@ -1,5 +1,17 @@
 # Centurion Overview
-Text.
+Warrex / Centurion had a very interesting business model backed by pretty capable hardware and application packages. What started as a small family startup by John Rex Warren and his brother-in-law Bud Smith, quickly grew into a large, capable minicomputer company employing at it's most approximately 300 people directly. The picture below shows, most notably, Bud Smith and John Warren on the right, standing in front of an early CPU4 system with a single Hawk drive. Unfortunately, John Warren lost his life in a high speed car accident just a few years into Centurion's run, after which Bud Smith became CEO.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/Terry-Henry-Bud-John.jpg)
+
+However, one of Centurion's strongest traits was it's dealer network. While Centurion Headquarters sold and maintained systems directly, they also had an extensive dealer network that would sell systems, build custom tailored application packages and maintain customer systems. Centurion's minicomputer systems were also often sold without monthly payment schedules, unlike other minicomputer manufacturers of the time. On top of all of that, the software was priced so competitively that it was often likened to being given away. As a result, the company was often just on the verge of bankruptcy several times throughout it's short tenure.
+
+Eventually Centurion got bought out by Ross Perot and EDS whereupon they continued to make Minicomputers as well as other machines at the behest of EDS. Unfortunately, a myriad of problems, including bad blood between Ross Perot and Bud Smith as well as a counterfeiting scandal, led to Centurion being sold off and eventually going bankrupt.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ads/centurion-purchase2.PNG)
+
+After being sold to ZTRon and ZTron subsequently going bankrupt, Centurion was sold to Cruze Computers who still currently hold the intellectual property rights to Centurion.
+
+Check out the full timeline below for a wild ride through the history of the company.
 
 # Warrex/Centurion/EDS-Centurion/ZTRON MFG-HQ Locations
 Below is a list of all the headquarter locations throughout Centurion's history. This list was possible due to Ken Romaine's stunningly good memory.
