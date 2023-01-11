@@ -70,12 +70,12 @@ The following is a list of known dealer locations, however this may not include 
 * At some point in the early 1970s, Warrex relocated to Dallas, Texas
 * John Warren was a gifted programmer and wrote the random-access [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) (notably [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)))
 * Warrex needed hardware for their software and how they obtained that hardware is still a little murky
-  * We believe that Warrex approached David Fetter of Fetter Data Systems to purchase the CPU1, 2, 3 and DMA cards that made up the CPU4
-  * These cards were being built by Fetter on license from [Eldorado Electrodata](http://www.bitsavers.org/pdf/eldoradoElectrodata/)
-  * Eldorado had the EE200, which was a good piece of hardware, but they had no strong software for it so selling to Fetter and Warrex worked out
-  * Warrex and Eldorado came to an agreement that allowed Warrex to license the hardware built by David Fetter for use in the first "Centurion" computers
-  * However, Eldorado couldn't stay solvent and went bankrupt, whereupon Warrex obtained the rights to hardware through litigation
-  * Once Warrex had the rights to construct the EE200 hardware themselves, the relationship with Fetter Data Systems fell apart
+  * We believe that Warrex approached David Fedder of Fedder Data Centers to purchase the CPU1, 2, 3 and DMA cards that made up the CPU4
+  * These cards were being built by Fedder on license from [Eldorado Electrodata](http://www.bitsavers.org/pdf/eldoradoElectrodata/)
+  * ElDorado had the EE200, which was a good piece of hardware, but they had no strong software for it so selling to Fedder and Warrex worked out
+  * Warrex and ElDorado came to an agreement that allowed Warrex to license the hardware built by David Fedder for use in the first "Centurion" computers
+  * However, ElDorado couldn't stay solvent and went bankrupt, whereupon Warrex obtained the rights to hardware through litigation
+  * Once Warrex had the rights to construct the EE200 hardware themselves, the relationship with Fedder Data Systems fell apart
 * The first CPU4 that Centurion used was heavily based on the [EE200](http://www.bitsavers.org/pdf/eldoradoElectrodata/ee200_Brochure_1972.pdf)
   * The EE200 had some random-access issues and required redesigning a bit to work better with Hawk
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
@@ -87,8 +87,7 @@ The following is a list of known dealer locations, however this may not include 
 * Ken Romaine joins Centurion as 6th employee and first non-family employee
   * Ken worked with Centurion from August 1975 to March 1986
 * Warrex OEMed CPU1, 2, 3 and DMA cards from Fetter Data Systems and what we called the Hawk disk controller model “A” Disk Controller.
-  * Unclear as to the difference between the CPU1, 2, 3 and DMA cards from Fetter Data Systems and ElDorado Electrodat
-  * The Fetter model “A” Hawk Disk Controller had design problems causing data to occasionally be written in the wrong disk sectors
+  * The Fedder model “A” Hawk Disk Controller had design problems causing data to occasionally be written in the wrong disk sectors
   * This forced Warrex to design their first PCB’s the [DSK/AUT and DSK-II](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)  (p/n 1001 & pn 1002) 
     * These would read the Sector Address “before” writing data into a sector, solving the problem
 * Warrex designed its first memory PCB to replace the EE200 4KB core memory & Fetter’s 16KB memory cards. 
