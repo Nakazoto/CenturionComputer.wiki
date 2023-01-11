@@ -27,7 +27,7 @@ The following is a list of known dealer locations, however this may not include 
 * San Antonio, Texas (A sister office of Warrex in the very early days, then became a Centurion Dealer)
 * Dallas, Texas
 * Ft. Worth, Texas
-* Temple, Texas
+* Temple, Texas - Centurion Computers of Central Texas, owned by an optometrist named Dr. Voss
 * Odessa, Texas
 * Victoria, Texas
 * Tulsa, Oklahoma
@@ -121,6 +121,9 @@ The following is a list of known dealer locations, however this may not include 
 * Single Board CMD drive controller with simple CRC checksum developed by David Williams
 * 8-Inch Wren Disk Drive W/Floppy Interface Developed by Tommy Atwood and David Williams
 * Centurion Reel to Reel Tape Drive interface developed by David Williams
+* Centurion gets a mention in the book “[The Soul of a New Machine](https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine)” by Tracy Kidder when they describe the big Vegas computer show COMDEX and seeing someone dressed as a Roman soldier at the Centurion booth
+  * Centurion had hired an actor to dress like a Roman Centurion for the show booth
+  * Eric L. recalls seeing the costume in someone's office at one time
  
 ## 1981 ~ 1982:
 * Early January 1982, EDS purchases Centurion for enough money to make Bud agree
@@ -135,10 +138,12 @@ The following is a list of known dealer locations, however this may not include 
   * Dual Floppy or 8 inch Drive with Floppy or 8 Inch Drive with 8 Inch Streaming Tape Drive
   * 64k, 128K, or 256k Memory Board - Steve Webking
   * The MicroPlus was sold to CUDNA Credit Unions
-*Centurion was also designing an Intel based PC for EDS that never made it to production
+* Centurion was also designing an Intel based PC for EDS that never made it to production
   * Engineering was told that EDS used it as leverage to get reduced pricing from IBM
-* Somewhere in here Centurion did a port of Unix to the CPU6
+* Somewhere in here Centurion did a port of [Unix](https://en.wikipedia.org/wiki/Unix) to the CPU6
   * However (as we recall) there wasn’t enough memory run any applications, all they could do was boot Unix
+  * Steve once mentioned to Eric L. that EDS was able to get Unix to boot on a CPU6 but the performance was not good so they quietly dropped the project
+* There was also an attempt to contract a [COBOL](https://en.wikipedia.org/wiki/COBOL) compiler to be written for the CPU6 that eventually was dropped
 * [Diag Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) for CPU5/6 designed and built (Hardware design by David Williams, software engineering by Terry Little, concept and specifications by Ken Romaine)
 
 # 1983 ~ 1984:
@@ -167,10 +172,14 @@ The following is a list of known dealer locations, however this may not include 
 * EDS sold hardware and software rights to ZTron just to be rid of it and the dealership base
 * ZTron began development of the CPU7
   * CPU7 was a Multibus-1 based system
+  * Multibus 1 allowed the use of third party developed cards including
+    * SCSI-I disk controller from InterPhase
+    * Buffered intelligent MUX card
+  * Dual AMD 2903 based CPU
   * 4M of Memory
   * Of the shelf controllers and backplane
   * Switching Power supply
- 
+
 ## 1985:
 * Perot had it in for Bud Smith, and waged a war of attrition against Bud
   * War was waged with incessant legal battles over minor things
