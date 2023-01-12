@@ -16,7 +16,7 @@ Check out the full timeline below for a wild ride through the history of the com
 # Key People to Building all this Information
 Everything here, and really, the large majority of information we have learned about the machine, is all thanks to a few key Centurion employees who have lent us their fantastic memory to help reconstruct the history of this company.
 * Ken Romaine: Field service engineer and manager (August 1975 to March 1986)
-* Dave Williams: Programmer and design engineer (September 1977 to May 1993)
+* David Williams: Programmer and design engineer (September 1977 to May 1993)
 * Eric Lundquist: Programmer ()
 * Bud Smith: VP of Sales, CEO of Warrex and Ztron (1971 to 1986)
 
@@ -130,9 +130,15 @@ The following is a list of known dealer locations, however this may not include 
 * Centurion attends large minicomputer seminar in California
   * They did well with good software packages and strong hardware
   * EDS was in attendance and first heard of Centurion here
-* Smart MUX cards developed (date?)
-  * AM2901 based MUX cards that allowed up to 16(?) serial connections per card (never completed)
-  * 56 bit Fire-Code Checksum CMD Drive Controller Developed (7 or 8 board set) by Bobby Christenson and Tommy Atwood
+* Smart MUX cards development began
+  * AM2901 based MUX cards that allowed up to 16(?) serial connections per card
+  * The smart MUX cards unfortunately were too cost prohibitive and were never completed
+* In response to the failed Smart MUX cards, David Williams developed an 8-port MUX card
+  * Two [4 port MUX boards](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) were combined onto a single board
+  * The programmable baud rate circuitry was stripped out to fit the 8 [UARTs](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter)
+  * Port 3 and Port 7 had DIP switches to toggle the baud rate for printers
+  * Ports 0, 1, 2, 4, 5, and 6 were all hardwired thru jumpers to 9600 baud
+* 56 bit Fire-Code Checksum CMD Drive Controller Developed (7 or 8 board set) by Bobby Christenson and Tommy Atwood
  
 ## 1980:
 * The chassis design changed to get UL certification
