@@ -14,6 +14,10 @@ The relationship between CDI, Eldorado and Warrex (Centurion) remains a bit of a
 
 Warrex rebranded as Centurion and in turn were purchased by EDS.
 
+# Known Cards
+This is a list of currently all known cards, though only we only have detailed information on a portion of these.
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/KnownCards.png)
+
 # CPU
 There were several different revisions of hardware used by Centurion throughout the years. 
 
