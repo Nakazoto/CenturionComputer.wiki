@@ -15,7 +15,7 @@ The relationship between CDI, Eldorado and Warrex (Centurion) remains a bit of a
 Warrex rebranded as Centurion and in turn were purchased by EDS.
 
 # Known Cards
-This is a list of currently all known cards, though only we only have detailed information on a portion of these.
+This is a list of currently all known cards, though we only have detailed information on a portion of these.The part number of the card indicates the chronological design. For example, card 01001 is the DSK/AUT card and was the very first card that Centurion designed. Card 01133 is the CMD card and was the 133rd unique Centurion designed card. Every PCB designed got a part number, including the PCBs for the front panel or any equipment that wasn't in the card cage. 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/KnownCards.png)
 
 # CPU
