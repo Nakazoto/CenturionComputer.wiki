@@ -76,7 +76,7 @@
 * [Finch Floppy Controller card](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) designed by Tommy Atwood and David Williams
 * Centurion Reel to Reel Tape Drive interface developed by David Williams
 * Centurion gets a mention in the book “[The Soul of a New Machine](https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine)” by Tracy Kidder when they describe the big New York computer show
-  * "_But I saw many other names, passing by. Among others, I saw Centronics, Nortronics, Key Tronic, Tektronix and also General Robotics. There were Northern Telecomand Infoton and Centurion, which had a fellow dressed as a Roman soldier standing by its booth._" - Tracy Kidder
+  * "_But I saw many other names, passing by. Among others, I saw Centronics, Nortronics, Key Tronic, Tektronix and also General Robotics. There were Northern Telecom and Infoton and Centurion, which had a fellow dressed as a Roman soldier standing by its booth._" - Tracy Kidder
   * Centurion had hired an actor to dress like a Roman Centurion for the show booth
   * Eric L. recalls seeing the costume in someone's office at one time
  
