@@ -146,14 +146,14 @@ The following is a list of known dealer locations, however this may not include 
   * This process was a bit long and convoluted because Bud wanted to protect his employees
   * Bud particularly wanted to protect Centurion dealers.
 * Single Board CMD drive controller with simple CRC checksum developed by David Williams
-* 8-Inch Wren Disk Drive W/Floppy Interface Developed by Tommy Atwood and David Williams
+* [Finch Floppy Controller card](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) designed by Tommy Atwood and David Williams
 * Centurion Reel to Reel Tape Drive interface developed by David Williams
 * Centurion gets a mention in the book “[The Soul of a New Machine](https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine)” by Tracy Kidder when they describe the big Vegas computer show COMDEX and seeing someone dressed as a Roman soldier at the Centurion booth
   * Centurion had hired an actor to dress like a Roman Centurion for the show booth
   * Eric L. recalls seeing the costume in someone's office at one time
  
 ## 1981 ~ 1982:
-* Early January 1982, EDS purchases Centurion for enough money to make Bud agree
+* Early January 1981, EDS purchases Centurion for enough money to make Bud agree
 * During this time Centurion grew to be quite large, totaling 300? Employees
 * The CPU6 was still going strong being further developed by Steve Webking
   * AM2901 based architecture with 56-bit microword
