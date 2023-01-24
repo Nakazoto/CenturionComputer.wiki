@@ -223,8 +223,8 @@ The following is a list of known dealer locations, however this may not include 
   * The CPU9 was simple a cleaning up and streamlining the microcode of the CPU7, and represented a 30 to 40 percent increase in speed over the CPU7
   * The CPU7 was designed by an engineering firm in Houston using tools that optimize completing the project expeditiously and not for product performance
   * The only real difference in the CPU6 and CPU7 electrically was the bus interface and how memory was accessed
-*The OS saw major changes due to a change from 400 byte sectors to 512 byte sectors
-*A reverse compiler for the CPU7 microcode was developed by David Williams
+* The OS saw major changes due to a change from 400 byte sectors to 512 byte sectors
+* A reverse compiler for the CPU7 microcode was developed by David Williams
 
 ## 1987:
 * Centurion Dealers Computer Corporation (CDCC) was moved to Knoxville Tn.
