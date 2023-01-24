@@ -145,10 +145,11 @@ The following is a list of known dealer locations, however this may not include 
 * Bud Smith met with an EDS representative who started the process of buying Centurion
   * This process was a bit long and convoluted because Bud wanted to protect his employees
   * Bud particularly wanted to protect Centurion dealers.
-* Single Board CMD drive controller with simple CRC checksum developed by David Williams
+* Two board/Single Board [CMD drive controller](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) with simple CRC checksum developed by David Williams
 * [Finch Floppy Controller card](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) designed by Tommy Atwood and David Williams
 * Centurion Reel to Reel Tape Drive interface developed by David Williams
-* Centurion gets a mention in the book “[The Soul of a New Machine](https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine)” by Tracy Kidder when they describe the big Vegas computer show COMDEX and seeing someone dressed as a Roman soldier at the Centurion booth
+* Centurion gets a mention in the book “[The Soul of a New Machine](https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine)” by Tracy Kidder when they describe the big New York computer show
+  * "_But I saw many other names, passing by. Among others, I saw Centronics, Nortronics, Key Tronic, Tektronix and also General Robotics. There were Northern Telecomand Infoton and Centurion, which had a fellow dressed as a Roman soldier standing by its booth._" - Tracy Kidder
   * Centurion had hired an actor to dress like a Roman Centurion for the show booth
   * Eric L. recalls seeing the costume in someone's office at one time
  
