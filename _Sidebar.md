@@ -1,6 +1,7 @@
 **[Home](https://github.com/Nakazoto/CenturionComputer/wiki)**
 
 **[Company](https://github.com/Nakazoto/CenturionComputer/wiki/Company)**
+* [Timeline](https://github.com/Nakazoto/CenturionComputer/wiki/Timeline)
 
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
