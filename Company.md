@@ -173,7 +173,7 @@ The following is a list of known dealer locations, however this may not include 
 * There was also an attempt to contract a [COBOL](https://en.wikipedia.org/wiki/COBOL) compiler to be written for the CPU6 that eventually was dropped
 * [Diag Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) for CPU5/6 designed and built (Hardware design by David Williams, software engineering by Terry Little, concept and specifications by Ken Romaine)
 
-# 1983 ~ 1984:
+## 1983 ~ 1984:
 *Bad blood starts to form between Bud and Ross Perot
   * Ross wanted to shift Centurion to pure GM work
   * That would screw all the Centurion dealers
