@@ -102,21 +102,28 @@
 * [Diag Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) for CPU5/6 designed and built (Hardware design by David Williams, software engineering by Terry Little, concept and specifications by Ken Romaine)
 
 ## 1983 ~ 1984:
-*Bad blood starts to form between Bud and Ross Perot
-  * Ross wanted to shift Centurion to pure GM work
-  * That would screw all the Centurion dealers
-* Bud and Ross met on a weekly basis and the meetings got worse and worse
-* Finally, Bud quit in a fit of anger and that really pissed Ross Perot off
 * 8-Port Mux board developed by David Williams
 
 ### The Counterfeiting Scandal:
 * This was a period in which Centurion came to head with some nefarious entities who were selling knockoff Centurions that would ultimately lead to Centurion's bankruptcy
-  * First counterfeit system seen in Tulsa, OK office and reported to EDS management around 1984
-  * First counterfeit circuit boards showed up in the EDS-Centurion repair depot
+
+  *Bad blood starts to form between Bud and Ross Perot
+    * Ross wanted to shift Centurion to pure GM work
+    * That would screw all the Centurion dealers
+  * Bud and Ross met on a weekly basis and the meetings got worse and worse
+  * Finally, Bud quit in a fit of anger and that really pissed Ross Perot off
+  * Bud starts his own company called ZTron
+  * Around this time, Jim McGee quits Centurion/EDS, but carries a disk pack filled with OS and Application source code
+  * Jim sells this pack to Bud at ZTron, who starts reverse engineering
+    * The goal of reverse engineering was to fix problems that plagued the OS
+    * For example, the OS was updated to use 512 byte sectors instead of 400 byte sectors
+    * They also fixed buffering issues with the OS
+  * The first counterfeit system is seen in the Tulsa, OK office and reported to EDS management around 1984
+  * The first counterfeit circuit boards showed up in the EDS-Centurion repair depot
   * Counterfeit PCBs came from the Ft. Worth dealer for a Dallas area customer system
   * EDS starts looking into the counterfeiting problems
   * Some of the Centurion “PCB vendors” were selling blank PCB’s to people at a Centurion dealer to build systems.
-  * The dealer would solder the PCBs up at home, put into generic case with a Hawk and sell
+  * The dealer would solder the PCBs up, put them into a generic case with a Hawk and sell
   * Once enough proof was found, Ross Perot rained down hellfire
   * Centurion had to remove all counterfeit cards and replace with genuine cards
   * All counterfeit cards were taken by EDS and presumed to have been destroyed
