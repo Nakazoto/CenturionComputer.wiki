@@ -107,7 +107,7 @@
 ### The Counterfeiting Scandal:
 * This was a period in which Centurion came to head with some nefarious entities who were selling knockoff Centurions that would ultimately lead to Centurion's bankruptcy
 
-  *Bad blood starts to form between Bud and Ross Perot
+  * Bad blood starts to form between Bud and Ross Perot
     * Ross wanted to shift Centurion to pure GM work
     * That would screw all the Centurion dealers
   * Bud and Ross met on a weekly basis and the meetings got worse and worse
