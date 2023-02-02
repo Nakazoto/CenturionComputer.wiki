@@ -4,7 +4,7 @@ The following is a list of all new software that we have written for the Centuri
 ### CED (Centurion Editor)
 The Centurion Editor is a wonderful replacement for the very difficult to use [KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ). CED is incredibly intuitive and easy to use and has been an absolute lifesaver. It is now my go to text editing program on the Centurion.
 
-[For more information on CED and how to use it, click this link.](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
+For more information on CED and how to use it, [click this link.](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/Screenshots/CED.jpg)
 
@@ -86,7 +86,7 @@ Author: Ren14500
 * [CPL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/sieve.cepl)
 
 ### WDOG (Watchdog Timer)
-When programming the Project Euler program, we ran into a problem with the program taking to long and tripping a watchdog timer. To circumvent this, we drew a little spinning slash mark that performed a service call and kept the timer happy. However, this is not the best way to tackle this problem. To see what was the most efficient, Ren wrote a short program that tested how long different service calls. Running SVC(7) is by far the most efficient and requires the least amount of clock cycles to keep the watchdog happy.
+When programming the Project Euler program, we ran into a problem with the program taking too long and tripping a watchdog timer. To circumvent this, we drew a little spinning slash mark that performed a service call and kept the timer happy. However, this is not the best way to tackle this problem. To see what was the most efficient, Ren wrote a short program that tested how long different service calls. Running SVC(7) is by far the most efficient and requires the least amount of clock cycles to keep the watchdog happy.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/Screenshots/WDOG.jpg)
 
