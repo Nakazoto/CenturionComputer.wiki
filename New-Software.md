@@ -65,6 +65,14 @@ This is a short and simple utility that prints the depressed key as well as the 
 Author: Ren14500
 * [CPL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/keycodes.cepl)
 
+### MUXGEN (MUX Settings Generator)
+This a JCL utility to program an individual MUX port for a specific baud rate and serial data format. Each serial port on the MUX card is fully programmable with regards to number of data bits, parity, stop bits and baud rate. But, it is a little convoluted to set that up and requires looking up specific values in the CPU6 Programmer's Manual. This script simplifies the process by asking the user for the specific values and then automatically runs the required utility.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/Screenshots/MUXGEN.jpg)
+
+Author: Usagi Electric
+* [JCL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/muxgen.jcl)
+
 ### PE01 (Project Euler 01)
 This was a programming exercise to learn the ins and outs of programming in CPL. This particular problem asks to find the sum of all multiples of 3 or 5 below 1000. Because this is quite an intense brute force calculation, there are some interesting requirements, notably the need to perform a service call to prevent a watchdog timer from timing out. The method we used in this program looks cool, but is not the appropriate way to tackle this problem.
 
@@ -73,7 +81,7 @@ For more information on why we programmed it this way, check out [this video](ht
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/Screenshots/PE01.jpg)
 
 Author: Usagi Electric
-* [JCL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/PE01.cepl)
+* [CPL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/PE01.cepl)
 
 ### SIEVE (The Sieve of Eratosthenes)
 This a pure CPL program written for Dave Plummer's programming language drag race series. CPL is incredibly slow for this kind of calculation however because it does not feature any bit manipulation. The program would be much, much faster if programmed directly in assembly, but as the challenge called for a programming language, this implementation was kept as strictly CPL.
