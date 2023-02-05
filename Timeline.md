@@ -86,12 +86,12 @@
     * The 2nd engineering prototype 32K memory burned up damaging all DRAM chips because of a mod-wire error on the refresh timer circuit (otherwise known as Ken's smoke test)
 * Warrex designed its first 4-Port MUX as well as Parallel Printer Interface
 ## 1976:
-* Centurion moves into the old Daltile building at Coit and Central, Dallas, TX
 * Warrex built the wood cabinet tops and sides, as well as the CRT tables in their own dedicated woodworking shop 
-  * The shop caught fire and nearly bankrupted the company 
+  * The shop caught fire and nearly bankrupted the company in early 1976
     * Some CPU4 PCB artwork was on the drafting table at the time of the fire and was subsequently lost in the fire
   * As a result of the fire and loss of the artwork, Warrex designed replacement 4-layer PCBs for the CPU1, 2, 3 and DMA cards 
   * Now Warrex had its own CPU1, 2, 3 and DMA cards now on 4-layer PCB’s not 2-layer PCBs
+* Centurion moves into the old Daltile building at Coit and Central, Dallas, TX
 * John Rex Warren was driving through west Texas when a tire blew and he was killed in a car crash 
   * John was driving a 1975 C3 Corvette at triple digits through west Texas heading from Odessa to Midland
     * John had an old girlfriend in Midland he wanted to visit
