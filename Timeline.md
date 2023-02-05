@@ -9,7 +9,7 @@
 * Warrex Computers was incorporated with John, Bud and Bud’s sister as the co-founders
   * John was a notoriously sketchy person however, often using company funds to buy himself fancy toys, or spending time with one of his many girlfriends
 ## 1972:
-* John meets with Terry Little, Henry Arnold and Bob Wohlander in San Antonio, who were ex-Litton employees
+* John meets with Terry Hall, Henry Arnold and Bob Wohlander in San Antonio, who were ex-Litton employees
 * Terry knew manufacturing, Henry and Bob knew engineering, John knew programming and Bud knew business and marketing
   * This combination of skills allowed Warrex to get off the ground 
 * At some point in the early 1970s, Warrex relocated to Dallas, Texas
