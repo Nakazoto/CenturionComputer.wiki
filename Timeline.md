@@ -55,8 +55,8 @@
   * CPU: Modified EE200 CPU cards + DMA card
   * Memory: 4k core Fedder built 16k DRAM
   * Storage: 9427 Hawk and Sykes tape compatible
-  * Communication: 4-Port MUX  110-9600 baud  over RS-232 using a 9 pin connector
-  * Peripherals: ADDS-580 Terminal and Centronics 101 Printer using parallel interface
+  * Communication: Typewriter interface
+  * Peripherals: Typewriter (Selectric?) and Centronics 101 Printer using parallel interface
 ## 1974:
 * In late 1973/early 1974 Warrex joined a trade show in El Paso, debuting the CPU4 system
   * Warrex was the only vendor using the Hawk
@@ -68,7 +68,7 @@
 * Warrex starts selling Centurion computers all over the state of Texas
 * Bud Smith is working very closely with CDC to continue receiving drives
   * At one point, Bud sold two systems, but only had one Hawk drive
-  * They would install it for two weeks at one customer’s location, then say it had a problem, and carry it over to the other customer’s location for two weeks
+  * They would install it for a few days at one customer’s location, then say it had a problem, and carry it over to the other customer’s location for a few days
   * They kept up this lie of Hawk “problems” to share the drive between two customers long enough to get a second drive
 * As the company grew and demand for systems increased, they needed more space
   * They moved to their location on Arapaho
@@ -82,7 +82,7 @@
     * These would read the Sector Address “before” writing data into a sector, solving the problem
 * Warrex designed its first memory PCB to replace the EE200 4KB core memory & Fetter’s 16KB memory cards. 
   * The Warrex 32KB memory board (p/n 1003) was a 4-layer PCB using TI’s 22 pin 4K bit DRAM memory chip. 
-    * The 2nd engineering prototype 32K memory burned up damaging all DRAM chips because of a mod-wire error on the refresh timer circuit
+    * The 2nd engineering prototype 32K memory burned up damaging all DRAM chips because of a mod-wire error on the refresh timer circuit (otherwise known as Ken's smoke test)
 * Warrex designed its first 4-Port MUX as well as Parallel Printer Interface
 ## 1976:
 * Warrex built the wood cabinet tops and sides, as well as the CRT tables in their own dedicated woodworking shop 
