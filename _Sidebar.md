@@ -60,6 +60,7 @@
 
 **[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
 * [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
-* [A Photo Journey](https://github.com/Nakazoto/CenturionComputer/wiki/A-Photo-Journey)
+* [Promo Photos](https://github.com/Nakazoto/CenturionComputer/wiki/Promo-Photos)
+* [Behind the Scenes Photos](https://github.com/Nakazoto/CenturionComputer/wiki/BTS-Photos)
 * [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
 * [Discord Chat](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat)
