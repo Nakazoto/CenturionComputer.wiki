@@ -38,8 +38,8 @@
 
 ## 1973:
 * Bob Christensen (BC) and Steve Webking get hired sometime around early 1973 for engineering work
-* At this point, the Control Data Corporation (CDC) 9427 Hawk drive is the wave of the future
-  * The 9427 is the precursor to the 9427H used in our Centurion system
+* At this point, the [Control Data Corporation (CDC)](https://en.wikipedia.org/wiki/Control_Data_Corporation) [9427 Hawk drive](http://www.bitsavers.org/pdf/cdc/discs/hawk/) is the wave of the future
+  * The 9427 is the precursor to the [9427H used in our Centurion system](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
   * It features 10MB of storage, 5MB removable and 5MB fixed
   * The platters spin at near 3,000 RPM and seek times are lightning fast
 ### The First Warrex/Centurion Computer
@@ -48,7 +48,7 @@
   * The EE200 had some random-access issues and required redesigning a bit to work better with Hawk
   * DMA access was also necessary and so a fourth board was dedicated to that (unclear as to who was supplying the DMA boards at this time)
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
-* Warrex built a fake case that looked fancy and got a beautiful model (Jan Gibson) to pose with it on the steps of the capital (this brochure specifically)
+* Warrex built a fake case that looked fancy and got a beautiful model (Jan Gibson) to pose with it on the steps of the capital ([this brochure specifically](https://raw.githubusercontent.com/Nakazoto/CenturionComputer/main/Reference/Original%20Brochure/WARREX.jpg))
   * This photo and brochure was used as a bargaining tool to build a line of credit with CDC for Hawk Drives
 * CDC gave Warrex a $200,000 line of credit
 * Warrex started selling the first CPU4 systems
@@ -93,7 +93,7 @@
   * John was driving a 1975 C3 Corvette at triple digits through west Texas heading from Odessa to Midland
     * John had an old girlfriend in Midland he wanted to visit
     * The police estimated at least 140 MPH
-  * The Vette had Firestone tires and the Warren family got into legal battles with Firestone & GM
+  * The Vette had [Firestone tires](https://www.nytimes.com/1978/08/06/archives/battle-rages-over-recall-of-firestone-500s-firestone-fights-against.html) and the Warren family got into legal battles with Firestone & GM
   * Ken Romaine was supposed to join John that night, but he had service calls in East TX that kept him to Midland / Odessa (whoa!)
 * After John’s death, the company name changed from Warrex to Centurion 
   * Centurion is the “Guardian of the People’s Data” (according to Bud)
@@ -134,7 +134,7 @@
   * Eric L. recalls seeing the costume in someone's office at one time
 * In November of 1980, Centurion was in Las Vegas for a convention and around 30 Centurion employees were staying at the MGM Grand Hotel
   * A refrigerated pastry display case on the first floor malfunctioned and caught fire
-  * The fire quickly grew and the MGM fire became the deadliest disaster in Nevada history, killing 85 people
+  * The fire quickly grew and the MGM fire became the [deadliest disaster in Nevada history](https://en.wikipedia.org/wiki/MGM_Grand_fire), killing 85 people
   * Bud was fortunately still awake and managed to get out with his wife, as did all the other Centurion employees
 ### The EDS Buyout Begins
 * In late 1980, Bud Smith goes to a venture capital conference in California
@@ -151,7 +151,7 @@
     * Bud’s primary focus is to protect his dealer network, which is now quite large
     * Perot claims he wants to just help Centurion grow without changing anything
 * Negotiations lasted for approximately three months
-  * During the negotiations, Bud dealt almost exclusively with Bill Gayden
+  * During the negotiations, Bud dealt almost exclusively with [Bill Gayden](https://www.dignitymemorial.com/obituaries/dallas-tx/william-gayden-10893932)
   * They would meet multiple times per week at a high-scale French restaurant to hammer out the deal
   * Centurion was estimated by EDS to be valued at around 15 million USD
 ## 1981 ~ 1982:
@@ -181,7 +181,7 @@
 * [Diag Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) for CPU5/6 designed and built (Hardware design by David Williams, software engineering by Terry Little, concept and specifications by Ken Romaine)
 ### Things Turn Sour:
 * One day in 1981, Bud pulls into the parking lot and there’s a beat up truck in his parking spot
-  * He strolls in trying to find to kick out to get his spot back and Frank Furr is in his office
+  * He strolls in trying to find to kick out to get his spot back and [Frank Furr](https://www.legacy.com/us/obituaries/dfw/name/richard-furr-obituary?id=18115941) is in his office
   * Frank has been appointed Chairmen of the Board for Centurion
   * Frank slowly usurps control of Centurion from Bud, changing things internally little by little
     * Forcing employees to wear specific uniforms
