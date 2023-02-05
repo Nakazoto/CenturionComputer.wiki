@@ -18,6 +18,7 @@ Here is an original brochure for the Centurion from 1983.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Original%20Brochure/Brochure_p2_3.jpg)
 
 ## Entire CPU5-era Lineup
+This is the entire Centurion lineup during, I believe, the CPU5 era. Some of these models are really interesting, like the series 200 which uses an IBM Selectric Typewriter, or the V-D which has four 20MB Pertec drives for 80MB of storage!
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Original%20Brochure/Centurion_100.jpg)
 
@@ -40,6 +41,7 @@ Here is an original brochure for the Centurion from 1983.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Original%20Brochure/Centurion_VD.jpg)
 
 ## EDS-Centurion Brochures
+The are late CPU6 advertisements from during the EDS period of Centurion's history. Notably, this shows the MicroPlus, a desktop sized Centurion that still used the same full sized cards of the CPU6 machine.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Original%20Brochure/LateCentAd1.jpg)
 
