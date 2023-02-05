@@ -242,7 +242,7 @@
 * The first counterfeit circuit boards showed up in the EDS-Centurion repair depot
 * Counterfeit PCBs came from the Ft. Worth dealer for a Dallas area customer system
 * EDS starts looking into the counterfeiting problems
-* As best as we can tell, this is how the counterfeit machines came to be (this may be hilariously incorrect or pinpoint perfect, we really have no way of knowing for sure)
+* As best as we can tell, this is how the counterfeit machines came to be (_this may be hilariously incorrect or pinpoint perfect, we really have no way of knowing for sure_)
   * Terry Hall had received permission from Frank Furr to build CPU4 PCBs separate of the main Centurion lineup for testing
   * Terry was good friends with George Weatherford, who produced the PCB blanks
   * Terry was also a good friend with Dub McCabe who was a dealer up in Oklahoma
@@ -254,7 +254,7 @@
   * Centurion had to remove all counterfeit cards and replace with genuine cards
   * All counterfeit cards were taken by EDS and presumed to have been destroyed
 ## 1985:
-* Note: There is some heavy speculation here based on what I have heard from multiple people, what is written may be true, false or somewhere in-between
+* Note: _There is some heavy speculation here based on what I have heard from multiple people, what is written may be true, false or somewhere in-between_
 * I believe it was at this point a few things happened that really pissed Perot off
   * Bud left, betraying Perot and the work they had put into Centurion together
   * Bud defeated Perot in court regarding the no-compete clause
