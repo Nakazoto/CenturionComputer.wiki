@@ -25,8 +25,7 @@
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
 **[Post Centurion Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Post-Centurion-Hardware)**
-* [CPU7, CPU9, CPU10](https://github.com/Nakazoto/CenturionComputer/wiki/CPU7-CPU9-CPU10)
-* [x86 Based System](https://github.com/Nakazoto/CenturionComputer/wiki/x86-Based-System) 
+* [CPU7, CPU9, CPU10, x86](https://github.com/Nakazoto/CenturionComputer/wiki/CPU7-CPU9-CPU10)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [WIPL and LOAD](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD)
