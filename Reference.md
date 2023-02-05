@@ -4,7 +4,7 @@ This section is dedicated to collating any official reference material we come a
 
 * [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Original%20Brochure/Brochure_p1.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Original%20Brochure/Brochure_p1_4.jpg)
 
 * [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
 
