@@ -58,6 +58,7 @@
   * Communication: Typewriter interface
   * Peripherals: Typewriter (Selectric?) and Centronics 101 Printer using parallel interface
 ## 1974:
+* Warrex moves into a building off North Central and Arapahoe, Richardson, TX
 * In late 1973/early 1974 Warrex joined a trade show in El Paso, debuting the CPU4 system
   * Warrex was the only vendor using the Hawk
   * The lightning fast drive combined with John’s powerful applications meant that Warrex absolutely killed it at the show
@@ -85,6 +86,7 @@
     * The 2nd engineering prototype 32K memory burned up damaging all DRAM chips because of a mod-wire error on the refresh timer circuit (otherwise known as Ken's smoke test)
 * Warrex designed its first 4-Port MUX as well as Parallel Printer Interface
 ## 1976:
+* Centurion moves into the old Daltile building at Coit and Central, Dallas, TX
 * Warrex built the wood cabinet tops and sides, as well as the CRT tables in their own dedicated woodworking shop 
   * The shop caught fire and nearly bankrupted the company 
     * Some CPU4 PCB artwork was on the drafting table at the time of the fire and was subsequently lost in the fire
@@ -110,8 +112,8 @@
   * It was constructed with two cards sandwiched together ([like the FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board))
 * Jim McGee and Steve Pool were the OS Software engineers around this time
 ## 1979:
+* Centurion moves to a building at 1780 JayEll Dr, Richardson, TX
 * The CPU6, developed by Steve WebKing, releases in the Centurion 6000
-* Centurion Moves to JayEll Dr, from Sherman Dr. in Richardson.
 * Centurion attends large minicomputer seminar in California 
   * They did well with good software packages and strong hardware
   * EDS was in attendance and first heard of Centurion here
@@ -198,6 +200,7 @@
   * Bud hangs in with Centurion through all of 1982, trying to save the dealers
     * But also trying to save the millions of dollars he will lose if he quits early
 ## 1983 ~ 1984:
+* In 1984 EDS-Cent. software team moves to Glenview & Arapahoe, Richardson, TX
 * 8-Port Mux board developed by David Williams
 ### Betrayals and Bad Blood:
 * This is the start of a sequence of unfortunate events and decisions that led to Centurion's bankruptcy
@@ -205,6 +208,7 @@
 * In the meantime, Frank Furr is undermining Bud and offloading dealers
   * Many dealers got screwed by EDS but still felt loyalty to Bud, this is important later
 * Bud, distancing himself from EDS/Centurion creates a new company called ZTron
+  * ZTron is located at Bethany Drive, Allen, Texas
   * ZTron doesn’t have any products or anything to sell yet
   * Bud is envisioning the next system he can build and how to leverage the dealers screwed by EDS
 * Finally, Bud quit in a fit of anger and that really pissed Ross Perot off
