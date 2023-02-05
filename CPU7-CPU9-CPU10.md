@@ -7,6 +7,7 @@ LINEUP PICTURES
 
 ## CPU7
 The CPU7 system was the only system they succesfully built as far as I know. Here are some basic specs on the CPU7 models:
+
 * CPU7 was a Multibus-1 based system
 * Multibus 1 allowed the use of third party developed cards including  
   * SCSI-I disk controller from InterPhase
@@ -23,12 +24,14 @@ ZTron ultimately went bankrupt due to massive litigation from EDS for... reasons
 
 ## CPU9
 CPU8 was skipped for marketing reasons as it sounded a little too home computer. The CPU9 featured the following:
+
 * The CPU9 was simple a cleaning up and streamlining the microcode of the CPU7, and represented a 30 to 40 percent increase in speed over the CPU7
   * The CPU7 was designed by an engineering firm in Houston using tools that optimize completing the project expeditiously and not for product performance
 * The only real difference in the CPU7 and CPU9 electrically was the bus interface and how memory was accessed
 * The OS saw major changes due to a change from 400 byte sectors to 512 byte sectors
 
 We believe that one of these pictured is the CPU9. Other than these ultra low-resolution photos, we don't have any material for the Cruze Computers era machines.
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/NewCent.jpg)
 
 ## CPU10
@@ -40,10 +43,12 @@ After the CPU9 development on the CPU10 started, featuring the following:
 * Some Instruction set enhancement
 
 We believe that one of these pictured is the CPU10. Other than these ultra low-resolution photos, we don't have any material for the Cruze Computers era machines.
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/NewCent.jpg)
 
 ## x86 Port
 By coincidence, the Centurion instruction set was surprisingly similar to the x86 instruction set, which meant it was possible to essentially port the entire Centurion operating system and application suite over to x86. David Williams and Jim Lemmee were in charge of the port and managed the following:
+
 * All drivers for new PC and Multibus interfaces implemented
 * All operating system modules ported to x86
 * Integer operations w/wo 80287 implemented
@@ -54,4 +59,5 @@ By coincidence, the Centurion instruction set was surprisingly similar to the x8
     * Multiple users using a network of PCs
     * Multi-bus 1 using the 80286 w/wo the 80287
 * Many enhancements to CPL to give it more C functionality
+
 At this point, the hardware side of Centurion was retired completely and no new hardware has been produced since. A version of this port is still in use by two customers of Cruze Computers, now headed up by Byron Williamson. 
