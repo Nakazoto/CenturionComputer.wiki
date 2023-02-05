@@ -9,11 +9,15 @@ These are a collection of photos taken by or of Centurion employees and gear thr
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Bud%20Pics/Work4.jpg)
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/Warrex-1975-1976.jpg)
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/024.jpg)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Bud%20Pics/Variants.jpg)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Bud%20Pics/Rand7.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/Terry-Henry-Bud-John.jpg)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Bud%20Pics/Rand6.jpg)
 
