@@ -41,22 +41,22 @@
 * At this point, the [Control Data Corporation (CDC)](https://en.wikipedia.org/wiki/Control_Data_Corporation) [9427 Hawk drive](http://www.bitsavers.org/pdf/cdc/discs/hawk/) is the wave of the future
   * The 9427 is the precursor to the [9427H used in our Centurion system](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
   * It features 10MB of storage, 5MB removable and 5MB fixed
-  * The platters spin at near 3,000 RPM and seek times are lightning fast
+  * The platters spin at 2,400 RPM and seek times are lightning fast
 ### The First Warrex/Centurion Computer
 * John Warren started writing the random-access [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System) (notably [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)))
 * Getting the EE200 based hardware to work with the Hawk drive proved difficult
   * The EE200 had some random-access issues and required redesigning a bit to work better with Hawk
-  * DMA access was also necessary and so a fourth board was dedicated to that (unclear as to who was supplying the DMA boards at this time)
+  * DMA access was also necessary and so a fourth board was dedicated to that (supplied by David Fedder)
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
-* Warrex built a fake case that looked fancy and got a beautiful model (Jan Gibson) to pose with it on the steps of the capital ([this brochure specifically](https://raw.githubusercontent.com/Nakazoto/CenturionComputer/main/Reference/Original%20Brochure/WARREX.jpg))
+* Warrex built a fake case that looked fancy and got a beautiful model (Jan Gibson) to pose with it at SMU ([this brochure specifically](https://raw.githubusercontent.com/Nakazoto/CenturionComputer/main/Reference/Original%20Brochure/WARREX.jpg))
   * This photo and brochure was used as a bargaining tool to build a line of credit with CDC for Hawk Drives
 * CDC gave Warrex a $200,000 line of credit
 * Warrex started selling the first CPU4 systems
   * CPU: Modified EE200 CPU cards + DMA card
   * Memory: 4k core Fedder built 16k DRAM
   * Storage: 9427 Hawk and Sykes tape compatible
-  * Communication: ???
-  * Peripherals: ???
+  * Communication: 4-Port MUX  110-9600 baud  over RS-232 using a 9 pin connector
+  * Peripherals: ADDS-580 Terminal and Centronics 101 Printer using parallel interface
 ## 1974:
 * In late 1973/early 1974 Warrex joined a trade show in El Paso, debuting the CPU4 system
   * Warrex was the only vendor using the Hawk
@@ -74,7 +74,8 @@
   * They moved to their location on Arapaho
 ## 1975:
 * Ken Romaine joins Centurion as 6th employee and first non-family employee 
-  * Ken worked with Centurion from August 1975 to March 1986
+  * Ken approached Warrex looking for a job opportunity and they asked him if he could repair a broken 9427 Hawk drive
+  * He successfully repaired it, got the job, and worked with Centurion from August 1975 to March 1986
 * Warrex was using the Hawk disk controller model “A” Disk Controller from Fedder Data Systems
   * The Fedder model “A” Hawk Disk Controller had design problems causing data to occasionally be written in the wrong disk sectors
   * This forced Warrex to design their first PCB’s the [DSK/AUT and DSK-II](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) (p/n 1001 & pn 1002) 
