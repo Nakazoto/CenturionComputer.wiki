@@ -54,3 +54,5 @@ This is a really rare one because it shows the multibus CPU7 design!
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/ZTron/Stitch2.png)
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/ZTron/Stitch3.png)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/ZTron/ZTron_byte.jpg)
