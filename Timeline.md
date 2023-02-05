@@ -239,7 +239,7 @@
     * Buffered intelligent MUX card
   * Dual AMD 2903 based CPU
   * 4M of Memory
-  * Of the shelf controllers and backplane
+  * Off the shelf controllers and backplane
   * Switching Power supply
 ### Counterfeiting:
 * The first counterfeit system is seen in the Tulsa, OK office and reported to EDS management around 1984
@@ -284,7 +284,7 @@
   * The CPU8 was never used as a “label” for marketing reasons
   * The CPU9 was simple a cleaning up and streamlining the microcode of the CPU7, and represented a 30 to 40 percent increase in speed over the CPU7
   * The CPU7 was designed by an engineering firm in Houston using tools that optimize completing the project expeditiously and not for product performance
-  * The only real difference in the CPU6 and CPU7 electrically was the bus interface and how memory was accessed
+  * The only real difference in the CPU7 and CPU9 electrically was the bus interface and how memory was accessed
 * The OS saw major changes due to a change from 400 byte sectors to 512 byte sectors
 * A reverse compiler for the CPU7 microcode was developed by David Williams
 ## 1987:
