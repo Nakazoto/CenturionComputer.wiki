@@ -24,7 +24,8 @@
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
 * [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
-**[Post Centurion Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Post-Centurion-Hardware)**
+**[Other Centurion Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Other-Centurion-Hardware)**
+* [Micro Plus and PC](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC)
 * [CPU7, CPU9, CPU10, x86](https://github.com/Nakazoto/CenturionComputer/wiki/CPU7-CPU9-CPU10)
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
