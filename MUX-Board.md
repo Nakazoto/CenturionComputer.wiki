@@ -61,8 +61,8 @@ The standard channel format is 7 bits, an even parity bit, and one stop bit, at 
 ```
 
 # MUX MMIO
-There is enough MMIO space for 16 MUX cards. The second-lowest order nibble determines which MUX card the MMIO is selecting.
-
+There is enough MMIO space for 16 MUX cards. The second-lowest order nibble determines which MUX card the MMIO is selecting. All credit goes to Meisaka for the unbelievable work figuring all this out!
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/MMIO.png)
 
 # Schematic
 Meisaka is doing incredible work to reverse engineer the MUX board. It's stunning what's been accomplished so far, without having the actual hardware at hand!
