@@ -7,5 +7,7 @@ There are many different emulations and HDL simulations being developed by sever
 ## [Draco's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Draco's-Web-Based-Emulator)
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Emulators/Draco/DracoEmu_s1.jpg)
 
+## [EtchedPixels' Console Based Emulator](https://github.com/EtchedPixels/Centurion)
+
 ## [Msiddalingaiah's HDL Simulation](https://github.com/Nakazoto/CenturionComputer/wiki/Msiddalingaiah's-HDL-Simulation)
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Emulators/Oppo/NOP_DLY.png)
