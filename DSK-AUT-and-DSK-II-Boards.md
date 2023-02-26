@@ -27,7 +27,7 @@ The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) ad
 | F148 | Command register write (00: Read; 01: Write; 02: Seek; 03: RTZ (Return Track Zero)) |
 | F145 | Hawk status register () |
 | F144 | Hawk status register (Disk format = 16 (400 byte) sectors / track; 2 tracks / cyl.; 405 cyl. (810 tracks / platter = 5MB) ) |
-| F141/F142 | Sector address register (Cyl#, Head#, Sector#; MSB(CCCCCCCCCCCHSSSS)LSB) |
+| F141/F142 | Sector address register (Cyl#, Head#, Sector#; MSB(CCCC CCCC CCCH SSSS)LSB) |
 | F140 | Unit select register (00: drive 0, platter 0; 01: drive 0, platter 1; etc.) |
 
 # Schematics
