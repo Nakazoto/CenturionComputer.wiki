@@ -28,11 +28,11 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | MUX Board 1 | F21x | Repeat of above registers for a second MUX board. <br> except for Interrupt cause, which is shared by all mux boards.  |
 | MUX Board Y | F2yx | And so on. <br> There is allocated space for upto 16 MUX boards |
 | | | |
-| DSK/DSK2 Board | F148 | Command register write (00: Read; 01: Write; 02: Seek; 03: RTZ (Return Track Zero)) |
-| DSK/DSK2 Board | F145 | Hawk status register () |
-| DSK/DSK2 Board | F144 | Hawk status register (Disk format = 16 (400 byte) sectors / track; 2 tracks / cyl.; 405 cyl. (810 tracks / platter = 5MB) ) |
-| DSK/DSK2 Board | F141/F142 | Sector address register (Cyl#, Head#, Sector#; MSB(CCCCCCCCCCCHSSSS)LSB) |
-| DSK/DSK2 Board | F140 | Unit select register (00: drive 0, platter 0; 01: drive 0, platter 1; etc.) |
+| DSK/DSK2 Board | F148 | Command register write (00: Read, 01: Write, 02: Seek, 03: RTZ (Return Track Zero), 04: Verify read, 05: Format write step 1, 06: Format write step 2) |
+| DSK/DSK2 Board | F144/F145 | Hawk status register (00 30 = On cylinder and ready, 10 30 = Format error, 20 30 = sector address error, 40 30 = CRC error) |
+| DSK/DSK2 Board | F143 | Hawk write bitmask (Only one bit of the byte can be set -> 01 = D0/P0, 02 = D0/P1, 04 = D1/P0, etc.) |
+| DSK/DSK2 Board | F141/F142 | Sector address register (Two bytes in the following format -> Cyl#, Head#, Sector#; MSB(CCCC CCCC CCCH SSSS)LSB) |
+| DSK/DSK2 Board | F140 | Unit select register (Count up on platters from 0 -> 00 = D0/P0, 01 = D0/P1, 02 = D1/P0, 03 = D1/P1, etc.) |
 | | | |
 | DIAG Board | F110 | Read DIP switch, write to HEX displays |
 | DIAG Board | F10E / F10F | Decimal point 4 set/clear |
