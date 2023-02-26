@@ -22,13 +22,13 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 # MMIO Control
 The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) addressing. Below is a table of the specific addresses and their functions.
 
-| Address | Usage |
-| ------------- | ------------- |
-| F148 | Command register write (00: Read; 01: Write; 02: Seek; 03: RTZ (Return Track Zero)) |
-| F145 | Hawk status register () |
-| F144 | Hawk status register (Disk format = 16 (400 byte) sectors / track; 2 tracks / cyl.; 405 cyl. (810 tracks / platter = 5MB) ) |
-| F141/F142 | Sector address register (Cyl#, Head#, Sector#; MSB(CCCC CCCC CCCH SSSS)LSB) |
-| F140 | Unit select register (00: drive 0, platter 0; 01: drive 0, platter 1; etc.) |
+| Address | Action | Usage |
+| ------------- | ------------- | ------------- |
+| F148 | Command register write | 00: Read, 01: Write, 02: Seek, 03: RTZ (Return Track Zero), 04: Verify read, 05: Format write step 1, 06: Format write step 2 |
+| F144/F145 | Hawk status register | 00 30 = On cylinder and ready, 10 30 = Format error, 20 30 = sector address error, 40 30 = CRC error |
+| F143 | Write bit mask | Only one bit of the byte can be set -> 01 = D0/P0, 02 = D0/P1, 04 = D1/P0, etc. |
+| F141/F142 | Sector address register | Two bytes in the following format -> Cyl#, Head#, Sector#; MSB(CCCC CCCC CCCH SSSS)LSB |
+| F140 | Unit select register | Count up on platters from 0 -> 00 = D0/P0, 01 = D0/P1, 02 = D1/P0, 03 = D1/P1, etc. |
 
 # Schematics
 No schematics have been reverse engineered for this board at this time.
