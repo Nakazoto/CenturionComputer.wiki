@@ -49,29 +49,29 @@ The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) ad
     * 1000 0000 = Write Protect on		
 
 * **F143 -> Write bit mask**
-  * 0000 0001 = Drive 0, Platter 0
-  * 0000 0010 = Drive 0, Platter 1
-  * 0000 0100 = Drive 1, Platter 0
-  * 0000 1000 = Drive 1, Platter 1
-  * 0001 0000 = Drive 2, Platter 0 
-  * 0010 0000 = Drive 2, Platter 1 
-  * 0100 0000 = Drive 3, Platter 0 
-  * 1000 0000 = Drive 3, Platter 1 
+  * 0000 0001 = Drive 1, Platter 0
+  * 0000 0010 = Drive 1, Platter 1
+  * 0000 0100 = Drive 2, Platter 0
+  * 0000 1000 = Drive 2, Platter 1
+  * 0001 0000 = Drive 3, Platter 0 
+  * 0010 0000 = Drive 3, Platter 1 
+  * 0100 0000 = Drive 4, Platter 0 
+  * 1000 0000 = Drive 4, Platter 1 
 		
 * **F141/F142 -> Sector address register**
-  * CCCC CCCC CCCH SSSS (C = Cylinder, H = Head, S = Sector)
+  * 00CC CCCC CCCH SSSS (C = Cylinder, H = Head, S = Sector)
     * 0000 1110 010.0 0101 = Cylinder 0x72, Head 0, Sector 0x5 
     * 0011 0010 000.1 1010 = Cylinder 0x190, Head 1, Sector 0xA
 
 * **F140 -> Unit select register (will read with "F" in high byte)**
-  * 0000 0000 = Drive 0, Platter 0
-  * 0000 0001 = Drive 0, Platter 1
-  * 0000 0011 = Drive 1, Platter 0
-  * 0000 0100 = Drive 1, Platter 1
-  * 0000 0101 = Drive 2, Platter 0
-  * 0000 0110 = Drive 2, Platter 1
-  * 0000 0111 = Drive 3, Platter 0
-  * 0000 1000 = Drive 3, Platter 1
+  * 0000 0000 = Drive 1, Platter 0
+  * 0000 0001 = Drive 1, Platter 1
+  * 0000 0011 = Drive 2, Platter 0
+  * 0000 0100 = Drive 2, Platter 1
+  * 0000 0101 = Drive 3, Platter 0
+  * 0000 0110 = Drive 3, Platter 1
+  * 0000 0111 = Drive 4, Platter 0
+  * 0000 1000 = Drive 4, Platter 1
 
 # Schematics
 No schematics have been reverse engineered for this board at this time.
