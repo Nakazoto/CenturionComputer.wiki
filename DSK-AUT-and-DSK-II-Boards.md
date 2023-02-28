@@ -28,8 +28,8 @@ The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) ad
   * 02: Seek
   * 03: RTZ 
   * 04: Verify read
-  * 05: Format command step 1
-  * 06: Format command step 2 
+  * 05: Format command step 2
+  * 06: Format command step 1 
 
 * **F144/F145 -> Hawk Status Register** 
   * F144: Read Status	
