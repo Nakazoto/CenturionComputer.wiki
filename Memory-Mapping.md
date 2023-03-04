@@ -60,7 +60,56 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
   * 0000 1000 = Drive 4, Platter 1
 
 ## F200 ~ F2FF -> [MUX Boards](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
-* UPDATE ME!
+There is available MMIO space for 16 MUX cards, providing a potential 64 devices. In reality, I don't think more than 8 MUX cards were ever used at once. Each MUX card uses 16 addresses and the behavior for all 16 addresses is the same for all 16 cards.
+* F20F -> Special interrupt information address
+* F2xF -> Reset
+  * On Read = N/A
+  * On Write = Clears interrupts, resets UARTs and most registers
+* F2xE -> Interrupt control
+  * On Read = N/A
+  * On Write = Interrupts on
+* F2xD -> Interrupt control
+  * On Read = N/A
+  * On Write = Interrupts off
+* F2xC -> Interrupt control
+  * On Read = N/A
+  * On Write = Software triggered transmit interrupt
+* F2xB -> Baud Rate control
+  * On Read = N/A
+  * On Write = Baud rate generator divisor (Baud = Crystal / (256 * (256 - N));N != 0
+* F2xA -> Interrupt control
+  * On Read = N/A
+  * On Write = Sets interrupt level
+* F2x9 -> Unused
+  * On Read = N/A
+  * On Write = N/A
+* F2x8 -> RTS Control
+  * On Read = N/A
+  * On Write = Allows setting which port uses RTS flow control
+* F2x7 -> MUX Port 3 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x6 -> MUX Port 3 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+* F2x5 -> MUX Port 2 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x4 -> MUX Port 2 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+* F2x3 -> MUX Port 1 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x2 -> MUX Port 1 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+* F2x1 -> MUX Port 0 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x0 -> MUX Port 0 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
 
 ## F106 ~ F110 -> [DIAG Board (When installed)](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 * F110 -> Read DIP switch, write to HEX displays
