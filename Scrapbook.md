@@ -25,16 +25,17 @@ This is a breakdown of each OpCode, how it can be used and the appropriate synta
 
 ## 0x00: HLT
 Halts the CPU.
+
 `HLT`
 
 ## 0x01: NOP
 No operation.
+
 `NOP`
 
 ## 0x80 ~ 0x85, 0x88 ~ 0x8F: LDAB
 Load A register byte.
-
-Some extra text here talking about addressing modes.
+* Some extra text here talking about addressing modes.
 
 0x80: `LDAB= X'01'`
   * This loads the immediate value 0x01 into the A register byte.
