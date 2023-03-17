@@ -1,8 +1,8 @@
 # Scrapbook
 If you're here, congratulations, you found my playground for trying to figure out how best to organize stuff so that it fits within Discord's Wiki formatting. This is not an official page of the Wiki.
 
-# Test
-Suffixes are added to the end of OpCodes to designate the type of addressing used.
+# Suffix
+Suffixes are added to the end of OpCodes to designate the type of addressing used. Note, each OpCode has its own defined suffix. A different suffix changes the OpCodes hex value.
 | Suffix | Usage |
 | - | --------- |
 | = | Immediate |
