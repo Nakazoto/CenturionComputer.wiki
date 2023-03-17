@@ -37,19 +37,19 @@ Either '+' or '-' suffix works. There are 12 sub-modes of this mode, controlled 
 # OpCode List
 This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, their actual usage is far more complex. Scroll further down more detailed explanations on each code.
 
-| Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code |
+| Hex | Code |  | Hex | Code | _ | Hex | Code | _ | Hex | Code |
 | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- |
-| 00 | HLT | _ | 01 | NOP | _ | 02 | SF | _ | 03 | RF|
-| 04 | EI | _ | 05 | DI | _ | 06 | SL | _ | 07 | RL |
-| 08 | CL | _ | 09 | RSR | _ | 0A | RI | _ | 0B | Illegal |
-| 0C | SYN | _ | 0D | PCX | _ | 0E | DLY | _ | 0F | RSV |
+| 00 | HLT |  | 01 | NOP |  | 02 | SF |  | 03 | RF|
+| 04 | EI |  | 05 | DI |  | 06 | SL |  | 07 | RL |
+| 08 | CL |  | 09 | RSR |  | 0A | RI |  | 0B | Illegal |
+| 0C | SYN |  | 0D | PCX |  | 0E | DLY |  | 0F | RSV |
 | | | | | | | | | | | |
-| 10 | BL | _ | 11 | BNL | _ | 12 | BF | _ | 13 | BNF|
-| 14 | BZ | _ | 15 | BNZ | _ | 16 | BM | _ | 17 | BP |
-| 18 | BGZ | _ | 19 | BLE | _ | 1A | BS1 | _ | 1B | BS2 |
-| 1C | BS3 | _ | 1D | BS4 | _ | 1E | BI | _ | 1F | BCK |
+| 10 | BL |  | 11 | BNL |  | 12 | BF |  | 13 | BNF|
+| 14 | BZ |  | 15 | BNZ |  | 16 | BM |  | 17 | BP |
+| 18 | BGZ |  | 19 | BLE |  | 1A | BS1 |  | 1B | BS2 |
+| 1C | BS3 |  | 1D | BS4 |  | 1E | BI |  | 1F | BCK |
 | | | | | | | | | | | |
-| 80 | LDAB= | _ | 81 | LDAB/ | _ | 82 | LDAB? | _ |83 | LDAB? |
+| 80 | LDAB= |  | 81 | LDAB/ |  | 82 | LDAB? |  |83 | LDAB? |
 
 # OpCode Breakdown
 This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM.
