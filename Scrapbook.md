@@ -38,9 +38,9 @@ Load A register byte.
 
 Some extra text here talking about addressing modes.
 
-0x80: `LDAB= X'01'`
+* 0x80: `LDAB= X'01'`
   * This loads the immediate value 0x01 into the A register byte.
-0x81: `LDAB/ X'0100'`
+* 0x81: `LDAB/ X'0100'`
   * This loads the byte stored at 0x0100 in memory directly into the A register byte.
 
 
