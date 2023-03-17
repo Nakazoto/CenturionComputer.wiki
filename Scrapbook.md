@@ -9,6 +9,20 @@ Everything here is designed to be able to allow you to write assembly that can b
 
 INSERT SCREENSHOT OF P.ASM
 
+# Registers
+There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. 
+
+| Name | Byte | Full Word | High Byte | Low Byte | Usage | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| A | 01 | A | AU | AL | Primary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
+| B | 23 | B | BU | BL | Secondary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
+| X | 45 | X |  |  | Primary Index | Can only do word operations (Not true for CPU6?) |
+| Y | 67 | Y | YU | YL | Secondary Index or Working Register | Index registers or working storage registers |
+| Z | 89 | Z | ZU | ZL | Secondary Index or Working Register | Index registers or working storage registers |
+| S | AB | S | SU | SL | Stack Register | Global among all interrupt levels and used to maintain stack during subroutine exits and entries |
+| C | CD | C |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
+| P | EF | P |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt |
+
 # Suffixes and Building the OpCode
 Suffixes are a major key to using Centurion assembly. Each assembly statement consists of:
 * A Base mnemonic (eg. `LDA` for LoaD A register)
