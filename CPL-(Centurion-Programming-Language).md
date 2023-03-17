@@ -23,7 +23,7 @@ END
 # Compiling
 To actually compile this program, it must first be typed up in an ASCII file. Follow the steps below to create the ASCII file, edit it, and then compile and execute the program. These steps are written with the Operating System loaded onto the fixed disk (1) and the default disk set to 1.
 
-1. .NEW ZHELLO ON 1 'A' 1T
+1. .NEW ZHELLO ON 1 'A' 1S
    * Can be skipped if using KOMPOZ as it will create the file for you
    * File name must have "Z" at the beginning
 2. .NEW @SCRE0 ON 1 'E' 1T 
