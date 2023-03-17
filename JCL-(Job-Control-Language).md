@@ -14,41 +14,40 @@ Using the OS can be confusing at times. There are a collection of JCL (Job Contr
 - Labels are used with .SKIP and .SKIPR and are created by an equal sign followed by the label name. Example: =ok
 
 ## Variables
-- Variable values are limited to 10 characters. If arithmetic expressions result in bigger values, they are truncated on the left.
-- To assign a variable, use its name/number. To expand a variable to its value, precede it with #.
-- Variables are a single digit or letter so you can immediately follow a variable dereference with additional literal digits or letters.
-- There are 10 main user variables, numbered 0-9. When a JCL script is run, the arguments to it are loaded in.
+- Variable values are limited to 10 characters. If arithmetic expressions result in bigger values, they are truncated on the left, except the minus sign is kept if the value is negative and a digit is truncated instead.
+- To assign a variable, use its name/number. To expand a variable to its value, precede it with #. Variables are a single digit or letter so you can immediately follow a variable dereference with additional literal digits or letters.
+- There are 10 main user variables, numbered 0-9. When a JCL script is run, the arguments to it are loaded in. If there are less than 10 arguments, the values of the user variables are unchanged from their last setting. There are additional numbered variables up to a system limit, but they are only writable from JCL and cannot be read.
 - There are also a number of special variables with predefined meanings. Some are meant to be read only and others can be read and written.
 
 **C, CC**
-> Completion Code. After an executable runs, this variable is set to the value returned via the CPL 'STOP' command. To read the value in JCL, use #C. To assign it, use .SETA CC=.
+> Completion Code. After an executable runs, this variable is set to the value returned via the CPL 'STOP' command. To read the value in JCL, use #C. To assign it, use .SETA CC=. The value must be in the range [0,255].
 
 **D, DD**
-> Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=. To set the default for a partition, set the "D" disk default in P.SYSGEN.
+> Default Drive. Default Drive. This allows you to get and set the default drive. Running commands on the default drive does not require a drive specifier. To read the value in JCL, use #D. To assign it, use .SETA DD=. To set the default for a partition, set the "D" disk default in P.SYSGEN.
 
 **I**
-> Input device number? This variable is used in many scripts to create temporary file names that are unique to the user.
+> Input device number. This variable is used in many scripts to create temporary file names that are unique to the user. It matches the partition number. It is read-only.
 
 **L**
-> The "L" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create libraries.
+> The "L" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create libraries. It is read-only.
 
 **M** 
-> Unknown?
+> Unknown meaning. It is read-only.
 
 **S**
-> System drive number.
+> System drive number. It is read-only.
 
 **T**
-> The "T" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create temporary files.
+> The "T" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create temporary files. It is read-only.
 
 **U, UPSI**
-> User-Programmable Switch Indicator. This variable can be accessed by CPL programs, both read and write. It allows a single argument to be passed to and from the executable. It is also possible to access the numeric variables from CPL. To read the value in JCL, use #U. To assign it, use .SETA UPSI=.
+> User-Programmable Switch Indicator. This variable can be accessed by CPL programs, both read and write. It allows a single argument to be passed to and from the executable. It is also possible to access the numeric variables from CPL. To read the value in JCL, use #U. To assign it, use .SETA UPSI=. The value must be in the range [0,255].
 
 **V**
-> Partition number? Usually seen in scripts to decide which CRT to use.
+> CRT number. Usually seen in scripts to decide which CRT to use. It is read-only.
 
 **W**
-> The "W" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create work files.
+> The "W" disk default set in P.SYSGEN. SYSGEN documentation suggests this is the default disk on which to create work files. It is read-only.
 
 ## Reading from the jobstream:
 SYSRDR is usually meant to read from the jobstream. The way this works is after a .RUN command there will be additional lines of text that the executable started by the .RUN can read from SYSRDR. There is typically an EOF indicator like the word END or the symbols /* to tell the executable when to stop reading. When control is returned to the JCL script, it returns after the part read by the executable.
