@@ -4,5 +4,9 @@ If you're here, congratulations, you found my playground for trying to figure ou
 # Test
 Text text text.
 
-| Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code |
-| --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- |
+| Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code |
+| --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- |
+| 00 | HLT | _ | 01 | NOP | _ | 02 | SF | _ | 03 | RF|
+| 04 | EI | _ | 05 | DI | _ | 06 | SL | _ | 07 | RL |
+| 08 | CL | _ | 09 | RSR | _ | 0A | RI | _ | 0B | Illegal |
+| 0C | SYN | _ | 0D | PCX | _ | 0E | DLY | _ | 0F | RSV |
