@@ -17,7 +17,7 @@ Addressing modes are a type of suffix added to the base mnemonic+size suffix and
 | = | Literal | The byte or word argument to the instruction is used as the value. |
 | / | Direct | The word argument to the instruction is used as the address in memory to get the value from. |
 | $ | Indirect | The word argument to the instruction is used as the address of a word in memory which is used as the address to get the value from. |
-|   | Relative | The argument to the instruction is taken as a displacement from PC, or if it is a label, the displacement is calculated. The displacement must be in the range [-128,127] and is relative to the start of the next instruction. The displaced address is used as the address in memory to get the value from. |
+|   | Relative | (This a space character, not a blank) The argument to the instruction is taken as a displacement from PC, or if it is a label, the displacement is calculated. The displacement must be in the range [-128,127] and is relative to the start of the next instruction. The displaced address is used as the address in memory to get the value from. |
 | * | Relative Indirect | The argument to the instruction is taken as a displacement from PC, or if it is a label, the displacement is calculated. The displacement must be in the range [-128,127] and is relative to the start of the next instruction. The displaced address is used as the address of a word in memory which is used as the address to get the value from. | 
 | + | Indexed Addressing | See below. |
 | - | Indexed Addressing | See below. |
@@ -43,6 +43,12 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 04 | EI | _ | 05 | DI | _ | 06 | SL | _ | 07 | RL |
 | 08 | CL | _ | 09 | RSR | _ | 0A | RI | _ | 0B | Illegal |
 | 0C | SYN | _ | 0D | PCX | _ | 0E | DLY | _ | 0F | RSV |
+| | | | | | | | | | | |
+| 10 | BL | _ | 11 | BNL | _ | 12 | BF | _ | 13 | BNF|
+| 14 | BZ | _ | 15 | BNZ | _ | 16 | BM | _ | 17 | BP |
+| 18 | BGZ | _ | 19 | BLE | _ | 1A | BS1 | _ | 1B | BS2 |
+| 1C | BS3 | _ | 1D | BS4 | _ | 1E | BI | _ | 1F | BCK |
+| | | | | | | | | | | |
 | 80 | LDAB= | _ | 81 | LDAB/ | _ | 82 | LDAB? | _ |83 | LDAB? |
 
 # OpCode Breakdown
