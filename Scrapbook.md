@@ -4,3 +4,5 @@ If you're here, congratulations, you found my playground for trying to figure ou
 # Test
 Text text text.
 
+| Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code | _ | Hex | Code |
+| --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- |
