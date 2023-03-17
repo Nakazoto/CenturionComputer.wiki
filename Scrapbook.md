@@ -8,7 +8,6 @@ Suffixes are added to the end of OpCodes to designate the type of addressing use
 | = | Immediate |
 | / | Direct |
 
-
 # OpCode List
 This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, their actual usage is far more complex. Scroll further down more detailed explanations on each code.
 
