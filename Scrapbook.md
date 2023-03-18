@@ -155,7 +155,7 @@ RI = Return from interrupt
 SYN = 
 PCX = Transfer PC to X
 DLY = 4.55 ms delay
-RSV = 
+RSV = Return from SVC
 ```
 ## 0x10 ~ 0x1F
 [BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
@@ -200,12 +200,12 @@ DMA =
 ## 0x30 ~ 0x3F
 [INR/INC, DCR/DEC, CLR/CAD, IVR/IAD, SRR/SHR, SLR/SH, RRR/RTR, RLR/RTL, INA, DCA, CLA, IVA, SRA, SLA, INX, DCX](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_30-3F)
 ```
-INR/INC = 
-DCR/DEC = 
-CLR/CAD = 
-IVR/IAD = 
-SRR/SHR = 
-RRR/RTR = 
+INR/INC = Increment word
+DCR/DEC = Decrement word 
+CLR/CAD = Clear (or set) word 
+IVR/IAD = Invert word 
+SRR/SHR = Shift word register right
+RRR/RTR = Rotate word register right
 INA = Increment A register word
 DCA = Decrement A register word
 CLA = Clear A register word
@@ -224,8 +224,8 @@ ANDB = AND two byte registers
 ORIB = OR two byte registers
 OREB = XOR two byte registers
 XFRB = Transfer byte register into byte register
-BIGNUM = 
-MemBlock =
+BIGNUM = Variable-length integer operations
+MemBlock = Memory block operations
 AABB = Add A register byte and B register byte
 SABB = Subtract A register byte and B register byte
 NABB = AND A register byte and B register byte
@@ -244,8 +244,8 @@ AND = AND two word registers
 ORI = OR two word registers
 ORE = XOR two word registers
 XFR = Transfer word register into word register
-EAO =
-DAO =
+EAO = Enable abort on overflow
+DAO = Disable abort on overflow
 AAB = Add A register word and B register word
 SAB = Subtract A register word and B register word
 NAB = AND A register word and B register word
@@ -260,7 +260,7 @@ XAS = Transfer A register word into S register word
 ```
 LDX = Load X register word
 SVC = Service call
-MemBlock =
+MemBlock = Memory block operations
 STX = Store X register word
 LST =
 ```
@@ -272,8 +272,8 @@ EP =
 MUL = Multiply word register and word register
 DIV = Divider word register and word register
 JSR = Jump to subroutine
-STK =
-POP =
+STK = Push to stack
+POP = Pop from stack
 ```
 ## 0x80 ~ 0x8F
 [LDAB, DPE](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_80-8F)
@@ -309,19 +309,19 @@ DCK =
 [LDB, STR, SAR](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_D0-DF)
 ```
 LDB = Load B register word
-STR =
-SAR =
+STR = Store register
+SAR = Store A register
 ```
 ## 0xE0 ~ 0xEF
 [STBB, LAR](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_E0-EF)
 ```
 STBB = Store B register byte
-LAR =
+LAR = Load A register
 ```
 ## 0xF0 ~ 0xFF
 [STB, LIO/SIO, MVL](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_F0-FF)
 ```
 STB = Store B register word
 LIO/SIO = 
-MVL = 
+MVL = Move long
 ```
