@@ -139,34 +139,5 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM. The list is broken up into individual pages for collections of 16 OpCodes. Click the links for the OpCode you're looking for to find more information and examples of use.
 
 ## 0x00 ~ 0x0F
-HLT, NOP, SF, RF, EI, DI, SL, RL, CL, RSR, RI, SYN, PCX, DLY, RSV
+[HLT, NOP, SF, RF, EI, DI, SL, RL, CL, RSR, RI, SYN, PCX, DLY, RSV](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F)
 
-## 0x00: HLT
-Halts the CPU.
-
-0x00: `HLT`
-
-## 0x01: NOP
-No operation.
-
-0x01: `NOP`
-
-## 0x02: SF
-Set the fault flag. Other flags are unaffected.
-
-0x02: `SF`
-
-## 0x03: RF
-Reset the fault flag to zero.
-
-0x03: `RF`
-
-## 0x80 ~ 0x85, 0x88 ~ 0x8F: LDAB
-Load A register byte.
-
-Some extra text here talking about addressing modes.
-
-* 0x80: `LDAB= X'01'`
-  * This loads the immediate value 0x01 into the A register byte.
-* 0x81: `LDAB/ X'0100'`
-  * This loads the byte stored at 0x0100 in memory directly into the A register byte.
