@@ -88,7 +88,7 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 60 | LDX |  | 61 | LDX |  | 62 | LDX |  | 63 | LDX |
 | 64 | LDX |  | 65 | LDX |  | 66 | SVC |  | 67 | MemBlock |
 | 68 | STX |  | 69 | STX |  | 6A | STX |  | 6B | STX |
-| 6C | STX |  | 6D | STX |  | 6E | LST |  | 6F | LST |
+| 6C | STX |  | 6D | STX |  | 6E | LST |  | 6F | SST |
 | | | | | | | | | | | |
 | 70 | Illegal |  | 71 | JMP |  | 72 | JMP |  | 73 | JMP |
 | 74 | JMP |  | 75 | JMP |  | 76 | EPE |  | 77 | MUL |
@@ -226,14 +226,14 @@ OREB = XOR two byte registers
 XFRB = Transfer byte register into byte register
 BIGNUM = Variable-length integer operations
 MemBlock = Memory block operations
-AABB = Add A register byte and B register byte
-SABB = Subtract A register byte and B register byte
-NABB = AND A register byte and B register byte
-XAXB = Transfer A register byte into X register byte
-XAYB = Transfer A register byte into Y register byte
-XABB = Transfer A register byte into B register byte
-XAZB = Transfer A register byte into Z register byte
-XASB = Transfer A register byte into S register byte
+AABB = Add A register low byte and B register low byte
+SABB = Subtract A register low byte and B register low byte
+NABB = AND A register low byte and B register low byte
+XAXB = Transfer A register low byte into X register low byte
+XAYB = Transfer A register low byte into Y register low byte
+XABB = Transfer A register low byte into B register low byte
+XAZB = Transfer A register low byte into Z register low byte
+XASB = Transfer A register low byte into S register low byte
 ```
 ## 0x50 ~ 0x5F
 [ADD, SUB, AND, ORI, ORE, XFR, EAO, DAO, AAB, SAB, NAB, XAX, XAY, XAB, XAZ, XAS](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_50-5F)
@@ -262,7 +262,8 @@ LDX = Load X register word
 SVC = Service call
 MemBlock = Memory block operations
 STX = Store X register word
-LST =
+LST = Load status
+SST = Store status
 ```
 ## 0x70 ~ 0x7F
 [JMP, EP, MUL, DIV, JSR, STK, POP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_70-7F)
