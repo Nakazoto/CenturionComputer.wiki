@@ -5,7 +5,7 @@ If you're here, congratulations, you found my playground for trying to figure ou
 This is a list of the available registers, OpCodes / Instructions, and what they mean. These were all reverse engineered by just looking at existing code and recognizing patterns. As such, this list may be incomplete or full of errors. Any resemblance to the mnemonics or syntax used by other processors, such as the 8086, is simply a coincidence as this ISA has its roots in the Eldorado Electrodata Corporation EE200 which hails from approximately 1971. Documentation on the [EE200 can be found here](http://www.bitsavers.org/pdf/eldoradoElectrodata/). Most of this information is specifically for the CPU6, the CPU5 and CPU4 all have their own quirks that must be accounted for when writing assembly.
 
 # P.ASM
-Everything here is designed to be able to allow you to write assembly that can be compiled using the built-in Centurion compiler. This compiler will also output direct Hexadecimal that can be copied when using the PRT0 option. 
+Everything here is designed to be able to allow you to write assembly that can be assembled using the built-in Centurion assembler. This assembler will also output direct Hexadecimal that can be copied when using the PRT0 option. 
 
 INSERT SCREENSHOT OF P.ASM
 
