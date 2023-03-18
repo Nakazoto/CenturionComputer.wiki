@@ -47,8 +47,8 @@ Either '+' or '-' suffix works. There are 12 sub-modes of this mode, controlled 
 * TODO: 3 modes for indirect displaced - syntax currently unknown.
 * The indexed addressing suffixes are also used for implicit indexing, which is just a shorter way to encode some operations that don't require post-increment or pre-decrement. When the low nibble of a memory opcode is 8-F, it is implicit indexing and allows for a single-byte encoding instead of a two-byte encoding to accomplish the same thing.
 
-### BIGNUM and ????
-There are of course exceptions to the addressing modes shown above. LIST ALL EXCEPTIONS HERE. Refer to each individual Operation in the full list below for more information.
+### BIGNUM and MemBlock
+There are of course exceptions to the addressing modes shown above, notably the BIGNUM and MemBlock instructions. Refer to each individual Operation in the full list below for more information.
 
 # OpCode List
 This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, their actual usage is far more complex. Scroll further down more detailed explanations on each code.
@@ -136,7 +136,10 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | FC | STB |  | FD | STB |  | FE | STB |  | FF | STB |
 
 # OpCode Breakdown
-This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM.
+This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM. The list is broken up into individual pages for collections of 16 OpCodes. Click the links for the OpCode you're looking for to find more information and examples of use.
+
+## 0x00 ~ 0x0F
+HLT, NOP, SF, RF, EI, DI, SL, RL, CL, RSR, RI, SYN, PCX, DLY, RSV
 
 ## 0x00: HLT
 Halts the CPU.
