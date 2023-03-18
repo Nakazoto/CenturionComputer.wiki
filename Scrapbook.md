@@ -7,12 +7,12 @@ This is a list of the available registers, OpCodes / Instructions, and what they
 # P.ASM
 Everything here is designed to be able to allow you to write assembly that can be assembled using the built-in Centurion assembler. This assembler will also output direct Hexadecimal that can be copied when using the PRT0 option. 
 
-INSERT SCREENSHOT OF P.ASM
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/ASSM.jpg)
 
 # Registers
 There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. For more information, refer to [this page on the Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Registers).
 
-INSERT PHOTO OF EACH REGISTER VALUE FROM TOS6
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/Registers.png)
 
 # Suffixes and Building the OpCode
 Suffixes are a major key to using Centurion assembly. Each assembly statement consists of:
