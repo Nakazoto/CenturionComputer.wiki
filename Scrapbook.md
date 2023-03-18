@@ -235,3 +235,93 @@ XABB =
 XAZB =
 XASB =
 ```
+## 0x50 ~ 0x5F
+[ADD, SUB, AND, ORI, ORE, XFR, EAO, DAO, AAB, SAB, NAB, XAX, XAY, XAB, XAZ, XAS](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_50-5F)
+```
+ADD =
+SUB =
+AND =
+ORI =
+ORE =
+XFR =
+EAO =
+DAO =
+AAB =
+SAB =
+NAB =
+XAX =
+XAY =
+XAB =
+XAZ =
+XAS =
+```
+## 0x60 ~ 0x6F
+[LDX, SVC, MemBlock, STX, LST](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_60-6F)
+```
+LDX =
+SVC =
+MemBlock =
+STX =
+LST =
+```
+## 0x70 ~ 0x7F
+[JMP, EP, MUL, DIV, JSR, STK, POP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_70-7F)
+```
+JMP =
+EP =
+MUL =
+DIV =
+JSR =
+STK =
+POP =
+```
+## 0x80 ~ 0x8F
+[LDAB, DPE](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_80-8F)
+```
+LDAB = Load A register byte
+DPE =
+```
+## 0x90 ~ 0x9F
+[LDA, SOP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_90-9F)
+```
+LDA = Load A register word
+SOP =
+```
+## 0xA0 ~ 0xAF
+[STAB, SEP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_A0-AF)
+```
+STAB = Store A register byte
+SEP = 
+```
+## 0xB0 ~ 0xBF
+[STA, ECK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_B0-BF)
+```
+STA = Store A register word
+ECK =
+```
+## 0xC0 ~ 0xCF
+[LDBB, DCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_C0-CF)
+```
+LDBB = Load B register byte
+DCK = 
+```
+## 0xD0 ~ 0xDF
+[LDB, STR, SAR](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_D0-DF)
+```
+LDB = Load B register word
+STR =
+SAR =
+```
+## 0xE0 ~ 0xEF
+[STBB, LAR](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_E0-EF)
+```
+STBB =
+LAR =
+```
+## 0xF0 ~ 0xFF
+[STB, LIO/SIO, MVL](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_F0-FF)
+```
+STB = Store B register word
+LIO/SIO = 
+MVL = 
+```
