@@ -65,75 +65,75 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 18 | BGZ |  | 19 | BLE |  | 1A | BS1 |  | 1B | BS2 |
 | 1C | BS3 |  | 1D | BS4 |  | 1E | BI |  | 1F | BCK |
 | | | | | | | | | | | |
-| 20 |  |  | 21 |  |  | 22 |  |  | 23 |  |
-| 24 |  |  | 25 |  |  | 26 |  |  | 27 |  |
-| 28 |  |  | 29 |  |  | 2A |  |  | 2B |  |
-| 2C |  |  | 2D |  |  | 2E |  |  | 2F |  |
+| 20 | INRB |  | 21 | DCRB |  | 22 | CLRB |  | 23 | IVRB |
+| 24 | SRRB |  | 25 | SLRB |  | 26 | RRRB |  | 27 | RLRB |
+| 28 | INAB |  | 29 | DCAB |  | 2A | CLAB |  | 2B | IVAB |
+| 2C | SRAB |  | 2D | SLAB |  | 2E | PageTable |  | 2F | DMA |
 | | | | | | | | | | | |
-| 30 |  |  | 31 |  |  | 32 |  |  | 33 |  |
-| 34 |  |  | 35 |  |  | 36 |  |  | 37 |  |
-| 38 |  |  | 39 |  |  | 3A |  |  | 3B |  |
-| 3C |  |  | 3D |  |  | 3E |  |  | 3F |  |
+| 30 | INR/INC |  | 31 | DCR/DEC |  | 32 | CLR/CAD |  | 33 | IVR/IAD |
+| 34 | SRR/SHR |  | 35 | SLR/SHL |  | 36 | RRR/RTR |  | 37 | RLR/RTL |
+| 38 | INA |  | 39 | DCA |  | 3A | CLA  |  | 3B | IVA |
+| 3C | SRA |  | 3D | SLA |  | 3E | INX |  | 3F | DCX |
 | | | | | | | | | | | |
-| 40 |  |  | 41 |  |  | 42 |  |  | 43 |  |
-| 44 |  |  | 45 |  |  | 46 |  |  | 47 |  |
-| 48 |  |  | 49 |  |  | 4A |  |  | 4B |  |
-| 4C |  |  | 4D |  |  | 4E |  |  | 4F |  |
+| 40 | ADDB |  | 41 | SUBB |  | 42 | ANDB |  | 43 | ORIB |
+| 44 | OREB |  | 45 | XFRB |  | 46 | BIGNUM |  | 47 | MemBlock |
+| 48 | AABB |  | 49 | SABB |  | 4A | NABB |  | 4B | XAXB |
+| 4C | XAYB |  | 4D | XABB |  | 4E | XAZB |  | 4F | XASB |
 | | | | | | | | | | | |
-| 50 |  |  | 51 |  |  | 52 |  |  | 53 |  |
-| 54 |  |  | 55 |  |  | 56 |  |  | 57 |  |
-| 58 |  |  | 59 |  |  | 5A |  |  | 5B |  |
-| 5C |  |  | 5D |  |  | 5E |  |  | 5F |  |
+| 50 | ADD |  | 51 | SUB |  | 52 | AND |  | 53 | ORI |
+| 54 | ORE |  | 55 | XFR |  | 56 | EAO |  | 57 | DAO |
+| 58 | AAB |  | 59 | SAB |  | 5A | NAB |  | 5B | XAX |
+| 5C | XAY |  | 5D | XAB |  | 5E | XAZ |  | 5F | XAS |
 | | | | | | | | | | | |
-| 60 |  |  | 61 |  |  | 62 |  |  | 63 |  |
-| 64 |  |  | 65 |  |  | 66 |  |  | 67 |  |
-| 68 |  |  | 69 |  |  | 6A |  |  | 6B |  |
-| 6C |  |  | 6D |  |  | 6E |  |  | 6F |  |
+| 60 | LDX |  | 61 | LDX |  | 62 | LDX |  | 63 | LDX |
+| 64 | LDX |  | 65 | LDX |  | 66 | SVC |  | 67 | MemBlock |
+| 68 | STX |  | 69 | STX |  | 6A | STX |  | 6B | STX |
+| 6C | STX |  | 6D | STX |  | 6E | LST |  | 6F | LST |
 | | | | | | | | | | | |
-| 70 |  |  | 71 |  |  | 72 |  |  | 73 |  |
-| 74 |  |  | 75 |  |  | 76 |  |  | 77 |  |
-| 78 |  |  | 79 |  |  | 7A |  |  | 7B |  |
-| 7C |  |  | 7D |  |  | 7E |  |  | 7F |  |
+| 70 | Illegal |  | 71 | JMP |  | 72 | JMP |  | 73 | JMP |
+| 74 | JMP |  | 75 | JMP |  | 76 | EPE |  | 77 | MUL |
+| 78 | DIV |  | 79 | JSR |  | 7A | JSR |  | 7B | JSR |
+| 7C | JSR |  | 7D | JSR |  | 7E | STK |  | 7F | POP |
 | | | | | | | | | | | |
-| 80 |  |  | 81 |  |  | 82 |  |  | 83 |  |
-| 84 |  |  | 85 |  |  | 86 |  |  | 87 |  |
-| 88 |  |  | 89 |  |  | 8A |  |  | 8B |  |
-| 8C |  |  | 8D |  |  | 8E |  |  | 8F |  |
+| 80 | LDAB |  | 81 | LDAB |  | 82 | LDAB |  | 83 | LDAB |
+| 84 | LDAB |  | 85 | LDAB |  | 86 | DPE |  | 87 | Illegal |
+| 88 | LDAB |  | 89 | LDAB |  | 8A | LDAB |  | 8B | LDAB |
+| 8C | LDAB |  | 8D | LDAB |  | 8E | LDAB |  | 8F | LDAB |
 | | | | | | | | | | | |
-| 90 |  |  | 91 |  |  | 92 |  |  | 93 |  |
-| 94 |  |  | 95 |  |  | 96 |  |  | 97 |  |
-| 98 |  |  | 99 |  |  | 9A |  |  | 9B |  |
-| 9C |  |  | 9D |  |  | 9E |  |  | 9F |  |
+| 90 | LDA |  | 91 | LDA |  | 92 | LDA |  | 93 | LDA |
+| 94 | LDA |  | 95 | LDA |  | 96 | SOP |  | 97 | Illegal |
+| 98 | LDA |  | 99 | LDA |  | 9A | LDA |  | 9B | LDA |
+| 9C | LDA |  | 9D | LDA |  | 9E | LDA |  | 9F | LDA |
 | | | | | | | | | | | |
-| A0 |  |  | A1 |  |  | A2 |  |  | A3 |  |
-| A4 |  |  | A5 |  |  | A6 |  |  | A7 |  |
-| A8 |  |  | A9 |  |  | AA |  |  | AB |  |
-| AC |  |  | AD |  |  | AE |  |  | AF |  |
+| A0 | STAB |  | A1 | STAB |  | A2 | STAB |  | A3 | STAB |
+| A4 | STAB |  | A5 | STAB |  | A6 | SEP |  | A7 | Illegal |
+| A8 | STAB |  | A9 | STAB |  | AA | STAB |  | AB | STAB |
+| AC | STAB |  | AD | STAB |  | AE | STAB |  | AF | STAB |
 | | | | | | | | | | | |
-| B0 |  |  | B1 |  |  | B2 |  |  | B3 |  |
-| B4 |  |  | B5 |  |  | B6 |  |  | B7 |  |
-| B8 |  |  | B9 |  |  | BA |  |  | BB |  |
-| BC |  |  | BD |  |  | BE |  |  | BF |  |
+| B0 | STA |  | B1 | STA |  | B2 | STA |  | B3 | STA |
+| B4 | STA |  | B5 | STA |  | B6 | ECK |  | B7 | Illegal |
+| B8 | STA |  | B9 | STA |  | BA | STA |  | BB | STA |
+| BC | STA |  | BD | STA |  | BE | STA |  | BF | STA |
 | | | | | | | | | | | |
-| C0 |  |  | C1 |  |  | C2 |  |  | C3 |  |
-| C4 |  |  | C5 |  |  | C6 |  |  | C7 |  |
-| C8 |  |  | C9 |  |  | CA |  |  | CB |  |
-| CC |  |  | CD |  |  | CE |  |  | CF |  |
+| C0 | LDBB |  | C1 | LDBB |  | C2 | LDBB |  | C3 | LDBB |
+| C4 | LDBB |  | C5 | LDBB |  | C6 | DCK |  | C7 | Illegal  |
+| C8 | LDBB |  | C9 | LDBB |  | CA | LDBB |  | CB | LDBB |
+| CC | LDBB |  | CD | LDBB |  | CE | LDBB |  | CF | LDBB |
 | | | | | | | | | | | |
-| D0 |  |  | D1 |  |  | D2 |  |  | D3 |  |
-| D4 |  |  | D5 |  |  | D6 |  |  | D7 |  |
-| D8 |  |  | D9 |  |  | DA |  |  | DB |  |
-| DC |  |  | DD |  |  | DE |  |  | DF |  |
+| D0 | LDB |  | D1 | LDB |  | D2 | LDB |  | D3 | LDB |
+| D4 | LDB |  | D5 | LDB |  | D6 | STR |  | D7 | SAR |
+| D8 | LDB |  | D9 | LDB |  | DA | LDB |  | DB | LDB |
+| DC | LDB |  | DD | LDB |  | DE | LDB |  | DF | LDB |
 | | | | | | | | | | | |
-| E0 |  |  | E1 |  |  | E2 |  |  | E3 |  |
-| E4 |  |  | E5 |  |  | E6 |  |  | E7 |  |
-| E8 |  |  | E9 |  |  | EA |  |  | EB |  |
-| EC |  |  | ED |  |  | EE |  |  | EF |  |
+| E0 | STBB |  | E1 | STBB |  | E2 | STBB |  | E3 | STBB |
+| E4 | STBB |  | E5 | STBB |  | E6 | LAR |  | E7 | Illegal  |
+| E8 | STBB |  | E9 | STBB |  | EA | STBB |  | EB | STBB |
+| EC | STBB |  | ED | STBB |  | EE | STBB |  | EF | STBB |
 | | | | | | | | | | | |
-| F0 |  |  | F1 |  |  | F2 |  |  | F3 |  |
-| F4 |  |  | F5 |  |  | F6 |  |  | F7 |  |
-| F8 |  |  | F9 |  |  | FA |  |  | FB |  |
-| FC |  |  | FD |  |  | FE |  |  | FF |  |
+| F0 | STB |  | F1 | STB |  | F2 | STB |  | F3 | STB |
+| F4 | STB |  | F5 | STB |  | F6 | LIO/SIO |  | F7 | MVL |
+| F8 | STB |  | F9 | STB |  | FA | STB |  | FB | STB |
+| FC | STB |  | FD | STB |  | FE | STB |  | FF | STB |
 | | | | | | | | | | | |
 
 # OpCode Breakdown
