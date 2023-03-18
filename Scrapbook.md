@@ -10,18 +10,7 @@ Everything here is designed to be able to allow you to write assembly that can b
 INSERT SCREENSHOT OF P.ASM
 
 # Registers
-There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. 
-
-| Name | Byte | Full Word | High Byte | Low Byte | Usage | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| A | 01 | A | AU | AL | Primary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
-| B | 23 | B | BU | BL | Secondary Accumulator | Primary register, commonly used in implicit operations, can use full addressing modes |
-| X | 45 | X |  |  | Primary Index | Can only do word operations (Not true for CPU6?) |
-| Y | 67 | Y | YU | YL | Secondary Index or Working Register | Index registers or working storage registers |
-| Z | 89 | Z | ZU | ZL | Secondary Index or Working Register | Index registers or working storage registers |
-| S | AB | S | SU | SL | Stack Register | Global among all interrupt levels and used to maintain stack during subroutine exits and entries |
-| C | CD | C |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
-| P | EF | P |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt |
+There are eight registers available, though care should be taken with some registers, particularly the X, S, C and P registers, as these are used for specific functions during some OpCodes. For more information, refer to [this page on the Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Registers).
 
 # Suffixes and Building the OpCode
 Suffixes are a major key to using Centurion assembly. Each assembly statement consists of:
@@ -55,6 +44,9 @@ Either '+' or '-' suffix works. There are 12 sub-modes of this mode, controlled 
 * '-,nnn': decrement the register by 1 (if 'B' suffix on the mnemonic) or 2 (if no 'B' suffix), then use the register plus the displacement nnn as an address.
 * TODO: 3 modes for indirect displaced - syntax currently unknown.
 * The indexed addressing suffixes are also used for implicit indexing, which is just a shorter way to encode some operations that don't require post-increment or pre-decrement. When the low nibble of a memory opcode is 8-F, it is implicit indexing and allows for a single-byte encoding instead of a two-byte encoding to accomplish the same thing.
+
+### BIGNUM and ????
+There are of course exceptions to the addressing modes shown above. LIST ALL EXCEPTIONS HERE. Refer to each individual Operation in the full list below for more information.
 
 # OpCode List
 This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, their actual usage is far more complex. Scroll further down more detailed explanations on each code.
