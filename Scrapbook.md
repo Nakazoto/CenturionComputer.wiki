@@ -140,4 +140,24 @@ This is a breakdown of each OpCode, how it can be used and the appropriate synta
 
 ## 0x00 ~ 0x0F
 [HLT, NOP, SF, RF, EI, DI, SL, RL, CL, RSR, RI, SYN, PCX, DLY, RSV](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F)
+```
+HLT = Halt
+NOP = No Operation
+SF = Set Fault
+RF = Reset Fault
+EI = Enable Interrupt
+DI = Disable Interrupt
+SL = Set Link/Carry
+RL = Reset Link/Carry
+CL = Complement/Invert Link/Carry
+RSR = Retrun from Subroutine
+RI = Return from Interrupt
+SYN = 
+PCX = Transfer PC to X
+DLY = 4.55 ms Delay
+RSV = 
+```
+
+## 0x10 ~ 0x1F
+[BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
 
