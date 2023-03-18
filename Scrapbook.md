@@ -134,7 +134,6 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | F4 | STB |  | F5 | STB |  | F6 | LIO/SIO |  | F7 | MVL |
 | F8 | STB |  | F9 | STB |  | FA | STB |  | FB | STB |
 | FC | STB |  | FD | STB |  | FE | STB |  | FF | STB |
-| | | | | | | | | | | |
 
 # OpCode Breakdown
 This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM.
@@ -148,6 +147,16 @@ Halts the CPU.
 No operation.
 
 0x01: `NOP`
+
+## 0x02: SF
+Set the fault flag. Other flags are unaffected.
+
+0x02: `SF`
+
+## 0x03: RF
+Reset the fault flag to zero.
+
+0x03: `RF`
 
 ## 0x80 ~ 0x85, 0x88 ~ 0x8F: LDAB
 Load A register byte.
