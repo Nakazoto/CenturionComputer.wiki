@@ -215,3 +215,23 @@ SLA =
 INX = 
 DCX = 
 ```
+## 0x40 ~ 0x4F
+[ADDB, SUBB, ANDB, ORIB, OREB, XFRB, BIGNUM, MemBlock, AABB, SABB, NABB, XAXB, XAYB, XABB, XAZB, XASB](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_40-4F)
+```
+ADDB =
+SUBB = 
+ANDB =
+ORIB =
+OREB = 
+XFRB =
+BIGNUM =
+MemBlock =
+AABB =
+SABB =
+NABB =
+XAXB =
+XAYB =
+XABB =
+XAZB =
+XASB =
+```
