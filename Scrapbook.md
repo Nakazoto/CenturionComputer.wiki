@@ -206,72 +206,72 @@ CLR/CAD =
 IVR/IAD = 
 SRR/SHR = 
 RRR/RTR = 
-INA = 
-DCA = 
-CLA = 
-IVA = 
-SRA = 
-SLA = 
-INX = 
-DCX = 
+INA = Increment A register word
+DCA = Decrement A register word
+CLA = Clear A register word
+IVA = Invert A register word
+SRA = Shift A register word right
+SLA = Shift A register word Left
+INX = Increment X register word
+DCX = Decrement X register word
 ```
 ## 0x40 ~ 0x4F
 [ADDB, SUBB, ANDB, ORIB, OREB, XFRB, BIGNUM, MemBlock, AABB, SABB, NABB, XAXB, XAYB, XABB, XAZB, XASB](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_40-4F)
 ```
-ADDB =
-SUBB = 
-ANDB =
-ORIB =
-OREB = 
-XFRB =
-BIGNUM =
+ADDB = Add two byte registers
+SUBB = Subtract two byte registers
+ANDB = AND two byte registers
+ORIB = OR two byte registers
+OREB = XOR two byte registers
+XFRB = Transfer byte register into byte register
+BIGNUM = 
 MemBlock =
-AABB =
-SABB =
-NABB =
-XAXB =
-XAYB =
-XABB =
-XAZB =
-XASB =
+AABB = Add A register byte and B register byte
+SABB = Subtract A register byte and B register byte
+NABB = AND A register byte and B register byte
+XAXB = Transfer A register byte into X register byte
+XAYB = Transfer A register byte into Y register byte
+XABB = Transfer A register byte into B register byte
+XAZB = Transfer A register byte into Z register byte
+XASB = Transfer A register byte into S register byte
 ```
 ## 0x50 ~ 0x5F
 [ADD, SUB, AND, ORI, ORE, XFR, EAO, DAO, AAB, SAB, NAB, XAX, XAY, XAB, XAZ, XAS](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_50-5F)
 ```
-ADD =
-SUB =
-AND =
-ORI =
-ORE =
-XFR =
+ADD = Add two word registers
+SUB = Subtract two word registers
+AND = AND two word registers
+ORI = OR two word registers
+ORE = XOR two word registers
+XFR = Transfer word register into word register
 EAO =
 DAO =
-AAB =
-SAB =
-NAB =
-XAX =
-XAY =
-XAB =
-XAZ =
-XAS =
+AAB = Add A register word and B register word
+SAB = Subtract A register word and B register word
+NAB = AND A register word and B register word
+XAX = Transfer A register word into X register word
+XAY = Transfer A register word into Y register word
+XAB = Transfer A register word into B register word
+XAZ = Transfer A register word into Z register word
+XAS = Transfer A register word into S register word
 ```
 ## 0x60 ~ 0x6F
 [LDX, SVC, MemBlock, STX, LST](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_60-6F)
 ```
-LDX =
-SVC =
+LDX = Load X register word
+SVC = Service call
 MemBlock =
-STX =
+STX = Store X register word
 LST =
 ```
 ## 0x70 ~ 0x7F
 [JMP, EP, MUL, DIV, JSR, STK, POP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_70-7F)
 ```
-JMP =
+JMP = Jump
 EP =
-MUL =
-DIV =
-JSR =
+MUL = Multiply word register and word register
+DIV = Divider word register and word register
+JSR = Jump to subroutine
 STK =
 POP =
 ```
@@ -315,7 +315,7 @@ SAR =
 ## 0xE0 ~ 0xEF
 [STBB, LAR](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_E0-EF)
 ```
-STBB =
+STBB = Store B register byte
 LAR =
 ```
 ## 0xF0 ~ 0xFF
