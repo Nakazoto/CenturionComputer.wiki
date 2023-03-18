@@ -157,24 +157,27 @@ PCX = Transfer PC to X
 DLY = 4.55 ms Delay
 RSV = 
 ```
-
 ## 0x10 ~ 0x1F
 [BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
 ```
-BL =
-BNL = 
-BF = 
-BNF = 
-BZ = 
-BNZ = 
-BM = 
-BP = 
-BGZ = 
-BLE = 
-BS1 = 
-BS2 = 
-BS3 = 
-BS4 = 
+BL = Branch if Link/Carry set
+BNL = Branch if Link/Carry Not set
+BF = Branch if Fault set
+BNF = Branch if Fault Not set
+BZ = Branch if Zero
+BNZ = Branch if Not Zero
+BM = Branch if Minus Set
+BP = Branch on Positive
+BGZ = Branch if Greater than Zero
+BLE = Branch if Less then or Equal to Zero
+BS1 = Branch is Sense Switch 1 is set
+BS2 = Branch is Sense Switch 2 is set
+BS3 = Branch is Sense Switch 3 is set
+BS4 = Branch is Sense Switch 4 is set
 BI = 
 BCK = 
+```
+## 0x10 ~ 0x1F
+[BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
+```
 ```
