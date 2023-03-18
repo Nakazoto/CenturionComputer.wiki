@@ -142,42 +142,76 @@ This is a breakdown of each OpCode, how it can be used and the appropriate synta
 [HLT, NOP, SF, RF, EI, DI, SL, RL, CL, RSR, RI, SYN, PCX, DLY, RSV](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F)
 ```
 HLT = Halt
-NOP = No Operation
-SF = Set Fault
-RF = Reset Fault
-EI = Enable Interrupt
-DI = Disable Interrupt
-SL = Set Link/Carry
-RL = Reset Link/Carry
-CL = Complement/Invert Link/Carry
-RSR = Retrun from Subroutine
-RI = Return from Interrupt
+NOP = No operation
+SF = Set fault
+RF = Reset fault
+EI = Enable interrupt
+DI = Disable interrupt
+SL = Set link/carry
+RL = Reset link/carry
+CL = Complement/invert link/carry
+RSR = Return from subroutine
+RI = Return from interrupt
 SYN = 
 PCX = Transfer PC to X
-DLY = 4.55 ms Delay
+DLY = 4.55 ms delay
 RSV = 
 ```
 ## 0x10 ~ 0x1F
 [BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
 ```
-BL = Branch if Link/Carry set
-BNL = Branch if Link/Carry Not set
-BF = Branch if Fault set
-BNF = Branch if Fault Not set
-BZ = Branch if Zero
-BNZ = Branch if Not Zero
-BM = Branch if Minus Set
-BP = Branch on Positive
-BGZ = Branch if Greater than Zero
-BLE = Branch if Less then or Equal to Zero
-BS1 = Branch is Sense Switch 1 is set
-BS2 = Branch is Sense Switch 2 is set
-BS3 = Branch is Sense Switch 3 is set
-BS4 = Branch is Sense Switch 4 is set
+BL = Branch if link/carry set
+BNL = Branch if link/carry not set
+BF = Branch if fault set
+BNF = Branch if fault not set
+BZ = Branch if zero
+BNZ = Branch if not zero
+BM = Branch if minus set
+BP = Branch on positive
+BGZ = Branch if greater than zero
+BLE = Branch if less than or equal to zero
+BS1 = Branch is sense switch 1 is set
+BS2 = Branch is sense switch 2 is set
+BS3 = Branch is sense switch 3 is set
+BS4 = Branch is sense switch 4 is set
 BI = 
 BCK = 
 ```
-## 0x10 ~ 0x1F
-[BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
+## 0x20 ~ 0x2F
+[INRB, DCRB, CLRB, IVRB, SRRB, SLRB, RRRB, RLRB, INAB, DCAB, CLAB, IVAB, SRAB, SLAB, PageTable, DMA](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_20-2F)
 ```
+INRB = Increment byte
+DCRB = Decrement byte
+CLRB = Clear byte
+IVRB = Invert byte
+SRRB = Arithmetic shift byte right
+SLRB = Arithmetic shift byte left
+RRRB = Rotate byte right (wraps through carry)
+RLRB=  Rotate byte left (wraps through carry)
+INAB = Increment A register byte
+DCAB = Decrement A register byte
+CLAB = Clear A register byte
+IVAB = Invert A register byte
+SRAB = Shift A register byte right
+SLAB = Shift A register byte left
+PageTable = 
+DMA = 
+```
+## 0x30 ~ 0x3F
+[INR/INC, DCR/DEC, CLR/CAD, IVR/IAD, SRR/SHR, SLR/SH, RRR/RTR, RLR/RTL, INA, DCA, CLA, IVA, SRA, SLA, INX, DCX](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_30-3F)
+```
+INR/INC = 
+DCR/DEC = 
+CLR/CAD = 
+IVR/IAD = 
+SRR/SHR = 
+RRR/RTR = 
+INA = 
+DCA = 
+CLA = 
+IVA = 
+SRA = 
+SLA = 
+INX = 
+DCX = 
 ```
