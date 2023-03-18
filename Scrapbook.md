@@ -160,4 +160,21 @@ RSV =
 
 ## 0x10 ~ 0x1F
 [BL, BNL, BF, BNF, BZ, BNZ, BM, BP, BGZ, BLE, BS1, BS2, BS3, BS4, BI, BCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_10-1F)
-
+```
+BL =
+BNL = 
+BF = 
+BNF = 
+BZ = 
+BNZ = 
+BM = 
+BP = 
+BGZ = 
+BLE = 
+BS1 = 
+BS2 = 
+BS3 = 
+BS4 = 
+BI = 
+BCK = 
+```
