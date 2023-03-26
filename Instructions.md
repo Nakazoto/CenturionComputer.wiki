@@ -39,11 +39,10 @@ Either '+' or '-' suffix works. There are 12 sub-modes of this mode, controlled 
 * ' ': use the register as an address.
 * '+': use the register as an address, then increment the register by 1 (if 'B' suffix on the mnemonic) or 2 (if no 'B' suffix).
 * '-': decrement the register by 1 (if 'B' suffix on the mnemonic) or 2 (if no 'B' suffix), then use the register as an address.
-* TODO: 3 modes for indirect - syntax currently unknown.
 * ',nnn': use the register plus the displacement nnn as an address.
 * '+,nnn': use the register plus the displacement nnn as an address, then increment the register by 1 (if 'B' suffix on the mnemonic) or 2 (if no 'B' suffix).
 * '-,nnn': decrement the register by 1 (if 'B' suffix on the mnemonic) or 2 (if no 'B' suffix), then use the register plus the displacement nnn as an address.
-* TODO: 3 modes for indirect displaced - syntax currently unknown.
+* '*': use the register as an address of a word in memory to use as the address. Can be combined with any of the 6 suffix patterns above to form the other six sub-modes.
 * The indexed addressing suffixes are also used for implicit indexing, which is just a shorter way to encode some operations that don't require post-increment or pre-decrement. When the low nibble of a memory opcode is 8-F, it is implicit indexing and allows for a single-byte encoding instead of a two-byte encoding to accomplish the same thing.
 
 ### BIGNUM and MemBlock
