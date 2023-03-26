@@ -31,3 +31,83 @@ Reset the fault flag to zero. Other flags are unaffected.
 Examples:
 * `RF`
   * Hex: `03`
+
+## 0x04: EI
+Enable interrupt
+
+Examples:
+* Text
+  * Text
+
+## 0x05: DI
+Disable interrupt
+
+Examples:
+* Text
+  * Text
+
+0x06: SL
+Set link/carry
+
+Examples:
+* Text
+  * Text
+
+0x07: RL
+Reset link/carry
+
+Examples:
+* Text
+  * Text
+
+0x08: CL
+Complement/invert link/carry
+
+Examples:
+* Text
+  * Text
+
+0x09: RSR
+Return from subroutine
+
+Examples:
+* Text
+  * Text
+
+0x0A: RI
+Return from interrupt
+
+Examples:
+* Text
+  * Text
+
+0x0B: Illegal Operation
+Illegal instructions will trigger an abort trap. The instruction 0B has a different initial instruction decoding from the rest of the illegal instructions. On the EE200 this is an RIM instruction. It's possible that this instruction was never used by Centurion and was replaced by a user mode instruction on the CPU5. Possibly it was removed from the CPU6 as it was replaced by another instruction.
+
+0x0C: SYN
+Text
+
+Examples:
+* Text
+  * Text
+ 
+0x0D: PCX
+Transfer PC to X
+
+Examples:
+* Text
+  * Text
+
+0x0E: DLY
+4.55 ms delay
+
+Examples:
+* Text
+  * Text
+
+0x0F: RSV
+Return from SVC
+
+Examples:
+* Text
+  * Text
