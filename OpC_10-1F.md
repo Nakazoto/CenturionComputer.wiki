@@ -49,11 +49,13 @@ Branch if Zero
 
 MORE EXPLANATION.
 
-Example:
 ```
-Text
+DELY  DLY                   ; 4.55ms delay
+      DCR      Y            ; Decrement Y value
+      BNZ      DELY         ; Branch if Not Zero to DELY
+      RSR                   ; Return from Subroutine
 ```
-EXPLANATION OF EXAMPLE CODE
+This is short delay subroutine that counts down the Y value and loops back to the label `DELY` until the Y value reaches 0, at which point it returns from the subroutine. On each iteration it runs a check to see if Y has reached 0. If Y is anything other than 0, the BNZ operation causes it to branch/jump up to the label `DELY`. If Y is equal to 0, the BNZ operations allows the program to continue to the next instruction.
 
 ## 0x15: BNZ
 Branch if Not Zero
