@@ -8,7 +8,9 @@ The HLT instruction will check the current interrupt level. If the interrupt lev
 Example:
 ```
       XFR=     X'00FF',Z    ; Load Z reg. with a value of FF
-TOP   INR      Y            ; Increment Y reg. by one
+      CLR      X            ; Clear X register to zero
+TOP   INR      X            ; Increment X reg. by one
+      XFR      X,Y          ; Transfer counter into Y
       SUB      Z,Y          ; Subtracts Z-Y
       BNZ      TOP          ; Branch if Not Zero to TOP
       HLT                   ; If Zero, restart whole program
