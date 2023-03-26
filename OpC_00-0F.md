@@ -103,7 +103,9 @@ Text
 EXPLANATION OF EXAMPLE CODE
 
 ## 0x09: RSR
-This is a Return from SubRoutine instruction. MORE INFORMATION ON WHAT EXACTLY HAPPENS IN A JSR/RSR RUN HERE!
+This is a Return from SubRoutine instruction. When a Jump SubRoutine instruction is run, the X register is pushed to the stack to save its current value, the PC is copied to X, and the effective address (EA) is then copied to the PC. When the program hits the Return from SubRoutine instruction, X is copied into the PC and then X is popped from the stack to restore it's original value.
+
+There is a lot more going on behind the scenes, but from a programmer's perspective, this can be thought of as mostly standard subroutine control behavior.
 
 Example:
 ```
