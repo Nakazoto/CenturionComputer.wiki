@@ -5,63 +5,105 @@ Halts the CPU6
 
 The HLT instruction will check the current interrupt level. If the interrupt level is 15, then the CPU6 enters the Halt state which can be exited with a backplane interrupt or DMA interrupt, or by toggling the R or I dip switches. If the interrupt level is not 15, then HLT will trigger an [abort trap](https://github.com/sjsoftware/centurion-cpu6/wiki/Abort-Trap) with value 1.
 
-Examples:
-`HLT`
+Example:
+```
+      XFR=     X'00FF',Z    ; Load Z reg. with a value of FF
+TOP   INR      Y            ; Increment Y reg. by one
+      SUB      Z,Y          ; Subtracts Z-Y
+      BNZ      TOP          ; Branch if Not Zero to TOP
+      HLT                   ; If Zero, restart whole program
+```
+This is a simple loop that initially sets Z to a value of `0x00FF`, then it subtracts Y from Z and tests if the result is 0. If the result is not zero (ie. Z is not equal to Y), it jumps back to `TOP`, increments Y and tests again. If the result is zero, it skips to `HLT` which will Halt the CPU. This illuminate the HALT LED on the front panel and the system must be restarted from there.
 
 ## 0x01: NOP
 No operation.
 
 NOP does not have any microcode, the initial instruction decoding provides the microcode address for the start of the instruction loop.
 
-Examples:
+Example:
 `NOP`
 
 ## 0x02: SF
 Set the fault flag. Other flags are unaffected.
 
-Examples:
-`SF`
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x03: RF
 Reset the fault flag to zero. Other flags are unaffected.
 
-Examples:
-`RF`
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x04: EI
-Enable interrupt
+Enable Interrupt.
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x05: DI
-Disable interrupt
+Disable Interrupt
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x06: SL
-Set link/carry
+Set Link/carry
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x07: RL
-Reset link/carry
+Reset Link/carry
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x08: CL
 Complement/invert link/carry
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x09: RSR
 This is a Return from SubRoutine instruction. MORE INFORMATION ON WHAT EXACTLY HAPPENS IN A JSR/RSR RUN HERE!
 
-Examples:
+Example:
 ```
       CLR      Y            ; Set Y reg. to 0x00
 LOOP  JSR/     DELY         ; Jump to DELY subroutine
@@ -77,28 +119,41 @@ This is a short loop that initially sets the Y register to 0 and then loops fore
 ## 0x0A: RI
 Return from interrupt
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x0B: Illegal Operation
 Illegal instructions will trigger an abort trap. The instruction 0B has a different initial instruction decoding from the rest of the illegal instructions. On the EE200 this is an RIM instruction. It's possible that this instruction was never used by Centurion and was replaced by a user mode instruction on the CPU5. Possibly it was removed from the CPU6 as it was replaced by another instruction.
 
 ## 0x0C: SYN
-Text
+TEXT.
 
-Examples:
-* Text
+MORE EXPLANATION.
+
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
  
 ## 0x0D: PCX
 Transfer PC to X
 
-Examples:
-* Text
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
 
 ## 0x0E: DLY
 4.55 ms delay
 
-Examples:
+Example:
 ```
 DELY  DLY                   ; 4.55ms delay
       DCR      Y            ; Decrement Y value
@@ -110,5 +165,8 @@ This is short delay subroutine that counts down the Y value and loops back to th
 ## 0x0F: RSV
 Return from SVC
 
-Examples:
-* Text
+Example:
+```
+Text
+```
+EXPLANATION OF EXAMPLE CODE
