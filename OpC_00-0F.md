@@ -15,7 +15,7 @@ TOP   INR      X            ; Increment X reg. by one
       BNZ      TOP          ; Branch if Not Zero to TOP
       HLT                   ; If Zero, restart whole program
 ```
-This is a simple loop that initially sets Z to a value of `0x00FF`, then it subtracts Y from Z and tests if the result is 0. If the result is not zero (ie. Z is not equal to Y), it jumps back to `TOP`, increments Y and tests again. If the result is zero, it skips to `HLT` which will Halt the CPU. This illuminate the HALT LED on the front panel and the system must be restarted from there.
+This is a simple loop that initially sets Z to a value of `0x00FF` and clears the X register to 0. It then copies X to Y and subtracts Y from. It then tests if the result is 0, and if it is not zero (ie. Z is not equal to Y), it jumps back to `TOP`, increments X and tests again. If the result is zero, it skips to `HLT` which will Halt the CPU. This illuminate the HALT LED on the front panel and the system must be restarted from there.
 
 ## 0x01: NOP
 No operation.
