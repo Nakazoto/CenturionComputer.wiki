@@ -107,9 +107,10 @@ This is a Return from SubRoutine instruction. MORE INFORMATION ON WHAT EXACTLY H
 
 Example:
 ```
-      CLR      Y            ; Set Y reg. to 0x00
-LOOP  JSR/     DELY         ; Jump to DELY subroutine
-      INR      Y            ; Increment Y value
+      CLR      X,1          ; Clears X register and initializes with a 1
+LOOP  XFR      X,Y          ; Transfer X register into Y
+      JSR/     DELY         ; Jump to DELY subroutine
+      INR      X            ; Increment X value
       JMP      LOOP         ; Jump to LOOP label
 DELY  DLY                   ; 4.55ms delay
       DCR      Y            ; Decrement Y value
