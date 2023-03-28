@@ -168,12 +168,12 @@ BM = Branch if minus set
 BP = Branch on positive
 BGZ = Branch if greater than zero
 BLE = Branch if less than or equal to zero
-BS1 = Branch is sense switch 1 is set
-BS2 = Branch is sense switch 2 is set
-BS3 = Branch is sense switch 3 is set
-BS4 = Branch is sense switch 4 is set
-BI = 
-BCK = 
+BS1 = Branch if sense switch 1 is set
+BS2 = Branch if sense switch 2 is set
+BS3 = Branch if sense switch 3 is set
+BS4 = Branch if sense switch 4 is set
+BI = Branch if interrupts enabled
+BCK = Branch if clock enabled
 ```
 ## 0x20 ~ 0x2F
 [INRB, DCRB, CLRB, IVRB, SRRB, SLRB, RRRB, RLRB, INAB, DCAB, CLAB, IVAB, SRAB, SLAB, PageTable, DMA](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_20-2F)
@@ -264,10 +264,10 @@ LST = Load status
 SST = Store status
 ```
 ## 0x70 ~ 0x7F
-[JMP, EP, MUL, DIV, JSR, STK, POP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_70-7F)
+[JMP, EPE, MUL, DIV, JSR, STK, POP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_70-7F)
 ```
 JMP = Jump
-EP =
+EPE = Enable Parity Error
 MUL = Multiply word register and word register
 DIV = Divider word register and word register
 JSR = Jump to subroutine
@@ -278,31 +278,31 @@ POP = Pop from stack
 [LDAB, DPE](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_80-8F)
 ```
 LDAB = Load A register byte
-DPE =
+DPE = Disable Parity Error
 ```
 ## 0x90 ~ 0x9F
 [LDA, SOP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_90-9F)
 ```
 LDA = Load A register word
-SOP =
+SOP = Set Odd Parity
 ```
 ## 0xA0 ~ 0xAF
 [STAB, SEP](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_A0-AF)
 ```
 STAB = Store A register byte
-SEP = 
+SEP = Set Even Parity
 ```
 ## 0xB0 ~ 0xBF
 [STA, ECK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_B0-BF)
 ```
 STA = Store A register word
-ECK =
+ECK = Enable Clock
 ```
 ## 0xC0 ~ 0xCF
 [LDBB, DCK](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_C0-CF)
 ```
 LDBB = Load B register byte
-DCK = 
+DCK = Disable Clock
 ```
 ## 0xD0 ~ 0xDF
 [LDB, STR, SAR](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_D0-DF)
@@ -321,6 +321,6 @@ LAR = Load A register
 [STB, LIO/SIO, MVL](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_F0-FF)
 ```
 STB = Store B register word
-LIO/SIO = 
+LIO/SIO = Load IO/Store IO
 MVL = Move long
 ```
