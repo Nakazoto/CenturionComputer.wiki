@@ -74,7 +74,11 @@ The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) ad
   * 0000 1000 = Drive 4, Platter 1
 
 # Schematics
-No schematics have been reverse engineered for this board at this time.
+Meisaka has once again done some staggeringly good reverse engineering work on the FFC cards. We believe the schematic is 99% done with only minor things left to verify. The quality of the PNG created for display here is lacking, [so click this link here to view the full SVG file.](https://github.com/Meisaka/CenMiniCom/tree/main/DSK)
+
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/Schematic/DSK.png)
 
 # ROM Backups
 The only ROM on the DSK/AUT board is the MM1702 Ceramic EPROM in the center of the board that contains the bootstrap code for CPU4 systems. The DSK/AUT and DSKII board work in tandem to interface with the [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive).
