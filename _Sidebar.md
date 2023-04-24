@@ -34,6 +34,7 @@
 * [WIPL and LOAD](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD)
 * [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
+    * [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Decompiled-Source))
     * [CPL (Centurion Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
     * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
     * [BASIC (Basic Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language))
