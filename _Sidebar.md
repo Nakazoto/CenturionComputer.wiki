@@ -34,10 +34,13 @@
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
     * [CPL (Centurion Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
     * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
+    * [BASIC (Basic Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language))
 * [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
     * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
+    * [CAT (Centurion ConCATenate)](https://github.com/Nakazoto/CenturionComputer/wiki/CAT)
     * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
+* [General Ledger](https://github.com/Nakazoto/CenturionComputer/wiki/General-Ledger)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 
 **[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
