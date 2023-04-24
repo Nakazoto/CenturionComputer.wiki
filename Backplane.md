@@ -1,4 +1,4 @@
-# Backplane
+# 14-Slot Backplane
 The backplane for the original CPU4 model was very simple, however for the CPU5 and CPU6 models, the backplane gained additional logic for the newly positioned bootstrap ROM as well as interfacing with the front panel. The backplane shown here is for a CPU6 system.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
@@ -20,6 +20,16 @@ Additionally, a NE567 is used to create a phase shifted sine wave based on the m
 This is the connector pinout as best as we currently understand it.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CardEdgeConnectorPinout_v2.png)
+
+# 7-Slot Backplane
+The 7-slot backplane was used in desk systems and sized such that a more compact design could be achieved. This particular backplane is for a CPU5 system, and may therefore be a little different than a CPU6 backplane.
+
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
+PICTURES FORTHCOMING
+
+# Schematic
+There is no schematic for the 7-slot backplane as yet.
 
 # ROM Backups
 The only ROM on the backplane is the TBP18S42 (or 6349) mask ROM that contains the bootstrap code for CPU5 and CPU6 systems.
