@@ -29,9 +29,3 @@ The only ROM on the backplane is the TBP18S42 (or 6349) mask ROM that contains t
 | Board | Location | Usage | IC | Link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | BPN | N/A | Bootstrap | TBP18S42 (6349) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/BPN-TBP18S42N) |
-
-# Notable ICs
-Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
-
-* 6309 ROM - 2,048 (256 x 8-bit) Read Only Memory - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/Datasheets/6309PROM.pdf)
-* NE567 - Phase Locked Loop IC - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/Datasheets/NE567.pdf)
