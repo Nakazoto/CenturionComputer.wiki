@@ -34,7 +34,12 @@ This schematic was reverse engineered by tracing out each individual line on the
 
 Note: The CL2 and CL3 LEDs are swapped from the wiring on the front panel, which gives incorrect indication of the interrupt level. We believe this may have been fixed by swapping the traces on the [[backplane]] on newer revisions. The counterfeit backplane which is a newer revision we think has these lines swapped to give a correct indication.
 
-# Notable ICs
-Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
+# Desk System Front Panel
+This front panel is quite a bit different as it only has three switches and three LEDs. It was intended for the Desk System and therefore needed to be much more compact. As a result, the CPU plugs directly into the backplane instead of the front panel. The front panel itself only has one ribbon cable connector, which also plugs directly into the backplane.
 
-* 74LS123 - Retriggerable monostable multivibrators - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Front%20Panel/Datasheets/sn54123.pdf)
+Right click and "Save As..." or "Open Image in New Tab" for full resolution.
+
+PICTURES FORTHCOMING
+
+# Schematic
+There is no schematic as yet for the desk system front panel.
