@@ -89,7 +89,3 @@ The CPU6 contains 8 ROMs in total that are all part of the microcode used to emu
 | CPU6 | L3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_MWL311) |
 | CPU6 | M3 | Microcode | AM27S191 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_MWM311) |
 | CPU6 | B13 | Combinatorial Logic for instruction decoding | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CPU_B13) |
-
-# Notable ICs
-Here is a list of notable ICs used on the CPU6 with links to their datasheets. Standard 7400 series logic chips are not included in this list.
-
