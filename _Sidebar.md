@@ -8,6 +8,7 @@
     * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
     * [Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Reconstructions)
 * [CPU5 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)
+    * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Instructions)
 * [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
