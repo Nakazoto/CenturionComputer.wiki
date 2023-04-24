@@ -43,6 +43,3 @@ It should be noted that these ROM files look very suspect. It is highly likely t
 | CMD | HF3 | Microcode | TBP28S86AN | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_HF311) |
 | CMD | F12 | Microcode | 6309 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_F12-11) |
 | CMD | H15 | Microcode | TBP18S030 | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Z.%20ROM%20Backup/CMD_H15) |
-
-# Notable ICs
-Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
