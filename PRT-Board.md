@@ -23,9 +23,3 @@ Here are the Logisim files for different parts that were reverse engineered on t
 [Interrupt Control (Logisim Evolution)](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/Schematics/Interrupts_LE.circ)
 
 [Addressing Control (Logisim Evolution)](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/Schematics/Control.circ)
-
-# Notable ICs
-Here is a list of notable ICs used on the diagnostic board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
-
-* 74LS199 - 8-bit Parallel in, Parallel out Shift Register - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/Datasheets/74199.pdf)
-* 74LS42 - 4-line BCD to 10-line Decimal Decoder - [Datasheet](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Printer%20Board/Datasheets/74199.pdf)
