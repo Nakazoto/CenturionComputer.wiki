@@ -73,9 +73,3 @@ Right click and "Save As..." or "Open Image in New Tab" to see full resolution o
 
 Meisaka's Schematic:
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/Schematics/Meisaka_MUXSchema_v3.png)
-
-
-# Notable ICs
-Here is a list of notable ICs used on the MUX board with links to their datasheets. Standard 7400 series logic chips are not included in this list.
-
-[IM6402](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/Datasheets/IM6402.pdf) - the UART chip, around which the board is built.
