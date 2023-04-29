@@ -1,13 +1,17 @@
 # CPU5 Board
-The CPU4 was the initial CPU design and was named the "CPU4" due to the fact that it was comprised of four separate cards: three CPU cards and one DMA card. The CPU5 integrated all of this into just two cards that were linked through connectors and filled up two slots, much like the FFC card. The CPU6 took the CPU5 design one step further and integrated it all onto a single board, using a complex multiwire design and a more fleshed out instruction set. THe CPU5 shown here is an early revision with lots of bodge wires to fix design errors.
+The CPU4 was the initial CPU design and was named the "CPU4" due to the fact that it was comprised of four separate cards: three CPU cards and one DMA card. The CPU5 integrated all of this into just two cards that were linked through connectors and filled up two slots, much like the [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board). The [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) took the CPU5 design one step further and integrated it all onto a single board, using a complex multiwire design and a more fleshed out instruction set. The CPU5 shown here is an early revision with lots of bodge wires to fix design errors.
 
 There are also two daughter boards attached to the PCBs. One contains two AMD source SRAM chips and the other jumper configurations. Initially Centurion was planning on using TI sourced SRAM chips, but TI discontinued the chip after Centurion had ordered its first batch of CPU5 cards from the PCB manufacturer. The AMD SRAM daughter board was the fix for these early boards.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU5%20Board/HiRes%20Photos/CPU5_HiRes_Scan_Front.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU5%20Board/HiRes%20Photos/CPU5_Pri_HiRes_Scan_Front.jpg)
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU5%20Board/HiRes%20Photos/CPU5_HiRes_Scan_Back.jpg)
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU5%20Board/HiRes%20Photos/FFC_Pri_HiRes_Scan_Back.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU5%20Board/HiRes%20Photos/CPU5_Sec_HiRes_Scan_Front.jpg)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CPU5%20Board/HiRes%20Photos/CPU5_Sec_HiRes_Scan_Back.jpg)
 
 # Instruction List
 A nearly full instruction list has been created based on some documentation that was found for the Eldorado Electrodata Corporation EE200 CPU, which we believe was a predecessor of the Centurion CPU4. The CPU5 features some differences, and we're not 100% certain what those differences are exactly yet. The primary difference is that the CPU5 implemented better DMA features than the CPU4, but the ISA should be largely the same. 
