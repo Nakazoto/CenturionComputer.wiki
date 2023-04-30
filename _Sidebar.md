@@ -12,7 +12,7 @@
 * [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
-* [MEM Board](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board)
+* [MEM Boards](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board)
     * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
 * [MUX Board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
     * [Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Reconstructions)
