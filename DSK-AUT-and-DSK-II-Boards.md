@@ -20,20 +20,62 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Drive%20Control%20Boards/HiRes%20Photos/DSK2_HiRes_Scan_Back.jpg)
 
 # MMIO Control
-The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) addressing. Below is a table of the specific addresses and their functions.
+The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) addressing. Below is a table of the specific addresses and their functions. Credit Meisaka and Ken Romaine for the amazing work remembering and reverse engineering the full MMIO usage of the Hawk.
 
-* **F148 -> Hawk Command Register**
-  * 00: Read  
-  * 01: Write
-  * 02: Seek
-  * 03: RTZ 
-  * 04: Verify read
-  * 05: Format command step 2
-  * 06: Format command step 1 
+* **F14F -> Clear Interrupts (write only)**
+  * De-assert DSK2 interrupt
 
-* **F144/F145 -> Hawk Status Register** 
+* **F14E -> Enable Interrupts (write only)**
+
+* **F14D -> Disable Interrupts (write only)**
+  * DSK2 interrupts retain their asserted state
+
+* **F14C -> Assert DSK2 Interrupt (write only)**
+
+* **F14B -> Reset DSK Cards (write only)**
+
+* **F14A -> Diag. Clock Control (write only)**
+  * 0000 = Internal clock, clear
+  * 0001 = Internal clock, no change
+  * 0010 = Internal clock, toggle
+  * 0011 = Internal clock, set
+  * 0000 = Sep Read clock, clear
+  * 0100 = Sep Read clock, no change
+  * 1000 = Sep Read clock, toggle
+  * 1100 = Sep Read clock, set
+
+* **F149 -> Diag. Control Register/Status Register**
+  * F149 Write
+    * 0000 0001 = Asserts Separated Read Data pin
+    * 0000 0010 = Asserts Sector Index Pulse pin
+    * 0000 0100 = Asserts On Sector signal (DSK1/2)
+    * 0000 1000 = enables diag. features and asserts, clock control, and disables main crystal clock, DMA bus output, and timeout errors
+  * F149 Read
+    * Current state of output shift register
+
+* **F148 -> Hawk Command/Status Register**
+  * F148 Write
+    * 00: Read  
+    * 01: Write
+    * 02: Seek
+    * 03: RTZ 
+    * 04: Verify read
+    * 05: Format command step 2
+    * 06: Format command step 1 
+  * F148 Read
+    * Current state of input shift register
+
+* **F147 -> Unused**
+
+* **F146 -> Unused**
+
+* **F144/F145 -> Hawk Status Register (read only)** 
   * F144: Read Status	
     * 0000 0000 = All good
+    * 0000 0001 = DSK2 Busy
+    * 0000 0010 = Hawk fault
+    * 0000 0100 = Hawk seek error
+    * 0000 1000 = Set by Hawk spare, cleared by DSK2 RTZ
     * 0001 0000 = Format error
     * 0010 0000 = Sector address error
     * 0100 0000 = CRC error
@@ -48,7 +90,7 @@ The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) ad
     * 0100 0000 = Write Enable on?
     * 1000 0000 = Write Protect on		
 
-* **F143 -> Write bit mask**
+* **F143 -> Write bit mask (0 = protect, 1 = write)**
   * 0000 0001 = Drive 1, Platter 0
   * 0000 0010 = Drive 1, Platter 1
   * 0000 0100 = Drive 2, Platter 0
