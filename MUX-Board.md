@@ -64,6 +64,56 @@ The standard channel format is 7 bits, an even parity bit, and one stop bit, at 
 There is enough MMIO space for 16 MUX cards. The second-lowest order nibble determines which MUX card the MMIO is selecting. All credit goes to Meisaka for the unbelievable work figuring all this out!
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MUX%20Boards/MMIO.png)
 
+* F20F -> Special interrupt information address
+* F2xF -> Reset
+  * On Read = N/A
+  * On Write = Clears interrupts, resets UARTs and most registers
+* F2xE -> Interrupt control
+  * On Read = N/A
+  * On Write = Interrupts on
+* F2xD -> Interrupt control
+  * On Read = N/A
+  * On Write = Interrupts off
+* F2xC -> Interrupt control
+  * On Read = N/A
+  * On Write = Software triggered transmit interrupt
+* F2xB -> Baud Rate control
+  * On Read = N/A
+  * On Write = Baud rate generator divisor (Baud = Crystal / (256 * (256 - N));N != 0
+* F2xA -> Interrupt control
+  * On Read = N/A
+  * On Write = Sets interrupt level
+* F2x9 -> Unused
+  * On Read = N/A
+  * On Write = N/A
+* F2x8 -> RTS Control
+  * On Read = N/A
+  * On Write = Allows setting which port uses RTS flow control
+* F2x7 -> MUX Port 3 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x6 -> MUX Port 3 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+* F2x5 -> MUX Port 2 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x4 -> MUX Port 2 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+* F2x3 -> MUX Port 1 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x2 -> MUX Port 1 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+* F2x1 -> MUX Port 0 Data I/O
+  * On Read = Received Data
+  * On Write = Transmit Data
+* F2x0 -> MUX Port 0 Status/Control
+  * On Read = Read status of MUX port (Rx data available, Tx buffer empty, Parity error, Framing error, Overrun, Clear To Send)
+  * On Write = Sets control of MUX port (Baud rate, Parity, Data length, Stop bit)
+
 # MUX Interrupt Order of Operations
 ## Read:
 **MUX receives a byte**
