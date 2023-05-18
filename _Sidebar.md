@@ -6,6 +6,7 @@
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
     * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+    * [Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Registers)
     * [Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Reconstructions)
 * [CPU5 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)
     * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Instructions)
