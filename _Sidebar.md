@@ -72,3 +72,4 @@
 * [Behind the Scenes Photos](https://github.com/Nakazoto/CenturionComputer/wiki/BTS-Photos)
 * [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual)
 * [Discord Chat](https://github.com/Nakazoto/CenturionComputer/wiki/Discord-Chat)
+* [Things To Do](https://github.com/Nakazoto/CenturionComputer/wiki/Things-To-Do)
