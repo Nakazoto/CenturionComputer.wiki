@@ -28,6 +28,7 @@ CCDP is a custom diagnostic package developed for the Centurion by Tergav. It ha
 
 [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
   * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
+  * [CAT (Centurion ConCATenate)](https://github.com/Nakazoto/CenturionComputer/wiki/CAT)
   * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 
 ## TXT and KOMPOZ
