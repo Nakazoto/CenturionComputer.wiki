@@ -25,7 +25,6 @@
 **[CPU6 Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)**
 * [Internal Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Internal-Registers)
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
-* [Pin Connections](https://github.com/Nakazoto/CenturionComputer/wiki/Pin-Connections)
 
 **[Other Centurion Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Other-Centurion-Hardware)**
 * [Micro Plus and PC](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC)
