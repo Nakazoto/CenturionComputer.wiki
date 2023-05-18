@@ -12,7 +12,7 @@ There are eight registers available, though care should be taken with some regis
 | C | CD | C |  |  | Context Register | Contains the status condition indicators (fault, link, minus, and value) and preceding interrupt level |
 | P | EF | P |  |  | Program Counter Base | Contains initial program counter value to be used when starting up or returning from interrupt |
 
-INSERT PHOTO OF EACH REGISTER VALUE FROM TOS6
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/Registers.png)
 
 # Contexts
 Each register and the flags appears to exist in 16 contexts and these contexts are mapped between 0x0000 and 0x00FF 16 bytes per context starting with context 0 and working upwards. The registers are stored in the memory in the order given above. Writing to the memory of another context updates the registers for that context. Writing to the memory for your own context appears to change the register value except for P and C.
