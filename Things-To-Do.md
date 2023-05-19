@@ -50,8 +50,9 @@ Here is a list of things that need doing on the Wiki:
   * Add CPU7 pictures from ZTron brochure and Bud
   * Add photo of Cruze Computers
 * [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/Decompiled-Source)
-  * Create page
-  * Create a list of all decompiled source we have so far and what each file is
+  * ~~Create a list of all decompiled source we have so far and what each file is~~
+  * Update the "Notes" section for many of the OpSys related files
+  * Continue updating as more files get disassembled
 * [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language))
   * There is so, so much to update here
   * Uh, just look at the page and fill in what we now know
