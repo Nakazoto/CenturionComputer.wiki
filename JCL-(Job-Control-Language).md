@@ -65,7 +65,7 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 
 | JCL Command | Usage |
 | ------------- | ------------- |
-| .BACKUP |  |
+| .BACKUP | Backup disk to tape? |
 | .CANCEL | Cancels a job. |
 | .CLR | Clears a physical drive or library. Allows you to reset filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. |
 | .CODE |  |
@@ -94,7 +94,7 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .PARM |  |
 | .PAUSE | Waits for a newline input. |
 | .PRI | Sets current terminal priority (1 to 127). This controls how many clock cycles that user gets priority over. |
-| .REL | Release file? |
+| .REL | Releases a file mapping. |
 | .REORG | Reorganize a physical drive. This defragments the disk by rewriting it completely to a new drive. |
 | .RESTORE | Restore from one drive to another. |
 | .REWIND | Rewind tape? |
