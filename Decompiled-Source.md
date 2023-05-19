@@ -43,20 +43,21 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 ## Decompiled Files
 | File | Notes | Link |
 | --------- | ---------- | --------- |
-| Autoload | ROM located on [DSK/AUT board](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/autload.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/basic.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/boot.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/kompoz.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx002.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx003.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx009.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx010.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx012.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx013.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx014.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm5.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xbcom.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xhexlst.asm) |
-|  |  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xsmcb.asm) |
+| Autoload | ROM located on [DSK/AUT board](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) to bootstrap CPU4 systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/autload.asm) |
+| BASIC Compiler | Called to compile a [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) program into pseudocode | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/basic.asm) |
+| Bootstrap | ROM located on [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) to bootstrap [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/boot.asm) |
+| KOMPOZ | Executable for the [KOMPOZ text editor](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/kompoz.asm) |
+| OJX03 | OpSys related file | https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx03.asm |
+| TX002 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx002.asm) |
+| TX003 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx003.asm) |
+| TX004 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
+| TX009 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx009.asm) |
+| TX010 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx010.asm) |
+| TX012 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx012.asm) |
+| TX013 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx013.asm) |
+| TX014 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx014.asm) |
+| XASSM | Assembler that builds [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) machine code from [Assembly code](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm.asm) |
+| XASSM5 | Assembler that builds [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) machine code from [Assembly code](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm5.asm) |
+| XBCOM | ???? | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xbcom.asm) |
+| XHEXLST | Hexadecimal viewer | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xhexlst.asm) |
+| XSMCB | Sets the control byte of the [MUX board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) to change baud rate, data, etc. | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xsmcb.asm) |
