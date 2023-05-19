@@ -112,7 +112,7 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .VOL |  |
 | .VSPEC | Gets information about the disk volume. |
 | .WEOT |  |
-| .WIPLT | Install WIPL on a drive? |
+| .WIPLT | Install WIPL on a drive. |
 
 # Full Explanation for Each JCL Command
 ## .CLR
