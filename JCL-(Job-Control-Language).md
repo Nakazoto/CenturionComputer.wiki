@@ -65,11 +65,18 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 
 | JCL Command | Usage |
 | ------------- | ------------- |
+| .BACKUP |  |
+| .CANCEL |  |
 | .CLR | Clears a physical drive or library. Allows you to reset filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. |
+| .CODE |  |
+| .COMPRESS |  |
 | .DEL | Deletes a file or library. (# = platter) |
 | .DIR | Shows a directory listing (# = platter) |
+| .DSPEC |  |
+| .DUMP |  |
 | .END | Denote the end of a JCL script. WARNING: Do not use .END without a preceding .JOB. Otherwise you are trying to end JCL as a whole. | 
 | .ENTER | Waits for input from the console and stores in variable #. | 
+| .EXPAND |  |
 | .FORMAT | Formats a physical drive. Allows you to set filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. | 
 | .FSPEC | Get's specifications of a file |
 | .GUARD | Applies software protection preventing format/newdsk/etc. |
@@ -77,16 +84,21 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .JOB | Starts a JCL job, defining the job name and some parameters. |
 | .LOAD | Loads a module in to the current partition. |
 | .LOG | Turns on logging (prints JCL information to a device (CRT, printer, etc.)) |
+| .MULTP |  |
 | .NAM | Renames a file. |
 | .NEW | Creates a new file. |
+| .NODUMP |  |
 | .NOGUARD | Removes software protection allowing format/newdsk/etc. (# = platter) |
 | .NOLOG | Turns off log to CRT so unnecessary messages aren't seen |
 | .NOTIME | Turns off printing timestamps after commands |
+| .PARM |  |
 | .PAUSE | Waits for a newline input. |
 | .PRI | Sets current terminal priority (1 to 127). This controls how many clock cycles that user gets priority over. |
 | .REL | Release file? |
 | .REORG | Reorganize a physical drive. This defragments the disk by rewriting it completely to a new drive. |
 | .RESTORE | Restore from one drive to another. |
+| .REWIND |  |
+| .RSKIP |  |
 | .RUN | Runs an executable. Executable files start with the letter "X". |
 | .SETA | Sets JCL variables up to 10 characters long and also parses mathematical statements. |
 | .SETC | Set a JCL variable as a string. |
@@ -97,7 +109,9 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .STOP | Stops the current job. This is meant to stop background jobs like the printer spooler. |
 | .TIME | Turns on timestamps in logging. |
 | .USE | Set up a file to be used by an executable. |
+| .VOL |  |
 | .VSPEC | Gets information about the disk volume. |
+| .WEOT |  |
 | .WIPLT | Install WIPL on a drive? |
 
 # Full Explanation for Each JCL Command
