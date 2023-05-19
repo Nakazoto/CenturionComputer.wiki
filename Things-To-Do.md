@@ -49,7 +49,7 @@ Here is a list of things that need doing on the Wiki:
   * Add MicroPlus lineup pictures
   * Add CPU7 pictures from ZTron brochure and Bud
   * Add photo of Cruze Computers
-* [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Decompiled-Source))
+* [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/Decompiled-Source)
   * Create page
   * Create a list of all decompiled source we have so far and what each file is
 * [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language))
