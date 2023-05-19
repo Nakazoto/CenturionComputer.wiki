@@ -68,7 +68,7 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .BACKUP | Backup disk to tape? |
 | .CANCEL | Cancels a job. |
 | .CLR | Clears a physical drive or library. Allows you to reset filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. |
-| .CODE |  |
+| .CODE | Allows user to set a passcode for a disk. |
 | .COMPRESS |  |
 | .DEL | Deletes a file or library. (# = platter) |
 | .DIR | Shows a directory listing (# = platter) |
@@ -109,7 +109,7 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .STOP | Stops the current job. This is meant to stop background jobs like the printer spooler. |
 | .TIME | Turns on timestamps in logging. |
 | .USE | Set up a file to be used by an executable. |
-| .VOL |  |
+| .VOL | Rename a volume? |
 | .VSPEC | Gets information about the disk volume. |
 | .WEOT | Write End Of Tape? |
 | .WIPLT | Install WIPL on a drive. |
