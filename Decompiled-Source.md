@@ -47,15 +47,16 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | BASIC Monitor | Called to load the [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) monitor to allow BASIC executables to run| [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/basic.asm) |
 | Bootstrap | ROM located on [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) to bootstrap [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/boot.asm) |
 | KOMPOZ | Executable for the [KOMPOZ text editor](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/kompoz.asm) |
+| OJX00 | ??? | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx00.asm) |
 | OJX03 | Handles the .STA [JCL command](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx03.asm) |
-| TX002 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx002.asm) |
-| TX003 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx003.asm) |
-| TX004 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
-| TX009 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx009.asm) |
-| TX010 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx010.asm) |
-| TX012 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx012.asm) |
-| TX013 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx013.asm) |
-| TX014 | OpSys related file | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx014.asm) |
+| TX002 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx002.asm) |
+| TX003 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx003.asm) |
+| TX004 | OpSys transient file: get string date | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
+| TX009 | OpSys transient file: load private library | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx009.asm) |
+| TX010 | OpSys transient file: get integer date | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx010.asm) |
+| TX012 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx012.asm) |
+| TX013 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx013.asm) |
+| TX014 | OpSys transient file: open file by name/disk | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx014.asm) |
 | XASSM | Assembler that builds [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) machine code from [Assembly code](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm.asm) |
 | XASSM5 | Assembler that builds [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) machine code from [Assembly code](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm5.asm) |
 | XBCOM | Called to compile a [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) program into pseudocode | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xbcom.asm) |
