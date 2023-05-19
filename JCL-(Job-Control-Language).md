@@ -73,6 +73,7 @@ The S.DSORT executable will read the three lines that follow to get the paramete
 | .FORMAT | Formats a physical drive. Allows you to set filesystem parameters. ALL DRIVE OR LIBRARY CONTENTS WILL BE DELETED. | 
 | .FSPEC | Get's specifications of a file |
 | .GUARD | Applies software protection preventing format/newdsk/etc. |
+| .IOA | Displays the I/O mappings. |
 | .JOB | Starts a JCL job, defining the job name and some parameters. |
 | .LOAD | Loads a module in to the current partition. |
 | .LOG | Turns on logging (prints JCL information to a device (CRT, printer, etc.)) |
@@ -289,6 +290,21 @@ Examples:
 .GUARD 0
 ```
   * Turns on software guard of drive 0.
+
+## .IOA
+Displays the I/O mappings.
+```
+.IOA [ALL]
+```
+Examples:
+```
+.IOA
+```
+  * Prints the mappings for the current partition.
+```
+.IOA ALL
+```
+  * Prints the mappings for all partitions.
 
 ## .JOB
 Starts a JCL job, defining the job name and some parameters.
