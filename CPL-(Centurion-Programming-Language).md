@@ -88,96 +88,109 @@ After compiling and running the above program, this is the result:
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/PE01_ans.jpg)
 
 # CPL Command Quick Reference List
-| Command / Usage | Notes |
+| **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
-| ABS (arg) | Absolute Value |
-| ADLST (address, address, ...) | |
-| BUFFER label (n) [, label (n), label (n), ...] |
-| CALL subroutine [(name, name, ...)] |
-| CLOSE file [,file, file, ...] | |
-| COPY label [SYSn] | |
-| CPL | |
-| CURB (file, number) | |
-| CURP (file, column, line) | |
-| CURS (file, number, string) | |
-| CURSOR (file, line, column) | |
-|DECODE (string, format) variable, variable, ... | |
-| DECR integer [,n] | |
-| DECREMENT integer [,n] | |
-| DEFINE label:'string'[,label:'string', ...]| |
-| DIRECT | |
-| DUMP (address1, address2) | |
-| EJECT | |
-| ENCODE (string, format) variable, variable, ...| |
-| END | |
-| END DO | |
-| ENDFILE file [,file, file, ...] | |
-| END LOOP | |
-| ENDREC | |
-| ENTRY | |
-| ENTRYPOINT label [,label, label, ...] | |
-| EQUATE label, expression | |
-| EXTERNAL label [,label, label, ...]  | |
-| FILE file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | |
-| FORMAT format: specification, specification, ... | |
-| FREE (file) | |
-| CALL FRER (file) | |
-| CALL GETR (file, record) | |
-| GO TO (label, label, ...) ON expression | |
-| GO TO label | |
-| GTIME (INTEGER, integer) | |
-| GTIME (STRING, string) | |
-| CALL HLDR (file) | |
-| HOLD (file) | |
-| IF (value operator value) action | |
-| IF (value operator value) DO / actions / END DO | |
-| IF (value operator value) DO / actions / END DO / ELSE action | |
-| IF (value operator value) DO / actions / END DO / ELSE DO / actions / END DO | |
-| IF (value operator value) DO / actions / END DO / ELSE | |
-| IF (value operator value) action / ELSE action | |
-| IF (value operator value) action / ELSE DO / actions / END DO | |
-| IF (value operator value) action / ELSE | |
-| IF (value) action | |
-| IFSTRING (string operator string) action | |
-| IFSTRING (string operator string) DO / actions / END DO | |
-| IFSTRING (string operator string) DO / actions / END DO / ELSE action | |
-| IFSTRING (string operator string) DO / actions / END DO / actions / END DO | |
-| IFSTRING (string operator string) DO / actions / END DO / ELSE | |
-| IFSTRING (string operator string) action / ELSE action | |
-| IFSTRING (string operator string) action / ELSE DO / actions / END DO | |
-| IFSTRING (string operator string) action / ELSE | |
-| INCR integer [,n] | |
-|INCREMENT integer [,n] | |
-| INTEGER label [,label, label, ...] | |
-| LDATE (form) [,label] | |
-| LEN (arg) | |
-| LOAD (mask, label, option) [(name, name, ...)] | |
-| LOOP j (a, b, c) | |
-| LOOP WHILE (value operator value) | |
-| MAX (arg1, arg2, ...) | |
-| MIN (arg1, arg2, ...) | |
-| MOD (arg1, arg2) | |
-| NOTE (file, integer) | |
-| OPEN access file / or / OPEN access (file, ...) [,access (file, ...) ,...] | |
-| ORIGIN address | |
-| PAGE EJECT | |
-| POINT (file, integer) | |
-| PRINT OFF | |
-| PRINT OFF [,COM] | |
-| PRINT ON | |
-| CALL PUTR (file, record) | |
-| READ (file, format) variable, variable, ... | |
-| READB (file, record) | |
-| RECORD record (n) | |
-| RESET file [,file,file,...] | |
-| RETRIEVE (type, location [,location, ...])| |
-| RETURN | |
-| RETURN/ TO label | |
-| REWIND file [,file, file, ...] | |
-| ROUND (arg1, arg2) | |
-| SDATE (form, label) | |
-| SET  label : n [,label:n, label:n, ...] | |
-| | |
-| | |
-| | |
-| | |
+| **ABS** (arg) | Absolute Value |
+| **ADLST** (address, address, ...) | |
+| **BUFFER** label (n) [, label (n), label (n), ...] |
+| **CALL** subroutine [(name, name, ...)] |
+| **CLOSE** file [,file, file, ...] | |
+| **COPY** label [SYSn] | |
+| **CPL** | |
+| **CURB** (file, number) | |
+| **CURP** (file, column, line) | |
+| **CURS** (file, number, string) | |
+| **CURSOR** (file, line, column) | |
+| **DECODE** (string, format) variable, variable, ... | |
+| **DECR** integer [,n] | |
+| **DECREMENT** integer [,n] | |
+| **DEFINE** label:'string'[,label:'string', ...]| |
+| **DIRECT** | |
+| **DUMP** (address1, address2) | |
+| **EJECT** | |
+| **ENCODE** (string, format) variable, variable, ...| |
+| **END** | |
+| **END DO** | |
+| **ENDFILE** file [,file, file, ...] | |
+| **END LOOP** | |
+| **ENDREC** | |
+| **ENTRY** | |
+| **ENTRYPOINT** label [,label, label, ...] | |
+| **EQUATE** label, expression | |
+| **EXTERNAL** label [,label, label, ...]  | |
+| **FILE** file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | |
+| **FORMAT** format: specification, specification, ... | |
+| **FREE** (file) | |
+| **CALL FRER** (file) | |
+| **CALL GETR** (file, record) | |
+| **GO TO** (label, label, ...) **ON** expression | |
+| **GO TO** label | |
+| **GTIME** (**INTEGER**, integer) | |
+| **GTIME** (**STRING**, string) | |
+| **CALL HLDR** (file) | |
+| **HOLD** (file) | |
+| **IF** (value operator value) action | |
+| **IF** (value operator value) DO / actions / **END DO** | |
+| **IF** (value operator value) DO / actions / **END DO** / **ELSE** action | |
+| **IF** (value operator value) DO / actions / **END DO** / **ELSE DO** / actions / **END DO** | |
+| **IF** (value operator value) DO / actions / **END DO** / **ELSE** | |
+| **IF** (value operator value) action / **ELSE** action | |
+| **IF** (value operator value) action / **ELSE DO** / actions / **END DO** | |
+| **IF** (value operator value) action / **ELSE** | |
+| **IF** (value) action | |
+| **IFSTRING** (string operator string) action | |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** | |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** / **ELSE** action | |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** / actions / **END DO** | |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** / **ELSE** | |
+| **IFSTRING** (string operator string) action / **ELSE** action | |
+| **IFSTRING** (string operator string) action / **ELSE DO** / actions / **END DO** | |
+| **IFSTRING** (string operator string) action / **ELSE** | |
+| **INCR** integer [,n] | |
+| **INCREMENT** integer [,n] | |
+| **INTEGER** label [,label, label, ...] | |
+| **LDATE** (form) [,label] | |
+| **LEN** (arg) | |
+| **LOAD** (mask, label, option) [(name, name, ...)] | |
+| **LOOP** j (a, b, c) | |
+| **LOOP WHILE** (value operator value) | |
+| **MAX** (arg1, arg2, ...) | |
+| **MIN** (arg1, arg2, ...) | |
+| **MOD** (arg1, arg2) | |
+| **NOTE** (file, integer) | |
+| **OPEN** access file / or / **OPEN** access (file, ...) [,access (file, ...) ,...] | |
+| **ORIGIN** address | |
+| **PAGE EJECT** | |
+| **POINT** (file, integer) | |
+| **PRINT OFF** | |
+| **PRINT OFF** [,COM] | |
+| **PRINT ON** | |
+| **CALL PUTR** (file, record) | |
+| **READ** (file, format) variable, variable, ... | |
+| **READB** (file, record) | |
+| **RECORD** record (n) | |
+| **RESET** file [,file,file,...] | |
+| **RETRIEVE** (type, location [,location, ...])| |
+| **RETURN** | |
+| **RETURN/ TO** label | |
+| **REWIND** file [,file, file, ...] | |
+| **ROUND** (arg1, arg2) | |
+| **SDATE** (form, label) | |
+| **SET** label : n [,label:n, label:n, ...] | |
+| **SETFORM** (file [,n] [,HOLD] [,FREE]) | |
+| **SGN** (arg) | |
+| **SKIP** (file,n) | |
+| **SPACE** n | |
+| **STOP** [code] | |
+| **STRING** label (n) (,label (n), label (n), ...) | |
+| **SUBROUTINE** label | |
+| **SYSTEM** [name] [(parameters)] | |
+| **TABLE** name (n) [,name (n), name (n), ...] | |
+| **TABLE** name (n) [,name (len,n), name (len,n), ...] | |
+| **TBLGET** table (integer) | |
+| **TBLPUT** table (integer) [:'string'] or [:value]| |
+| **TITLE** 'title' | |
+| **WRITE** (file, format) variable, variable, ... | |
+| **WRITEB** (file, record) | |
+| **WRITEN** (file, format) variable, variable, ... | |
+| **WRITN** (file, format) variable, variable, ... | |
