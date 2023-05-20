@@ -170,4 +170,17 @@ After compiling and running the above program, this is the result:
 | READB | READB (file, record) | |
 | RECORD | RECORD record (n) | |
 | RESET | RESET file [,file,file,...] | |
+| RETRIEVE | RETRIEVE (type, location [,location, ...])| |
+| RETURN | RETURN | |
+| RETURN TO | RETURN/ TO label | |
+| REWIND | REWIND file [,file, file, ...] | |
+| ROUND | ROUND (arg1, arg2) | |
+| SDATE | SDATE (form, label) | |
+| SET | SET  label : n [,label:n, label:n, ...] | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 | | | |
