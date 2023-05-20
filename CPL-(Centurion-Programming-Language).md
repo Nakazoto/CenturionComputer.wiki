@@ -88,15 +88,56 @@ After compiling and running the above program, this is the result:
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Images/PE01_ans.jpg)
 
 # CPL Command Quick Reference List
+
+### Program Control
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **END** | Marks the end of a CPL program. |
+| **ENTRY** | Indicates master program starting point. |
+| **STOP** [code] | Terminates CPL program and indicates a return to JCL. |
+| **SYSTEM** [name] [(parameters)] | Marks beginning of a CPL program or subprogram. |
+
+### Compiler Directives
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **COPY** label [SYSn] | Allows specific portions of code to be joined into an external source program. |
+| **CPL** | Tells compiler that subsequent commands will be in CPL language. |
+| **DIRECT** | Tells compiler that subsequent commands will be in assembly language. |
+| **EJECT** | Tells compiler to issue a top-of-form command to the device that is being output to. |
+| **PAGE EJECT** | Tells compiler to issue a top-of-form command to the device that is being output to. |
+| **PRINT OFF** | Tells compiler to print nothing during compilation. |
+| **PRINT OFF** [,COM] | Tells compiler to allow printing of CPL statements only. |
+| **PRINT ON** | Tells compiler to display generated assembler statement. |
+| **SPACE** n | Tells the compiler to insert blank lines in program listing. |
+| **TITLE** 'title' | Prints a title at the top of each page of program listing during compiling. |
+| ; | Semicolon functions as the comment character. |
+| - | Hyphen functions as the line continuation character. |
+| \ | Reverse slash allows multiple statements on the same source code line. |
+
+### Program Linkage
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **ENTRYPOINT** label [,label, label, ...] | Notifies compiler that labels are defined inside the program. |
+| **EXTERNAL** label [,label, label, ...]  | Notifies compiler that labels are defined outside the program. |
+
+### Reserving Memory
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- |
+| **BUFFER** label (n) [, label (n), label (n), ...] | Declares a temp. holding area during I/O. |
+| **DEFINE** label:'string'[,label:'string', ...]| Declares and assigns initial value for a character string. |
+| **INTEGER** label [,label, label, ...] | Declares 4- or 6-byte integer variable. |
+| **SET** label : n [,label:n, label:n, ...] | Declares and assigns initial value for a 4- or 6-byte integer variable. |
+| **STRING** label (n) (,label (n), label (n), ...) |  of a specified length. |
+| **TABLE** name (n) [,name (n), name (n), ...] | Declares an integer table. |
+| **TABLE** name (n) [,name (len,n), name (len,n), ...] | Declares a string table. |
+
+### TO SORT!
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
 | **ABS** (arg) | Absolute Value |
 | **ADLST** (address, address, ...) | |
-| **BUFFER** label (n) [, label (n), label (n), ...] |
-| **CALL** subroutine [(name, name, ...)] |
+| **CALL** subroutine [(name, name, ...)] | |
 | **CLOSE** file [,file, file, ...] | |
-| **COPY** label [SYSn] | |
-| **CPL** | |
 | **CURB** (file, number) | |
 | **CURP** (file, column, line) | |
 | **CURS** (file, number, string) | |
@@ -104,20 +145,13 @@ After compiling and running the above program, this is the result:
 | **DECODE** (string, format) variable, variable, ... | |
 | **DECR** integer [,n] | |
 | **DECREMENT** integer [,n] | |
-| **DEFINE** label:'string'[,label:'string', ...]| |
-| **DIRECT** | |
 | **DUMP** (address1, address2) | |
-| **EJECT** | |
 | **ENCODE** (string, format) variable, variable, ...| |
-| **END** | |
 | **END DO** | |
 | **ENDFILE** file [,file, file, ...] | |
 | **END LOOP** | |
 | **ENDREC** | |
-| **ENTRY** | |
-| **ENTRYPOINT** label [,label, label, ...] | |
 | **EQUATE** label, expression | |
-| **EXTERNAL** label [,label, label, ...]  | |
 | **FILE** file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | |
 | **FORMAT** format: specification, specification, ... | |
 | **FREE** (file) | |
@@ -148,7 +182,6 @@ After compiling and running the above program, this is the result:
 | **IFSTRING** (string operator string) action / **ELSE** | |
 | **INCR** integer [,n] | |
 | **INCREMENT** integer [,n] | |
-| **INTEGER** label [,label, label, ...] | |
 | **LDATE** (form) [,label] | |
 | **LEN** (arg) | |
 | **LOAD** (mask, label, option) [(name, name, ...)] | |
@@ -160,11 +193,8 @@ After compiling and running the above program, this is the result:
 | **NOTE** (file, integer) | |
 | **OPEN** access file / or / **OPEN** access (file, ...) [,access (file, ...) ,...] | |
 | **ORIGIN** address | |
-| **PAGE EJECT** | |
 | **POINT** (file, integer) | |
-| **PRINT OFF** | |
-| **PRINT OFF** [,COM] | |
-| **PRINT ON** | |
+|
 | **CALL PUTR** (file, record) | |
 | **READ** (file, format) variable, variable, ... | |
 | **READB** (file, record) | |
@@ -176,20 +206,12 @@ After compiling and running the above program, this is the result:
 | **REWIND** file [,file, file, ...] | |
 | **ROUND** (arg1, arg2) | |
 | **SDATE** (form, label) | |
-| **SET** label : n [,label:n, label:n, ...] | |
 | **SETFORM** (file [,n] [,HOLD] [,FREE]) | |
 | **SGN** (arg) | |
 | **SKIP** (file,n) | |
-| **SPACE** n | |
-| **STOP** [code] | |
-| **STRING** label (n) (,label (n), label (n), ...) | |
 | **SUBROUTINE** label | |
-| **SYSTEM** [name] [(parameters)] | |
-| **TABLE** name (n) [,name (n), name (n), ...] | |
-| **TABLE** name (n) [,name (len,n), name (len,n), ...] | |
 | **TBLGET** table (integer) | |
 | **TBLPUT** table (integer) [:'string'] or [:value]| |
-| **TITLE** 'title' | |
 | **WRITE** (file, format) variable, variable, ... | |
 | **WRITEB** (file, record) | |
 | **WRITEN** (file, format) variable, variable, ... | |
