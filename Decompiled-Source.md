@@ -41,12 +41,16 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 ```
 
 ## Decompiled Files
+
+### Boot
 | File | Notes | Link |
 | --------- | ---------- | --------- |
 | Autoload | ROM located on [DSK/AUT board](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) to bootstrap CPU4 systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/autload.asm) |
-| BASIC Monitor | Called to load the [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) monitor to allow BASIC executables to run| [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/basic.asm) |
 | Bootstrap | ROM located on [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) to bootstrap [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/boot.asm) |
-| KOMPOZ | Executable for the [KOMPOZ text editor](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/kompoz.asm) |
+
+### OpSys
+| File | Notes | Link |
+| --------- | ---------- | --------- |
 | OJX00 | Main [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) parser. Prints "CRT0 READY", launches other @OJX files | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx00.asm) |
 | OJX02 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.FSPEC` and `.DSPEC`| [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx02.asm) |
 | OJX03 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.STA` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx03.asm) |
@@ -60,6 +64,12 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | TX012 | OpSys transient file: gets the current date of a file into the A register | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx012.asm) |
 | TX013 | OpSys transient file: sets the date on a file from the A register | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx013.asm) |
 | TX014 | OpSys transient file: open file by name/disk | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx014.asm) |
+
+### Executables
+| File | Notes | Link |
+| --------- | ---------- | --------- |
+| BASIC Monitor | Called to load the [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) monitor to allow BASIC executables to run| [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/basic.asm) |
+| KOMPOZ | Executable for the [KOMPOZ text editor](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/kompoz.asm) |
 | XASSM | Assembler that builds [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) machine code from [Assembly code](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm.asm) |
 | XASSM5 | Assembler that builds [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) machine code from [Assembly code](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xassm5.asm) |
 | XBCOM | Called to compile a [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) program into pseudocode | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xbcom.asm) |
