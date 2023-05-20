@@ -57,7 +57,8 @@ Here is a list of things that need doing on the Wiki:
   * There is so, so much to update here
   * Uh, just look at the page and fill in what we now know
 * [CPL](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
-  * Finish the `CPL Command Quick Reference List`
+  * ~~Finish the `CPL Command Quick Reference List`~~
+  * Finish adding short definition of each command in `CPL Command Quick Reference List`
 * [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
   * Update once unknown commands are figured out
 * [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
