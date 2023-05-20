@@ -110,9 +110,9 @@ After compiling and running the above program, this is the result:
 | **PRINT ON** | Tells compiler to display generated assembler statement. |
 | **SPACE** n | Tells the compiler to insert blank lines in program listing. |
 | **TITLE** 'title' | Prints a title at the top of each page of program listing during compiling. |
-| **;** | Semicolon functions as the comment character. |
-| **-** | Hyphen functions as the line continuation character. |
-| **\** | Reverse slash allows multiple statements on the same source code line. |
+| ; | Semicolon functions as the comment character. |
+| - | Hyphen functions as the line continuation character. |
+| \ | Reverse slash allows multiple statements on the same source code line. |
 
 ### Program Linkage
 | **COMMAND** arguments | Notes |
