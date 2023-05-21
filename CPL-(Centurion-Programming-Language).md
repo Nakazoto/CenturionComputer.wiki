@@ -92,24 +92,24 @@ After compiling and running the above program, this is the result:
 ### Program Control
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
-| **END** | Marks the end of a CPL program. |
+| **SYSTEM** [name] [(parameters)] | Marks beginning of a CPL program or subprogram. |
 | **ENTRY** | Indicates master program starting point. |
 | **STOP** [code] | Terminates CPL program and indicates a return to JCL. |
-| **SYSTEM** [name] [(parameters)] | Marks beginning of a CPL program or subprogram. |
+| **END** | Marks the end of a CPL program. |
 
 ### Compiler Directives
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
-| **COPY** label [SYSn] | Allows specific portions of code to be joined into an external source program. |
-| **CPL** | Tells compiler that subsequent commands will be in CPL language. |
+| **TITLE** 'title' | Prints a title at the top of each page of program listing during compiling. |
 | **DIRECT** | Tells compiler that subsequent commands will be in assembly language. |
-| **EJECT** | Tells compiler to issue a top-of-form command to the device that is being output to. |
-| **PAGE EJECT** | Tells compiler to issue a top-of-form command to the device that is being output to. |
+| **CPL** | Tells compiler that subsequent commands will be in CPL language. |
 | **PRINT OFF** | Tells compiler to print nothing during compilation. |
 | **PRINT OFF** [,COM] | Tells compiler to allow printing of CPL statements only. |
 | **PRINT ON** | Tells compiler to display generated assembler statement. |
+| **EJECT** | Tells compiler to issue a top-of-form command to the device that is being output to. |
+| **PAGE EJECT** | Tells compiler to issue a top-of-form command to the device that is being output to. |
 | **SPACE** n | Tells the compiler to insert blank lines in program listing. |
-| **TITLE** 'title' | Prints a title at the top of each page of program listing during compiling. |
+| **COPY** label [SYSn] | Allows specific portions of code to be joined into an external source program. |
 | ; | Semicolon functions as the comment character. |
 | - | Hyphen functions as the line continuation character. |
 | \ | Reverse slash allows multiple statements on the same source code line. |
@@ -117,30 +117,30 @@ After compiling and running the above program, this is the result:
 ### Program Linkage
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
-| **ENTRYPOINT** label [,label, label, ...] | Notifies compiler that labels are defined inside the program. |
 | **EXTERNAL** label [,label, label, ...]  | Notifies compiler that labels are defined outside the program. |
+| **ENTRYPOINT** label [,label, label, ...] | Notifies compiler that labels are defined inside the program. |
 
 ### Reserving Memory
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- |
-| **BUFFER** label (n) [, label (n), label (n), ...] | Declares a temp. holding area during I/O. |
-| **DEFINE** label:'string'[,label:'string', ...]| Declares and assigns initial value for a character string. |
 | **INTEGER** label [,label, label, ...] | Declares 4- or 6-byte integer variable. |
 | **SET** label : n [,label:n, label:n, ...] | Declares and assigns initial value for a 4- or 6-byte integer variable. |
 | **STRING** label (n) (,label (n), label (n), ...) |  of a specified length. |
+| **DEFINE** label:'string'[,label:'string', ...]| Declares and assigns initial value for a character string. |
+| **BUFFER** label (n) [, label (n), label (n), ...] | Declares a temp. holding area during I/O. |
 | **TABLE** name (n) [,name (n), name (n), ...] | Declares an integer table. |
 | **TABLE** name (n) [,name (len,n), name (len,n), ...] | Declares a string table. |
 
 ### Assignment Statements
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- |
-| = | Inserts the value of an expression into a variable. |
-| Math | Performed left to right, can handle parenthesis. |
-| @REM | CPU6 only - where remainder of last division is saved. |
 | **DECR** integer [,n] | Decreases the value of a specified integer. |
 | **DECREMENT** integer [,n] | Decreases the value of a specified integer. |
 | **INCR** integer [,n] | Increases the value of a specified integer. |
 | **INCREMENT** integer [,n] | Increases the value of a specified integer. |
+| = | Inserts the value of an expression into a variable. |
+| Math | Performed left to right, can handle parenthesis. |
+| @REM | CPU6 only - where remainder of last division is saved. |
 
 ### Functions
 | **COMMAND** arguments | Notes |
@@ -156,78 +156,97 @@ After compiling and running the above program, this is the result:
 ### Transfer of Control
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- |
-| Label: | Program labels allow control to be transferred between various portions of the program. |
 | **GO TO** (label, label, ...) **ON** expression | Specifies a label to which control will be conditionally transferred. |
 | **GO TO** label | Specifies a label to which control will be transferred. |
 | **LOOP** j (a, b, c) | Permits multiple executions of a group of statements. |
 | **LOOP WHILE** (value operator value) | Conditionally permits multiple executions of a group of statements. |
 | **END LOOP** | Terminates the body of the LOOP or LOOP WHILE command. |
+| **CALL** subroutine [(name, name, ...)] | |
+| **SUBROUTINE** label | Sets the beginning of a subroutine. |
+| **RETURN** | Returns control to the statement following the CALL statement. |
+| **RETURN TO** label | Returns control to the statement following the CALL statement. |
+| **RETRIEVE** (type, location [,location, ...])| Retrieve parameters out of the CALL argument list. |
+| **IF** (value operator value) action | Will perform a function if a specified comparison is true. |
+| **IF** (value operator value) DO / actions / **END DO** | Optional form of IF. |
+| **IF** (value operator value) DO / actions / **END DO** / **ELSE** action | Optional form of IF. |
+| **IF** (value operator value) DO / actions / **END DO** / **ELSE DO** / actions / **END DO** | Optional form of IF. |
+| **IF** (value operator value) DO / actions / **END DO** / **ELSE** | Optional form of IF. |
+| **IF** (value operator value) action / **ELSE** action | Optional form of IF. |
+| **IF** (value operator value) action / **ELSE DO** / actions / **END DO** | Optional form of IF. |
+| **IF** (value operator value) action / **ELSE** | Optional form of IF. |
+| **IF** (value) action | Optional form of IF. Equivalent to IF(x.NE.0)|
+| **IFSTRING** (string operator string) action | Will perform a function if a specified comparison is true. |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** | Optional form of IFSTRING. |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** / **ELSE** action | Optional form of IFSTRING. |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** / actions / **END DO** | Optional form of IFSTRING. |
+| **IFSTRING** (string operator string) **DO** / actions / **END DO** / **ELSE** | Optional form of IFSTRING. |
+| **IFSTRING** (string operator string) action / **ELSE** action | Optional form of IFSTRING. |
+| **IFSTRING** (string operator string) action / **ELSE DO** / actions / **END DO** | Optional form of IFSTRING. |
+| **IFSTRING** (string operator string) action / **ELSE** | Optional form of IFSTRING. |
+| **END DO** | Terminates any of the above IF or IFSTRING statements. |
+| Label: | Program labels allow control to be transferred between various portions of the program. |
+
+### File Destination and Control
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **FILE** file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | Refer to [CPU6 Programmer's Manual](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Programmer's-Manual) for detail. |
+| **OPEN** access file / or / **OPEN** access (file, ...) [,access (file, ...) ,...] | Allows a CPL program to access a file. |
+| **CLOSE** file [,file, file, ...] | Prohibits further access to a file within a CPL program. |
+| **ENDFILE** file [,file, file, ...] | Writes end-of-file marker for a specified sequential file. |
+| **REWIND** file [,file, file, ...] | Allows first record of a sequential file to be accessed. |
+| **SETFORM** (file [,n] [,HOLD] [,FREE]) | CPU6 only - Allows form number, HOLD/FREE status of job going to spooler to be modified. |
+| **SKIP** (file,n) | Advances the tape by the number of records specified. |
+| **RESET** file [,file,file,...] | Rewind tape to beginning of current file. |
+
+### Formatted Input/Output
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **FORMAT** format: specification, specification, ... | Determines format data will take when converted by READ, WRITE, WRITEN, REWRITE, ENCODE, DECODE. |
+| **READ** (file, format) variable, variable, ... | Transfers ASCII Data from dev./file to one/multiple integers or strings. |
+| **WRITE** (file, format) variable, variable, ... | Transfers ASCII data to console dev./file. |
+| **WRITEN** (file, format) variable, variable, ... | Transfers ASCII data to console dev. without including carriage return. |
+| **WRITN** (file, format) variable, variable, ... | Transfers ASCII data to console dev. without including carriage return. |
+| **DECODE** (string, format) variable, variable, ... | Transfers string data to one/multiple strings/integers to translate ASCII numerics into binary. |
+| **ENCODE** (string, format) variable, variable, ...| Transfers data in one/multiple strings/integers or arithmetic function to single character string. |
+| **NOTE** (file, integer) | Allows a location of a specified record to be stored in an integer. Use with POINT. |
+| **POINT** (file, integer) | Used to locate a specified record within a sequential file. Use with NOTE. |
+| **REWRITE** | Allows a record in a type A file to be updated in place. |
+
+### Binary Input/Output
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **RECORD** record (n) | Used to reserve a binary record. RECORD indicates beginning address. |
+| **ENDREC** | Used to reserve a binary record. RECORD indicates ending address. |
+| **READB** (file, record) | Byte-for-byte transfer from a dev./file to a record area in memory. |
+| **WRITEB** (file, record) | Byte-for-byte transfer from a record area in memory to a dev./file. |
+| **HOLD** (file) | |
+| **FREE** (file) | |
+
 
 ### TO SORT!
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
 | **ADLST** (address, address, ...) | |
-| **CALL** subroutine [(name, name, ...)] | |
-| **CLOSE** file [,file, file, ...] | |
 | **CURB** (file, number) | |
 | **CURP** (file, column, line) | |
 | **CURS** (file, number, string) | |
 | **CURSOR** (file, line, column) | |
-| **DECODE** (string, format) variable, variable, ... | |
 | **DUMP** (address1, address2) | |
-| **ENCODE** (string, format) variable, variable, ...| |
-| **END DO** | |
-| **ENDFILE** file [,file, file, ...] | |
-| **ENDREC** | |
+
 | **EQUATE** label, expression | |
-| **FILE** file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | |
-| **FORMAT** format: specification, specification, ... | |
-| **FREE** (file) | |
+
 | **CALL FRER** (file) | |
 | **CALL GETR** (file, record) | |
 | **GTIME** (**INTEGER**, integer) | |
 | **GTIME** (**STRING**, string) | |
 | **CALL HLDR** (file) | |
-| **HOLD** (file) | |
-| **IF** (value operator value) action | |
-| **IF** (value operator value) DO / actions / **END DO** | |
-| **IF** (value operator value) DO / actions / **END DO** / **ELSE** action | |
-| **IF** (value operator value) DO / actions / **END DO** / **ELSE DO** / actions / **END DO** | |
-| **IF** (value operator value) DO / actions / **END DO** / **ELSE** | |
-| **IF** (value operator value) action / **ELSE** action | |
-| **IF** (value operator value) action / **ELSE DO** / actions / **END DO** | |
-| **IF** (value operator value) action / **ELSE** | |
-| **IF** (value) action | |
-| **IFSTRING** (string operator string) action | |
-| **IFSTRING** (string operator string) **DO** / actions / **END DO** | |
-| **IFSTRING** (string operator string) **DO** / actions / **END DO** / **ELSE** action | |
-| **IFSTRING** (string operator string) **DO** / actions / **END DO** / actions / **END DO** | |
-| **IFSTRING** (string operator string) **DO** / actions / **END DO** / **ELSE** | |
-| **IFSTRING** (string operator string) action / **ELSE** action | |
-| **IFSTRING** (string operator string) action / **ELSE DO** / actions / **END DO** | |
-| **IFSTRING** (string operator string) action / **ELSE** | |
+
 | **LDATE** (form) [,label] | |
 | **LOAD** (mask, label, option) [(name, name, ...)] | |
-| **NOTE** (file, integer) | |
-| **OPEN** access file / or / **OPEN** access (file, ...) [,access (file, ...) ,...] | |
 | **ORIGIN** address | |
-| **POINT** (file, integer) | |
 | **CALL PUTR** (file, record) | |
-| **READ** (file, format) variable, variable, ... | |
-| **READB** (file, record) | |
-| **RECORD** record (n) | |
-| **RESET** file [,file,file,...] | |
-| **RETRIEVE** (type, location [,location, ...])| |
-| **RETURN** | |
-| **RETURN/ TO** label | |
-| **REWIND** file [,file, file, ...] | |
+
+
 | **SDATE** (form, label) | |
-| **SETFORM** (file [,n] [,HOLD] [,FREE]) | |
-| **SKIP** (file,n) | |
-| **SUBROUTINE** label | |
 | **TBLGET** table (integer) | |
 | **TBLPUT** table (integer) [:'string'] or [:value]| |
-| **WRITE** (file, format) variable, variable, ... | |
-| **WRITEB** (file, record) | |
-| **WRITEN** (file, format) variable, variable, ... | |
-| **WRITN** (file, format) variable, variable, ... | |
