@@ -219,34 +219,36 @@ After compiling and running the above program, this is the result:
 | **ENDREC** | Used to reserve a binary record. RECORD indicates ending address. |
 | **READB** (file, record) | Byte-for-byte transfer from a dev./file to a record area in memory. |
 | **WRITEB** (file, record) | Byte-for-byte transfer from a record area in memory to a dev./file. |
-| **HOLD** (file) | |
-| **FREE** (file) | |
+| **HOLD** (file) | Sets a flag in a shared, discrete-sector type C file. |
+| **FREE** (file) | Turns off the flag set by HOLD. |
 
-
-### TO SORT!
+### Spanned Sector Input/Output
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
-| **ADLST** (address, address, ...) | |
-| **CURB** (file, number) | |
-| **CURP** (file, column, line) | |
-| **CURS** (file, number, string) | |
-| **CURSOR** (file, line, column) | |
-| **DUMP** (address1, address2) | |
+| **GETK** | Sets key integer of file to the relative key for the specified argument. |
+| **NEWK** | Creates a new index record for a specified argument by reserving space in the data area of the file. |
+| **DELK** | Sets prime data pointer in index record to zero. |
+| **NEXK** | CPU6 only - Searches forward in key area for next valid key. |
+| **CALL GETR** (file, record) | Subroutine used to transfer type C spanned record file to record area in memory. |
+| **CALL PUTR** (file, record) | Subroutine used to transfer record from record area in memory to type C spanned record file. |
+| **CALL HLDR** (file) | Subroutine used to notify program attempting to hold a record that record is already held. |
+| **CALL FRER** (file) | Subroutine that cancels the hold. |
 
-| **EQUATE** label, expression | |
-
-| **CALL FRER** (file) | |
-| **CALL GETR** (file, record) | |
-| **GTIME** (**INTEGER**, integer) | |
-| **GTIME** (**STRING**, string) | |
-| **CALL HLDR** (file) | |
-
-| **LDATE** (form) [,label] | |
-| **LOAD** (mask, label, option) [(name, name, ...)] | |
-| **ORIGIN** address | |
-| **CALL PUTR** (file, record) | |
-
-
-| **SDATE** (form, label) | |
-| **TBLGET** table (integer) | |
-| **TBLPUT** table (integer) [:'string'] or [:value]| |
+### Miscellaneous Commands
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- | 
+| **CURB** (file, number) | Cursor Blank. Blanks a specified number of characters beginning with current location. |
+| **CURP** (file, column, line) | Cursor Position. Determines point of at which next I/O character will be displayed. |
+| **CURS** (file, number, string) | Cursor Substitute. Allows a program to display a character other than blank. |
+| **CURSOR** (file, line, column) | Specifies where a CRT cursor is to be placed. |
+| **DUMP** (address1, address2) | Displays the hexadecimal value of a register, the stack or a location of memory. |
+| **LOAD** (mask, label, option) [(name, name, ...)] | Allows one program to load another during execution. |
+| **ORIGIN** address | Used to change the location counter during compilation. |
+| **EQUATE** label, expression | Used to assign a label to a specific location. |
+| **GTIME** (**INTEGER**, integer) | Allows CPL to access the system time and store it in an integer. |
+| **GTIME** (**STRING**, string) | Allows CPL to access the system time and store it in a string. |
+| **LDATE** (form) [,label] | Used to load a date into the A register. |
+| **SDATE** (form, label) | Date loaded into A register by LDATE can then be stored as integer or string. |
+| **TBLGET** table (integer) | Transfers an entry from a string table to the work area assigned to that table. |
+| **TBLPUT** table (integer) [:'string'] or [:value]| Transfers contents of work area to specified position in table. |
+| **ADRLST** (address, address, ...) | Allows a list of addresses to be coded. |
