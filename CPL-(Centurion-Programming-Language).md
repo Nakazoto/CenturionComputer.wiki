@@ -131,10 +131,38 @@ After compiling and running the above program, this is the result:
 | **TABLE** name (n) [,name (n), name (n), ...] | Declares an integer table. |
 | **TABLE** name (n) [,name (len,n), name (len,n), ...] | Declares a string table. |
 
+### Assignment Statements
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- |
+| = | Inserts the value of an expression into a variable. |
+| Math | Performed left to right, can handle parenthesis. |
+| @REM | CPU6 only - where remainder of last division is saved. |
+| **DECR** integer [,n] | Decreases the value of a specified integer. |
+| **DECREMENT** integer [,n] | Decreases the value of a specified integer. |
+| **INCR** integer [,n] | Increases the value of a specified integer. |
+| **INCREMENT** integer [,n] | Increases the value of a specified integer. |
+
+### Functions
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- |
+| **ABS** (arg) | Evaluates the expression and returns the absolute value. |
+| **LEN** (arg) | Returns the true length of the data contained in a string. |
+| **MAX** (arg1, arg2, ...) | Returns the highest value in a set. |
+| **MIN** (arg1, arg2, ...) | Returns the lowest value in a set. ||
+| **MOD** (arg1, arg2) | Returns the remainder after a division in integer math. |
+| **ROUND** (arg1, arg2) | Eliminates the designated number of decimal places. |
+| **SGN** (arg) | Used to determine the sign of the expression/literal. |
+
+### Transfer of Control
+| **COMMAND** arguments | Notes |
+| ----------- | ----------- |
+| Label: | Program labels allow control to be transferred between various portions of the program. |
+| **GO TO** (label, label, ...) **ON** expression | Specifies a label to which control will be conditionally transferred. |
+| **GO TO** label | Specifies a label to which control will be transferred. |
+
 ### TO SORT!
 | **COMMAND** arguments | Notes |
 | ----------- | ----------- | 
-| **ABS** (arg) | Absolute Value |
 | **ADLST** (address, address, ...) | |
 | **CALL** subroutine [(name, name, ...)] | |
 | **CLOSE** file [,file, file, ...] | |
@@ -143,8 +171,6 @@ After compiling and running the above program, this is the result:
 | **CURS** (file, number, string) | |
 | **CURSOR** (file, line, column) | |
 | **DECODE** (string, format) variable, variable, ... | |
-| **DECR** integer [,n] | |
-| **DECREMENT** integer [,n] | |
 | **DUMP** (address1, address2) | |
 | **ENCODE** (string, format) variable, variable, ...| |
 | **END DO** | |
@@ -157,8 +183,6 @@ After compiling and running the above program, this is the result:
 | **FREE** (file) | |
 | **CALL FRER** (file) | |
 | **CALL GETR** (file, record) | |
-| **GO TO** (label, label, ...) **ON** expression | |
-| **GO TO** label | |
 | **GTIME** (**INTEGER**, integer) | |
 | **GTIME** (**STRING**, string) | |
 | **CALL HLDR** (file) | |
@@ -180,16 +204,10 @@ After compiling and running the above program, this is the result:
 | **IFSTRING** (string operator string) action / **ELSE** action | |
 | **IFSTRING** (string operator string) action / **ELSE DO** / actions / **END DO** | |
 | **IFSTRING** (string operator string) action / **ELSE** | |
-| **INCR** integer [,n] | |
-| **INCREMENT** integer [,n] | |
 | **LDATE** (form) [,label] | |
-| **LEN** (arg) | |
 | **LOAD** (mask, label, option) [(name, name, ...)] | |
 | **LOOP** j (a, b, c) | |
 | **LOOP WHILE** (value operator value) | |
-| **MAX** (arg1, arg2, ...) | |
-| **MIN** (arg1, arg2, ...) | |
-| **MOD** (arg1, arg2) | |
 | **NOTE** (file, integer) | |
 | **OPEN** access file / or / **OPEN** access (file, ...) [,access (file, ...) ,...] | |
 | **ORIGIN** address | |
@@ -203,10 +221,8 @@ After compiling and running the above program, this is the result:
 | **RETURN** | |
 | **RETURN/ TO** label | |
 | **REWIND** file [,file, file, ...] | |
-| **ROUND** (arg1, arg2) | |
 | **SDATE** (form, label) | |
 | **SETFORM** (file [,n] [,HOLD] [,FREE]) | |
-| **SGN** (arg) | |
 | **SKIP** (file,n) | |
 | **SUBROUTINE** label | |
 | **TBLGET** table (integer) | |
