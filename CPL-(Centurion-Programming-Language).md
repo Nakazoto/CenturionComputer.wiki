@@ -159,6 +159,9 @@ After compiling and running the above program, this is the result:
 | Label: | Program labels allow control to be transferred between various portions of the program. |
 | **GO TO** (label, label, ...) **ON** expression | Specifies a label to which control will be conditionally transferred. |
 | **GO TO** label | Specifies a label to which control will be transferred. |
+| **LOOP** j (a, b, c) | Permits multiple executions of a group of statements. |
+| **LOOP WHILE** (value operator value) | Conditionally permits multiple executions of a group of statements. |
+| **END LOOP** | Terminates the body of the LOOP or LOOP WHILE command. |
 
 ### TO SORT!
 | **COMMAND** arguments | Notes |
@@ -175,7 +178,6 @@ After compiling and running the above program, this is the result:
 | **ENCODE** (string, format) variable, variable, ...| |
 | **END DO** | |
 | **ENDFILE** file [,file, file, ...] | |
-| **END LOOP** | |
 | **ENDREC** | |
 | **EQUATE** label, expression | |
 | **FILE** file: SYSccc, [access], [CLASS=n], [BUFFER=n, buffer], [RECSIZ=n], [KEY=integer], [FILTYP=c], [LST=routine] | |
@@ -206,8 +208,6 @@ After compiling and running the above program, this is the result:
 | **IFSTRING** (string operator string) action / **ELSE** | |
 | **LDATE** (form) [,label] | |
 | **LOAD** (mask, label, option) [(name, name, ...)] | |
-| **LOOP** j (a, b, c) | |
-| **LOOP WHILE** (value operator value) | |
 | **NOTE** (file, integer) | |
 | **OPEN** access file / or / **OPEN** access (file, ...) [,access (file, ...) ,...] | |
 | **ORIGIN** address | |
