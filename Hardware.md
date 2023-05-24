@@ -49,10 +49,24 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01--- | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) | First card of two-card based version of CPU6 similar to [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) |
 | 01--- | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) | First card of two card based version of CPU6 similar to [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) |
 | 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | First card of AM2901 based, firecode checksum CMD controller |
-| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | First card of AM2901 based, firecode checksum CMD controller |
-| 01--- | | |
-| 01--- | | |
-| 01--- | | |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Second card of AM2901 based, firecode checksum CMD controller |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Third card of AM2901 based, firecode checksum CMD controller |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | First sub-card of firecode checksum CMD controller in separate box |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Second sub-card of firecode checksum CMD controller in separate box |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Third sub-card of firecode checksum CMD controller in separate box |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Fourth sub-card of firecode checksum CMD controller in separate box |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | First card of AM2901 based, new CMD controller (similar to multiwire model) |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Second card of AM2901 based, new CMD controller (similar to multiwire model) |
+| 01--- | FC? | AM2901 half of four-floppy disk controller card |
+| 01--- | FC? | TTL half of four-floppy disk controller card |
+| 01--- | FTC? | AM2901 half of streaming tape and finch drive controller card |
+| 01--- | FTC? | TTL half of streaming tape and finch drive controller card |
+| 01--- | [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | Eight-port RS-232 MUX card (not programmable) |
+| 01--- | [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | AM2901 smart MUX (never made it to production) |
+| 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 4K Core memory card (CPU4 only) |
+| 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 16K DRAM memory card (Fedder supplied) |
+| 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 16K DRAM memory card (Centurion produced) |
+| 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 64K DRAM memory card |
 | 01--- | | |
 | 01--- | | |
 | 01--- | | |
