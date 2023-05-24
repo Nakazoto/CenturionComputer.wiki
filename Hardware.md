@@ -1,5 +1,4 @@
 # History
-
 The original system with the architecture was designed and built at Computer Development Inc. between 1968 and 1970 by Richard Pasternak. Pasternak had previously designed several other minicomputers including the Varian 520I and Micro Systems model 800/810. This appears to have been part of a contract with Eldorado Electrodata Inc. Deliveries began in August 1970. Shortly after the release of the CD-200 system Pasternak became a vice president of Eldorado Electrodata and the machine from that point onwards only appears to have been marketed and produced by Eldorado. Leigh Brite, the director of engineering at Eldorado also describes himself as having been involved in the design.
 
 The original processor was three boards that attached to a backplane bus with all the slots identical (unusual for the period). The bus is asynchronous to allow for different memory types and has a single address space for memory and I/O devices. 
@@ -10,9 +9,7 @@ On Dec 2nd 1975, somewhere after Eldorado's fall from grace after serious proble
 
 Anderson Jacobson in turn sold the minicomputer rights to IPC and then on to Computer Development Inc. Whether that was the rights returning to Richard Pasternak is unknown.
 
-The relationship between CDI, Eldorado and Warrex (Centurion) remains a bit of a mystery.
-
-Warrex rebranded as Centurion and in turn were purchased by EDS.
+However, prior to that, Warrex and two other companies had signed agreements with Eldorado such that if Eldorado went bankrupt they would receive the rights to produce and sell the EE200 technology. The Centurion CPU4 was based on the EE200 and that ISA continued on into the CPU5 and CPU6. 
 
 # Known Cards
 This is a list of currently all known cards, though we only have detailed information on a portion of these.The part number of the card indicates the chronological design. For example, card 01001 is the DSK/AUT card and was the very first card that Centurion designed. Card 01133 is the CMD card and was the 133rd unique Centurion designed card. Every PCB designed got a part number, including the PCBs for the front panel or any equipment that wasn't in the card cage. 
@@ -70,10 +67,6 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 16K DRAM memory card (Fedder supplied) |
 | 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 16K DRAM memory card (Centurion produced) |
 | 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 64K DRAM memory card |
-| 01--- | | |
-| 01--- | | |
-| 01--- | | |
-
 
 # CPU
 There were several different revisions of hardware used by Centurion throughout the years. 
