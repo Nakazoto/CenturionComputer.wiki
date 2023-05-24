@@ -38,6 +38,8 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01123 | [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | TTL half of controller card for CDC [Floppy](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)/[Finch](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive) drives |
 | 01127 | [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | AM2901 half of controller card for CDC [Floppy](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)/[Finch](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive) drives |
 | 01133 | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Multiwire AM2901 based controller for CDC [CMD drives](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive) (Phoenix, Lark, etc.) |
+| 01--- | [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) | Low production diagnostic board for technicians |
+| 01--- | [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | 7-slot backplane used in desk based systems |
 
 ## Unknown Part Numbers 
 | PN | Card | Notes |
@@ -61,6 +63,7 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01--- | FC? | TTL half of four-floppy disk controller card |
 | 01--- | FTC? | AM2901 half of streaming tape and finch drive controller card |
 | 01--- | FTC? | TTL half of streaming tape and finch drive controller card |
+| 01--- | TAP? | Paper tape reader interface card for Litton data tapes (internal use only) |
 | 01--- | [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | Eight-port RS-232 MUX card (not programmable) |
 | 01--- | [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | AM2901 smart MUX (never made it to production) |
 | 01--- | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 4K Core memory card (CPU4 only) |
