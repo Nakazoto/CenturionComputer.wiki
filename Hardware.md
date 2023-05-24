@@ -32,14 +32,31 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01037 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | Daughter board with AMD SRAM chips to replace discontinued TI SRAM |
 | 01038 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | Daughter board that contains jumper configurations |
 | 01039 | [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel) | Button panel for [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) that has R/F, OPSYS, and SELECT |
-| 01119 | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)| Multiwire AM2901 based CPU6 processor card |
-| 01133 | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Multiwire AM2901 based controller for CDC [CMD drives](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive) (Phoenix, Lark, etc.) - could support up to 3 drives |
-| | | |
-
+| 01062 | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 128K DRAM memory card |
+| 01103 | [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | 4-slot backplane used in [Micro Plus](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC)systems |
+| 01119 | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) | Multiwire AM2901 based CPU6 processor card |
+| 01123 | [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | TTL half of controller card for CDC [Floppy](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)/[Finch](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive) drives |
+| 01127 | [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | AM2901 half of controller card for CDC [Floppy](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)/[Finch](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive) drives |
+| 01133 | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Multiwire AM2901 based controller for CDC [CMD drives](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive) (Phoenix, Lark, etc.) |
 
 ## Unknown Part Numbers 
+| PN | Card | Notes |
+| --------------- | ------------------ | --------------- |
+| 01--- | CPU4 | First card of the CPU4 processor |
+| 01--- | CPU4 | Second card of the CPU4 processor |
+| 01--- | CPU4 | Third card of the CPU4 processor |
+| 01--- | CPU4 | Fourth card of the CPU4 processor - DMA card |
+| 01--- | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) | First card of two-card based version of CPU6 similar to [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) |
+| 01--- | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) | First card of two card based version of CPU6 similar to [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | First card of AM2901 based, firecode checksum CMD controller |
+| 01--- | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | First card of AM2901 based, firecode checksum CMD controller |
+| 01--- | | |
+| 01--- | | |
+| 01--- | | |
+| 01--- | | |
+| 01--- | | |
+| 01--- | | |
 
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/KnownCards.png)
 
 # CPU
 There were several different revisions of hardware used by Centurion throughout the years. 
