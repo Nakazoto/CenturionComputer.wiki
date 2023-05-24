@@ -16,6 +16,29 @@ Warrex rebranded as Centurion and in turn were purchased by EDS.
 
 # Known Cards
 This is a list of currently all known cards, though we only have detailed information on a portion of these.The part number of the card indicates the chronological design. For example, card 01001 is the DSK/AUT card and was the very first card that Centurion designed. Card 01133 is the CMD card and was the 133rd unique Centurion designed card. Every PCB designed got a part number, including the PCBs for the front panel or any equipment that wasn't in the card cage. 
+
+## Known Part Numbers
+| PN | Card | Notes |
+| --------------- | ------------------ | --------------- |
+| 01001 | [DSK/AUT](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) | Disk controller for [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive) |
+| 01002 | [DSK II](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) | Disk controller for [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive) |
+| 01003 | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 32K DRAM memory card |
+| 01006 | [PRT](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)| Parallel printer controller card for [ODEC Line Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer) |
+| 01022 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | TTL half of CPU5 processor card |
+| 01024 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | AM2901 half of CPU5 processor card |
+| 01026 | [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | Four-port RS-232/current loop MUX card |
+| 01032 | [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | 14-slot backplane used in standard cabinet systems |
+| 01033 | [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel) | LED panel for [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) that shows address, lvl, etc. |
+| 01037 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | Daughter board with AMD SRAM chips to replace discontinued TI SRAM |
+| 01038 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | Daughter board that contains jumper configurations |
+| 01039 | [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel) | Button panel for [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) that has R/F, OPSYS, and SELECT |
+| 01119 | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)| Multiwire AM2901 based CPU6 processor card |
+| 01133 | [CMD](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | Multiwire AM2901 based controller for CDC [CMD drives](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive) (Phoenix, Lark, etc.) - could support up to 3 drives |
+| | | |
+
+
+## Unknown Part Numbers 
+
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/KnownCards.png)
 
 # CPU
