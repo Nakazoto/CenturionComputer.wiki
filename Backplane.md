@@ -7,7 +7,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/BUS_B_corrected.JPG)
 
-# Schematic
+## Schematic
 This schematic was reverse engineered by tracing out each individual line on the board itself. We are fairly confident it is mostly correct, but there could be errors still present.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Backplane%20Board/Schematics/BPN_Schema_v2.png)
@@ -16,7 +16,7 @@ It is important to note that the layout for the first slot is different than the
 
 Additionally, a NE567 is used to create a phase shifted sine wave based on the mains frequency for an internal clock.
 
-# Connector Pinout
+## Connector Pinout
 This is the connector pinout as best as we currently understand it.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/CardEdgeConnectorPinout_v2.png)
@@ -28,7 +28,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 PICTURES FORTHCOMING
 
-# Schematic
+## Schematic
 There is no schematic for the 7-slot backplane as yet.
 
 # 4-Slot Backplane
@@ -38,7 +38,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 PICTURES FORTHCOMING
 
-# Schematic
+## Schematic
 There is no schematic for the 4-slot backplane as yet.
 
 # ROM Backups
