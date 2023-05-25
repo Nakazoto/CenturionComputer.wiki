@@ -8,7 +8,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Memory%20Boards/HiRes%20Photos/MEM_HiRes_Scan_Back.jpg)
 
-# Schematic
+## Schematic
 This schematic is the amazing Meisaka's reverse engineering efforts on the Memory board. This schematic is very much so a work in progress, but it is an amazing start.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Memory%20Boards/Schematics/Meisaka_MEM_schema_v1.png)
@@ -22,5 +22,5 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/Memory%20Boards/HiRes%20Photos/32K_HiRes_Scan_Back.jpg)
 
-# Schematic
+## Schematic
 There is no schematic for the 32k memory board as yet
