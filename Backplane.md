@@ -28,6 +28,9 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
 PICTURES FORTHCOMING
 
+# Schematic
+There is no schematic for the 7-slot backplane as yet.
+
 # 4-Slot Backplane
 The 4-slot backplane was used only for the [Micro Plus](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC) systems, and usually contained a [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board), [128k MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board), [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board), and [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board). This particular 4-slot backplane is out of the Micro Plus system on display at the [Vintage Geek Museum](https://vintagegeek.com/) in Tennessee. 
 
@@ -36,7 +39,7 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 PICTURES FORTHCOMING
 
 # Schematic
-There is no schematic for the 7-slot backplane as yet.
+There is no schematic for the 4-slot backplane as yet.
 
 # ROM Backups
 The only ROM on the backplane is the TBP18S42 (or 6349) mask ROM that contains the bootstrap code for CPU5 and CPU6 systems.
