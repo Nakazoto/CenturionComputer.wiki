@@ -45,7 +45,7 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 ### Boot
 | File | Notes | Link |
 | --------- | ---------- | --------- |
-| Autoload | ROM located on [DSK/AUT board](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) to bootstrap CPU4 systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/autload.asm) |
+| Autoload | ROM located on [DSK/AUT board](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) to bootstrap CPU4 systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/autoload.asm) |
 | Bootstrap | ROM located on [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) to bootstrap [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/boot.asm) |
 
 ### OpSys
