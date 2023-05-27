@@ -27,8 +27,127 @@ To actually compile this program, it must first be typed up in an ASCII file. Fo
    * Must be run once to load the basic monitor.
 5. .RUN XHELLO
 
-# BASIC Command Quick Reference List
-This was reverse engineered using Ren's excellent decompiler.
-| Command | Usage | Notes |
+
+The compiler is a single pass translator which produces a Centurion executable consisting of a stub to call the BASIC runtime engine followed by the program logic converted to [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) bytecode. The BASIC runtime engine executes the bytecode which follows the stub.
+
+# BASIC Language Reference
+
+This was reverse engineered using Ren's excellent disassembler.
+
+## Line format
+
+Lines must start with a line number greater than zero and less then 32768. Lines must be in sequential order in the source file.
+
+Comments are indicated by `!` which will result in the compiler ignoring the rest of the line, or `*` which will result in the compiler skipping to the next statement indicated by `:` or the end of the line.
+
+## Types
+
+There are three main types:
+* Integer - 16 bit 2's complement integers.
+* Real    - 48 bit fixed point 6 decimal place real numbers.
+* Strings - Any character between pairs of `'` or `"` characters.
+
+### Type specifiers
+
+* `%` specifies an integer value or variable/function
+* `$` specifies a string value or variable/function
+
+The default type for variables and numeric literals is Real.
+
+## Variables
+
+
+
+## Functions
+
+There are 32 functions available in the language. Not all of them are implemented in the runtime environment.
+
+| Function| Usage | Notes |
 | ----------- | ----------- | ----------- | 
 | ABS | ABS (arg) | Absolute Value |
+| ADDR | ADDR (arg) | Not implemented |
+| ASCII | ASCII (arg) | The ascii code for the first character of a string |
+| CHR | CHR (arg) | The character (string) from the ascii code |
+| DATE | DATE | |
+| END  | END (arg) | |
+| ERR  | ERR (arg) | |
+| EXP  | EXP (arg) | The natural exponential function |
+| FALSE | FALSE | The logical false value |
+| FILEID | FILEID (arg) | |
+| INT | INT (arg) | The integer value of arg |
+| JP | JP (arg) | |
+| KEYX | KEYX (arg) | Not implemented |
+| LC | LC (arg) | The lower case representation of arg |
+| LEN | LEN (arg) | The string length of arg |
+| LOG | LOG (arg) | The natural logarithm of arg |
+| PEEK | PEEK (arg, arg) | The contents of memory |
+| POKE | POKE (arg, arg, arg) | Not implemented |
+| RECLEN | RECLEN | |
+| REP | REP (arg, arg) | |
+| RND | RND (arg) | |
+| SGN | SGN (arg) | |
+| SHL | SHL (arg, arg) | Not implemented |
+| SHR | SHR (arg, arg) | Not implemented |
+| SSTR | SSTR (arg, arg, arg) | |
+| SSW | SSW (arg) ||
+| STATUS | STATUS ||
+| TAB | TAB (arg) ||
+| TRACE | TRACE (arg) ||
+| TRUE | TRUE | The logical true value |
+| UC | UC (arg) | The upper case representation of arg |
+| UPSI | UPSI (arg) ||
+
+## Expressions
+
+## Statements
+
+| Statement | Usage | Notes |
+| --------- | ----- | ----- |
+| CALL |||
+| CHAIN |||
+| CLOSE |||
+| CURSOR |||
+| DATA |||
+| DECLARE |||
+| DEF |||
+| DIM |||
+| DLTKEY |||
+| END | END | Indicates the end of the program source. Any source following the END statement is ignored. The compiler will insert and END statement if none is present in the source |
+| ELSE | | The negative branch of an IF statement |
+| FILE | | |
+| FNEND | | |
+| FORMAT | | |
+| FOR | | |
+| FREE | | |
+| GETKEY | | |
+| GOSUB | | |
+| GOTO | | |
+| HOLD | | |
+| IF | | |
+| INPUT | | |
+| LET | | |
+| LINELENGTH | | |
+| LOCAL | | |
+| MOVE | | |
+| NEWKEY | | |
+| NEXTKEY | | |
+| NEXT | | |
+| NOTE | | |
+| ON | | |
+| OPEN | | |
+| OUTPUT | | |
+| POINT | | |
+| PRINT | | |
+| PJP | | |
+| PUPSI | | |
+| RANDOMIZE | | |
+| READ | | |
+| RECORD | | |
+| REM | | |
+| RESTORE | | |
+| RETURN | | |
+| REWRITE | | |
+| STOP | | |
+| WRITE | | |
+
+
