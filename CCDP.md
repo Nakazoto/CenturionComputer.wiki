@@ -10,7 +10,7 @@ On a technical level, CCDP is loosely based on the CP/M operating system. While 
 
 One of the helpful features of CCDP is that it allows for a layer of abstraction between the diagnostic programs and the actual support hardware. This allows for the same tests to be run on many different system configurations, if that becomes necessary. At the current moment, the only devices that CCDP is aware of are the terminal I/O device, and the file system device. The current version of CCDP does not support more than one file system, though this may change in the future if there is any desire to turn CCDP into a “real” operating system. The current design goals for CCDP is to simply have a way to run programs for diagnostic, reverse engineering, and data archival purposes.
 
-# The Memory Map
+## The Memory Map
 For those who are familiar with the CP/M operating system, this part is about to be very familiar. This is because CCDP and CP/M share almost the same memory map, with some minor differences for simplicity and the unique memory layout of the EE200 derivative machines.
 
 The utilized memory is divided up into the following regions:
@@ -35,7 +35,7 @@ In addition, here is a memory map of the low memory area:
 | Syscall Table | 0x00 - 0x7F |
 | **Low Memory** | **Low Memory** |
 
-# Devices
+## Devices
 As previously mentioned, CCDP only really knows about 2 devices. The first device is a simple terminal I/O device. This is how CCDP communicates with the system user. The second device is an interface to a file system. CCDP doesn’t really care how the files are stored, all it cares about is if the files can be accessed in such a way that it is consistent with specifications. This allows for CCDP to use file systems that don’t even exist on a native Centurion device, as long as there is some sort of interface. This mechanism is how SerialDir is made to work with CCDP.
 
 The terminal I/O device is pretty easy to understand. There are only 3 necessary routines that need to be implemented for a terminal I/O device to work. The first is a command to write a character to the terminal. This uses 7 bit ascii, with the 8th bit being a zero. The second routine reads a single character from the terminal. If there is no character to be read, the routine stalls till one is found. The last routine checks if there is a character to be read. If there is no character, a zero is returned. 
@@ -52,7 +52,7 @@ The file system device is a bit more complicated. For a file system driver to fu
 
 There is more information about the specifics about these system calls in the programming documentation on the github. The maximum length for a filename is 13 characters.
 
-# SerialDir
+## SerialDir
 While CCDP can technically boot from any data storage device given the correct driver, the Centurion is in a state where no suitable media storage devices exist that would be easy to transfer data onto from a modern computer. To resolve this issue, SerialDir can be used to abstract the native file system of the host computer into something that the Centurion, and therefore CCDP, and interface to. It translates commands sent to it over a serial line into actual file I/O commands a contemporary operating system like Windows or Linux can understand. 
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/CCDP/Images/Outline.png)
@@ -101,7 +101,7 @@ All values are included in the CRC, the length of the data field is dependent on
 * 255: Communication Failure, 0 bytes returned
 
 # Bootstrapping
-**Part 1, Setup**
+### Part 1, Setup
 
 When booting CCDP, the first thing that needs to be set up is the communication line between the host computer and the client computer. This will involve 2 serial connections on the Centurion, one for terminal I/O, and one for data I/O. The MUX0 port will be connected to the terminal like normal, and MUX3 (the port 2 lines under MUX0) will be connected to the host computer.
 ```
