@@ -21,7 +21,7 @@ Here is a list of things that need doing on the Wiki:
   * Finish RE of 128k MEM board schematic
   * Start RE of 32k MEM board schematic
 * [Memory Mapping](https://github.com/Nakazoto/CenturionComputer/wiki/Memory-Mapping)
-  * Update the `Memory Map` section to be an editable table within the Wiki framework
+  * ~~Update the `Memory Map` section to be an editable table within the Wiki framework~~
   * Continue to update with any known MMIO addresses
   * Should this page be located as a sub heading elsewhere?
 * [MUX Card](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board)
