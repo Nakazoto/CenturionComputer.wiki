@@ -7,7 +7,7 @@ Here is a list of things that need doing on the Wiki:
   * Finish adding instruction definitions for all the OpCode sub pages
     * Use the examples [on this page](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F) for reference
 * [CPU6 Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Reconstructions)
-  * Update with Meisaka's reconstruction
+  * ~~Update with Meisaka's reconstruction~~
 * [CPU5 Card](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)
   * Update the Basic Layout and Micro-Architecture section
   * Update with the newest schematic after working with SJSoftware to RE it
