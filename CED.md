@@ -3,6 +3,15 @@ CEnturion Editor (CED) is a line based editor designed by the incredibly talente
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/CED/Screenshot1.jpg)
 
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/Screenshots/CED.jpg)
+
+Author: Ren14500
+* [CPL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/CED/ced.cepl)
+* [JCL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/CED/ced.jcl)
+
+# Files
+
+
 #Usage
 Depending on if CED is placed in a library or not, this will change slightly. In my case, I have CED installed in the `S` library.
 
