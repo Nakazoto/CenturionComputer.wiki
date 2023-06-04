@@ -9,10 +9,7 @@ Author: Ren14500
 * [CPL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/CED/ced.cepl)
 * [JCL Source Code](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/New%20Software/CED/ced.jcl)
 
-# Files
-
-
-#Usage
+# Usage
 Depending on if CED is placed in a library or not, this will change slightly. In my case, I have CED installed in the `S` library.
 
 ## Opening a file for edit
