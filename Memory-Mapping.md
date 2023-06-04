@@ -1,6 +1,35 @@
 # Memory Map
-The Centurion system uses a 16-bit address to access memory. Some of this address space is dedicated for MMIO (Memory Mapped Input Output) or other differing functions. This is our best estimation of the full memory map currently. This could be wildly incorrect and is most definitely missing a lot, but it's a solid start. Right click and open in a new tab or download for the full resolution version.
-![](https://github.com/Nakazoto/CenturionComputer/blob/main/Computer/MemoryMap_2.png)
+The Centurion system uses a 16-bit address to access memory. Some of this address space is dedicated for MMIO (Memory Mapped Input Output) or other differing functions. This is our best estimation of the full memory map currently. This could be wildly incorrect and is most definitely missing a lot, but it's a solid start.
+
+| Address | Mapping | Notes |
+| ------ | --------------------------- | --------- |
+| 3 FFFF | Expanded Memory | |
+| | Expanded Memory | |
+| 1 0000 | Expanded Memory | |
+| | | |
+| FFFF | FFFF - FFF0 > CPU4 DMA Related MMIO | |
+| | FDFF - FC00 > [Bootstrap ROM](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | CPU6 |
+| | F809 - F808 > [CMD Registers](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | |
+| | F801 - F800 > [FFC Registers](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | |
+| | F2FF - F200 > [MUX MMIO](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | |
+| | F14F - F140 > [DSK/DSKII Hawk MMIO](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) | |
+| | F110 - F106 > [DIAG MMIO](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) | When installed |
+| | F0EF - F0E0 > [Printer MMIO](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board) | Maybe? |
+| F000 | F0CF - F0A0 > [Sykes Tape MMIO](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive) | Maybe? |
+| | | |
+| EFFF | Last byte of program memory | 60k addressable, bank switching for up to 240k |
+| | CFFF - C000 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) unpopulated sockets | |
+| | BFFF - B800 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) 1k of SRAM | |
+| | B7FF - A000 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) unpopulated sockets | |
+| | 9FFF - 9800 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) F4 ROM | |
+| | 97FF - 9000 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) F3 ROM | |
+| | 8FFF - 8800 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) F2 ROM | |
+| | 87FF - 8000 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) F1 ROM | |
+| 0100 | First byte of program memory | 60k addressable, bank switching for up to 240k |
+| | | |
+| 00FF | 00FF > Interrupt Level 0 | Eight 16-bit registers at each interrupt level |
+| | 00FE - 0001 > Interrupt Level 1 ~ E | |
+| 0000 | 00 > Interrupt Level F | Eight 16-bit registers at each interrupt level |
 
 # Known MMIO Addresses
 ## FFF0 ~ FFFF -> CPU4 DMA Related
