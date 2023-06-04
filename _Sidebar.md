@@ -41,6 +41,7 @@
     * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
 * [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
     * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
+    * [BASICED (BASIC Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/BASICED)
     * [CAT (Centurion ConCATenate)](https://github.com/Nakazoto/CenturionComputer/wiki/CAT)
     * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
