@@ -64,8 +64,8 @@ Here is a list of things that need doing on the Wiki:
 * [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
   * I feel like we're missing something on this page, but not sure what
 * [CED](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
-  * Create page
-  * Explain what CED is, show examples, include source
+  * ~~Create page~~
+  * ~~Explain what CED is, show examples, include source~~
 * [CAT](https://github.com/Nakazoto/CenturionComputer/wiki/CAT)
   * Create page
   * Explain what CAT is, show examples, include source
