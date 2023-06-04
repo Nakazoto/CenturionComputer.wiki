@@ -47,6 +47,8 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | --------- | ---------- | --------- |
 | Autoload | ROM located on [DSK/AUT board](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) to bootstrap CPU4 systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/autoload.asm) |
 | Bootstrap | ROM located on [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) to bootstrap [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)/[CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) systems | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/boot.asm) |
+| CPU5 WIPL | CPU5 [Warrex Initial Program Loader](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/cpu5wipl.asm) |
+| CPU6 WIPL | CPU6 [Warrex Initial Program Loader](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/wipl.asm) |
 
 ### OpSys
 | File | Notes | Link |
@@ -56,6 +58,8 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | OJX03 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.STA` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx03.asm) |
 | OJX04 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) `.START, .STOP, .LOG, .NOLOG, .PRI, .TIME, .NOTIME, .DUMP, .NODUMP, .MULTP` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx04.asm) |
 | OJX07 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.IOA` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx07.asm) |
+| OJX16 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.REL` and `.CODE` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx16.asm) |
+| OJX17 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.SETA` and `.SETC` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx17.asm) |
 | TX002 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx002.asm) |
 | TX003 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx003.asm) |
 | TX004 | OpSys transient file: get string date | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
