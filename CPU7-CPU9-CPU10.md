@@ -1,12 +1,8 @@
 # ZTron / Centurion
-After the rise and fall of Centurion during EDS's ownership, Centurion was sold back to Bud Smith, who had built a new company called ZTron. Ztron/Centurion was unfortunately short lived, but had a huge lineup planned. 
-
-## Planned MicroPlus lineup
-
-LINEUP PICTURES
+After the rise and fall of Centurion during EDS's ownership, Centurion was sold back to Bud Smith, who had built a new company called ZTron. Ztron/Centurion was unfortunately short lived, but had a huge lineup planned. The goal was to leverage the MicroPlus name and create a whole suite of different machines to cover individual needs. This never came to be and the only computer built and sold by ZTron/Centurion was the CPU7.  
 
 ## CPU7
-The CPU7 system was the only system they succesfully built as far as I know. Here are some basic specs on the CPU7 models:
+The CPU7 system was the only system they successfully built as far as we know. Here are some basic specs on the CPU7 models:
 
 * CPU7 was a Multibus-1 based system
 * Multibus 1 allowed the use of third party developed cards including  
@@ -17,7 +13,11 @@ The CPU7 system was the only system they succesfully built as far as I know. Her
 * Off the shelf controllers and backplane
 * Switching Power supply
 
-CPU7 PICTURES
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/ZTron/Stitch1.png)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/ZTron/Stitch2.png)
+
+![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/ZTron/Stitch3.png)
 
 # Cruze Computers
 ZTron ultimately went bankrupt due to massive litigation from EDS for... reasons. ZTron then sold all Centurion assets to Buddy Cruze, who was a former Centurion dealer and part of the CDCC (Centurion Dealers Computer Corporation). From here, Buddy continued to develop the Centurion system, ultimately producing the CPU9, CPU10 and an x86 port of the software.
