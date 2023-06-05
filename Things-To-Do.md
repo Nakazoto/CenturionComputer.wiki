@@ -44,10 +44,10 @@ Here is a list of things that need doing on the Wiki:
 * [MicroPlus and PC](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC)
   * Create page
   * Add sections for MicroPlus and PC
+  * Add MicroPlus lineup pictures
   * Add as many pictures and as much information as possible
 * [CPU7, CPU9, CPU10](https://github.com/Nakazoto/CenturionComputer/wiki/CPU7-CPU9-CPU10)
-  * Add MicroPlus lineup pictures
-  * Add CPU7 pictures from ZTron brochure and Bud
+  * ~~Add CPU7 pictures from ZTron brochure and Bud~~
   * Add photo of Cruze Computers
 * [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/Decompiled-Source)
   * ~~Create a list of all decompiled source we have so far and what each file is~~
