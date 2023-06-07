@@ -34,6 +34,8 @@ Here is a list of things that need doing on the Wiki:
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
   * Add photos of 7-slot backplane
   * RE and make new schematic for 7-slot backplane
+* [Bootstrap ROMs](https://github.com/Nakazoto/CenturionComputer/wiki/Bootstrap-ROMs)
+  * Update page with more information and pictures of each ROM type
 * [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
   * Add photos of desk system front panel
   * RE and make new schematic for desk system front panel
