@@ -20,6 +20,7 @@
 * [PRT Board](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)
 * [DIAG Board](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board)
 * [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane)
+    * [Bootstrap ROMs](https://github.com/Nakazoto/CenturionComputer/wiki/Bootstrap-ROMs)
 * [Front Panel](https://github.com/Nakazoto/CenturionComputer/wiki/Front-Panel)
 
 **[CPU6 Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)**
