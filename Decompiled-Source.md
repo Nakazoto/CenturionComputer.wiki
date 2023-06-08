@@ -52,7 +52,7 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | CPU5 WIPL | CPU5 [Warrex Initial Program Loader](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/cpu5wipl.asm) |
 | CPU6 WIPL | CPU6 [Warrex Initial Program Loader](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD) | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/wipl.asm) |
 
-### OpSys
+### CPU6 OpSys
 | File | Notes | Link |
 | --------- | ---------- | --------- |
 | OJX00 | Main [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) parser. Prints "CRT0 READY", launches other @OJX files | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx00.asm) |
