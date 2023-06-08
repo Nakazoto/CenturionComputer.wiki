@@ -65,7 +65,7 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | OJX18 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.SKIP` and `.SKIPR` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx18.asm) |
 | OJX19 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.JOB` and `.PARM` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx19.asm) |
 | OJX23 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.VOL` and `.VSPEC` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx23.asm) |
-| OJX24 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.PAUSE`, `.ENTER`, `.GUARD` and `.NOGUARD` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx24.asm) |
+| OJX24 | [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) command `.PAUSE, .ENTER, .GUARD, .NOGUARD` | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/ojx24.asm) |
 | TX002 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx002.asm) |
 | TX003 | OpSys transient file:  | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx003.asm) |
 | TX004 | OpSys transient file: get string date | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
