@@ -32,7 +32,7 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01062 | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 128K DRAM memory card |
 | 01070 | [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | 7-slot backplane used in desk based systems |
 | 01081 | [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) | Low production diagnostic board for technicians |
-| 01103 | [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | 4-slot backplane used in [Micro Plus](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC)systems |
+| 01103 | [Backplane](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | 4-slot backplane used in [Micro Plus](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC) systems |
 | 01119 | [CPU6](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board) | Multiwire AM2901 based CPU6 processor card |
 | 01123 | [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | TTL half of controller card for CDC [Floppy](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)/[Finch](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive) drives |
 | 01127 | [FFC](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | AM2901 half of controller card for CDC [Floppy](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)/[Finch](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive) drives |
