@@ -85,3 +85,4 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | XBCOM | Called to compile a [BASIC](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language)) program into pseudocode | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xbcom.asm) |
 | XHEXLST | Hexadecimal viewer | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xhexlst.asm) |
 | XSMCB | Sets the control byte of the [MUX board](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) to change baud rate, data, etc. | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xsmcb.asm) |
+| XLINK | Interactive linker used when compiling executables | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/xlink.asm) |
