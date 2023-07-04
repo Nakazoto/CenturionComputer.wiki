@@ -99,6 +99,57 @@ There are 32 functions available in the language. Not all of them are implemente
 
 ## Expressions
 
+The following operators are available, with their precedence (1 is highest):
+
+| Operator | Precedence | Notes |
+| -------- | ---------- | ----- |
+| `OR`     | 9 | Integer bitwise OR  |
+| `XOR`    | 9 | Integer bitwise XOR |
+| `&`, `AND` | 8 | Integer bitwise AND |
+| `NOT`    | 7 | Integer bitwise NOT |
+| `<=`, `LE` | 6 | String or numeric comparison |
+| `<>`, `NE` | 6 | String or numeric comparison |
+| `<`, `LT`  | 6 | String or numeric comparison |
+| `=`, `EQ`  | 6 | String or numeric comparison |
+| `>=`, `GE` | 6 | String or numeric comparison |
+| `>`, `GT`  | 6 | String or numeric comparison |
+| `//`     | 5 | String Concatenation |
+| `+`      | 4 | Addition |
+| `-`      | 4 | Subtraction |
+| `*`      | 3 | Multiplication |
+| `/`      | 3 | Division       |
+| `**`, `^`  | 2 | Exponentiation |
+| `()`     | 1 | Parenthesis    |
+| `()`     | 1 | Array index    |
+| `()`     | 1 | Function application |
+
+The expression syntax in EBNF-like grammar.
+
+```
+expr      = andexpr [{("OR" | "XOR") andexpr}].
+andexpr   = notexpr [{("&" | "AND") notexpr}].
+notexpr   = ["NOT"] compexpr.
+compexpr  = slashexpr [("<=" | "<>" | "<" | "=" | ">=" | ">" | "EQ" | "GE" | "GT" | "LE" | "LT" | "NE") slashexpr].
+slashexpr = addexpr [{"//" addexpr}].
+addexpr   = [("-" | "+")] multexpr [{("+" | "-") multexpr}].
+multexpr  = expexpr [{("*" | "/") expexpr}].
+expexpr   = priexpr [{("**" | "^") priexpr}].
+priexpr   = "(" expr ")"
+          | numlit
+          | stringlit
+          | function
+          | dimvar
+          | ident.
+function  = fnident ["(" expr [{"," expr}] ")" ].
+dimvar    = dimident "(" expr ["," expr] ")".
+```
+
+Note:
+
+* Exponentiation has the wrong associativity, it should be right associative.
+* Operands are converted to the correct type if possible at runtime.
+* Unary Plus and Minus when applied to literals are a separate operation. To create a negative numeric literal, then a string representation is required, such as `"-1234"` which will be converted to a negative number at runtime.
+
 ## Statements
 
 | Statement | Usage | Notes |
