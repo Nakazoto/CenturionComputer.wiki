@@ -36,6 +36,7 @@
 * [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
     * [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/Decompiled-Source)
+    * [File Allocation Analysis](https://github.com/Nakazoto/CenturionComputer/wiki/File-Allocation-Table-(CPU6))
     * [ASM (Assembly)](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
     * [BASIC (Basic Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language))
     * [CPL (Centurion Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
