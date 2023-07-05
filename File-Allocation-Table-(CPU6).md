@@ -152,6 +152,7 @@ Legend:
     * 11 @ 1145
     * 1 @ 115c
 * 7411 @ 15ad
+
 **Manual scan confirms FAL entries**
 
 ## Allocation for Library @SYS
@@ -191,4 +192,39 @@ Legend:
 | FAL | Type | Len | xx | Start  | Free Sectors | +offset 0070 |
 | ------- | -- | ---- | -- | ----   | -------------- | ------ |
 | 000000: | fe | ffff | 00 | 0276   | @ 0276: to end | @ 02e6 |
+
 **Manual scan confirms FAL entry**
+
+## Allocation for Library S
+Legend:
+* L => System Loader
+* F => FAL Freespace Allocation List
+* D => Directory
+* X => User file allocation
+* U => UAL Allocation List
+* . => Free space (unallocated)
+* <space> => Sector not allocated to this LIB
+
+	
+### Allocation for Library S
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f
+| ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
+| 04c0: |                   |                   |                   | DDDDDDDD UUUUUUUU |  
+| 0500: | FFFFXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0540: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0580: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 05c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0600: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0640: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0680: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 06c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | ........ ........ |                   | 
+* Sectors Used=  496
+* Sectors Total= 512 96% 
+
+**List INDIR File Contents: @PFAL0 0a0000**
+| FAL | Type | Len | xx | Start  | ....Parsed... |  |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | fe | ffff | 00 | 01f0   | 65535S @ 01f0 | at 04f0+01f0=06e0 |
+ 
+**Manual scan confirms FAL entry**
+
