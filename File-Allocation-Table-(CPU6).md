@@ -126,3 +126,69 @@ Legend:
 * 15c0 – 333f are all unallocated sectors
   * Sectors Used=  5308
   * Sectors Total= 13120 40%
+
+**List INDIR File Contents: @SFAL0 00a000**
+
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 0000 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | 00 | 0001 | 00 | 0e60   | @ 0e60:    1 S | @ 0e60 |
+| 000006: | 00 | 0010 | 00 | 0e81   | @ 0e81:   16 S | @ 0e81 |
+| 00000c: | 00 | 0020 | 00 | 0ea1   | @ 0ea1:   32 S | @ 0ea1 |
+| 000012: | 00 | 0020 | 00 | 0ee1   | @ 0ee1:   32 S | @ 0ee1 |
+| 000018: | 00 | 0060 | 00 | 0f21   | @ 0f21:   96 S | @ 0f21 |
+| 00001e: | 00 | 0034 | 00 | 0fb1   | @ 0fb1:   52 S | @ 0fb1 |
+| 000024: | 00 | 000b | 00 | 1145   | @ 1145:   11 S | @ 1145 |
+| 00002a: | 00 | 0001 | 00 | 115c   | @ 115c:    1 S | @ 115c |
+| 000030: | 00 | 1cf3 | 00 | 15ad   | @ 15ad: 7411 S | @ 15ad |
+| 000036: | ff | ffff | c4 | 0004   | .End of List. |  |
+* Manual scan ROOT:
+  * Free  Sector    
+    * 1 @ 0e60
+    * 16 @ 0e81
+    * 32 @ 0ea1
+    * 32 @ 0ee1
+    * 96 @ 0f21
+    * 52 @ 0fb1
+    * 11 @ 1145
+    * 1 @ 115c
+* 7411 @ 15ad
+**Manual scan confirms FAL entries**
+
+## Allocation for Library @SYS
+Legend:
+* L => System Loader
+* F => FAL Freespace Allocation List
+* D => Directory
+* X => User file allocation
+* U => UAL Allocation List
+* . => Free space (unallocated)
+* <space> => Sector not allocated to this LIB
+
+### Allocation for Library @SYS
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f
+| ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
+| 0040: |                   |                   |                   | DDDDDDUU UUUUUUFX | 
+| 0080: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 00c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0100: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0140: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0180: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 01c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0200: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0240: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0280: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 02c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXX.. ........ | ........ ........ | 
+| 0300: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 0340: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 0380: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 03c0: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 0400: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 0440: | ........ ........ | ........ ........ | ........ ........ |                   | 
+* Sectors Used=  630
+* Sectors Total= 1024 61% 
+
+**List INDIR File Contents: @PFAL0 00fc00**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 0070 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | fe | ffff | 00 | 0276   | @ 0276: to end | @ 02e6 |
+**Manual scan confirms FAL entry**
