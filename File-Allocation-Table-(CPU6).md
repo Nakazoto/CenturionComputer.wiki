@@ -376,7 +376,6 @@ Legend:
 * Sectors Used=  197
 * Sectors Total= 1200 16% 
 
-
 **List INDIR File Contents: @PFAL0 1fea00**
 | FAL | Type | Len | xx | Start  | Free Sectors | +offset 0fe5 |
 | ------- | -- | ---- | -- | ----   | -------------- | ------ |
@@ -385,3 +384,86 @@ Legend:
 
 **Manual scan confirms FAL entry**
 
+## FAL List Format
+FAL list is contain in file @SFAL0 for the Root directory and @PFAL0 for each Librarydirectory.
+
+Each entry consists of six bytes:
+
+For example:
+| byte[0] | byte[1]-byte[2] | byte[3] | byte[4]-byte[5] |
+| ------- | --------------- | ------- | --------------- |
+| 00| 00 - 0b | 00 | 00 - b5 |
+
+| Byte | Cat. | Type | Note |
+| ------- | ------- | ------- | -------------------------- |
+| Byte[0] | TYPE | uint8_t | value 00 for free space entry designated sector count and start sector number |
+| Byte[1]-[2] | COUNT | uint16_t | Number of free sectors for this entry |
+| Byte[3] | ?? | uint8_t | unused (see speculation below) |
+| Byte[4]-[5] | START | uint16_t | Sector address of the first sector in this unassigned block |
+
+
+| Byte | Value | Note |
+| ------- | ------- | -------------------------- |
+| Bytes[0]-[1]-[2] | ff ff ff | Designates the end-of -list (optional) |
+|                  | fe ff ff | Designates that the remainder of the sectors beginning with START are all unassigned.  This also serves as enf-of-list. |                                 
+|                  | 00 00 00 | Designates a null entry, to be ignored |
+
+* If there is no end-of-list all zeroes will follow and the scan terminates at the end of the FAL file sector list.
+
+**SPECULATION:**  
+* It may be that Byte[0]-[1][2] are a 3 byte uint24_t COUNT whenever it is not 00 00 00, fe ff ff, or ff ff ff.
+* It may be that byte[3]-[4]-[5] are a 3 byte uint24_t START. 
+
+This could be for compatibility with the tape system, or in anticipation of then-future disks with greater capacity.  It is not necessary to finalize this with the Hawk images we are now using.
+ 
+## How to Allocate a New File
+For emulator use, for example, to drag and drop a file from host computer onto the emulated file system.
+
+To be reported after I have demonstrated this.  For now, consider this section as speculation.
+* Specify file name, library (if any), file size increment, file size, file type
+* Calculate initial file size in sectors
+* Examine FAL list in destination directory.  Find a starting sector with enough sectors.
+  * If necessary due to fragmentation, use several existing FAL entries to get the sectors needed
+  * Alternatively, use the fe ff ff entry, modify its starting sector to follow the new allocation
+  * Generate a new FAL with the changes or additional entries made, write it to the .IMG file
+* Create a new directory entry
+  * Find an all-zero entry in the DIR file
+  * Format the entry, including the entry for UAL file
+  * Write new DIR entry
+  * Merge new UAL entry into UAL list and write to UAL file
+
+## Decoding the FAL table
+These (modified for development) FAL listings detect end-of-list only by ff ff ff.  All-zero entries are not printed.
+
+
+**List INDIR File Contents: @PFAL0 0df800**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 06f0 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | fe | ffff | 00 | 0436   | @ 0436: to end | @ 0b26 |
+| 000006: | fe | ffff | 00 | 0436   | @ 0436: to end | @ 0b26 |
+
+* The first entry is valid as confirmed by the UAL derived allocation table.
+* The second entry duplicates the first.  Assuming FE FF FF also functions as end-of-list, the second entry is left-over meaningless data and to be ignored.
+
+**List INDIR File Contents: ?.@PFAL0  FAL @168000 (From Rick.IMG)**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 0b30 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | 00 | 0000 | 00 | 0245   | @ 0245:    0 S | @ 0d75 | 
+| 000006: | fe | ffff | 00 | 032c   | @ 032c: to end | @ 0e5c |
+| 00000c: | fe | ffff | 00 | 032c   | @ 032c: to end | @ 0e5c |
+| 000012: | fe | ffff | 00 | 031e   | @ 031e: to end | @ 0e4e |
+| 000018: | fe | ffff | 00 | 031e   | @ 031e: to end | @ 0e4e |
+| 00001e: | fe | ffff | 00 | 0338   | @ 0338: to end | @ 0e68  |
+
+* The first entry, at 000000 is a zero-length free-space, possibly a previous entry which was used to allocate a new file, it could be used now to store a newly unassigned block of sectors.
+* Entries after 00000c appear to be obsolete, left-overs to be ignored.  00000c duplicates 000006.  000018 duplicates 000012 and points to a currently allocated block so is invalid.  Entry 00001e also points to a currently allocated block so is invalid.
+* The best consideration is that the first fe ff ff is the only one to be considered.  It should be treated as giving an allocation of free space AND as end-of-list.
+
+## Differences between ROOT FAL and LIB FAL
+ROOT uses 0000 as directory base address. There is no sectorMap list for ROOT as the whole disk is considered “in-bounds”.  ROOT does not appear to use the fe ff ff “here to end of sectorlist” entry, but uses a normal free-space entry followed by ff ff ff for end-of-list.  LIBs appear always to end with fe ff ff instead.  I see no instance of a LIB file with FF FF FF used.
+
+fe ff ff must be used for allocating a new file with caution as it is necessary to use the root directory recored entry for the sector map and the sectors from the offset given to the end of the list may not be contiguous.
+
+Author: Richard Hole
+
+        July 3, 2023
