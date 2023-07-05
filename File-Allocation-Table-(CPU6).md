@@ -464,6 +464,6 @@ ROOT uses 0000 as directory base address. There is no sectorMap list for ROOT as
 
 fe ff ff must be used for allocating a new file with caution as it is necessary to use the root directory recored entry for the sector map and the sectors from the offset given to the end of the list may not be contiguous.
 
-Author: Richard Hole
-
-        July 3, 2023
+Author: 
+* Richard Hole
+* July 3, 2023
