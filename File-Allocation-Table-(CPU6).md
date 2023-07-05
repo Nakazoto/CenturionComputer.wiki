@@ -34,7 +34,7 @@ Legend:
 * <space> => Sector not allocated to this LIB
 
 ### Allocation for ROOT directory
-| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
 | ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
 | 0000: | LLLLLLLL LLLLLLLL | DDDDDDDD DDDDDDDD | DDDDDDDD DDDDDDDD | UUUUUUUU UUUUUUUU |
 | 0040: | UUUUUUUU UUUUUUUU | FFFFFFFF FFFFFFFF | FFFFFFFF FFFFFFFF | XXXXXXXX XXXXXXXX | 
@@ -166,7 +166,7 @@ Legend:
 * <space> => Sector not allocated to this LIB
 
 ### Allocation for Library @SYS
-| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
 | ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
 | 0040: |                   |                   |                   | DDDDDDUU UUUUUUFX | 
 | 0080: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
@@ -204,10 +204,9 @@ Legend:
 * U => UAL Allocation List
 * . => Free space (unallocated)
 * <space> => Sector not allocated to this LIB
-
 	
 ### Allocation for Library S
-| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
 | ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
 | 04c0: |                   |                   |                   | DDDDDDDD UUUUUUUU |  
 | 0500: | FFFFXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
@@ -226,5 +225,163 @@ Legend:
 | ------- | -- | ---- | -- | ----   | -------------- | ------ |
 | 000000: | fe | ffff | 00 | 01f0   | 65535S @ 01f0 | at 04f0+01f0=06e0 |
  
+**Manual scan confirms FAL entry**
+
+## Allocation for Library P
+Legend:
+* L => System Loader
+* F => FAL Freespace Allocation List
+* D => Directory
+* X => User file allocation
+* U => UAL Allocation List
+* . => Free space (unallocated)
+* <space> => Sector not allocated to this LIB
+	
+### Allocation for Library P
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
+| ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
+| 06c0: |                   |                   |                   | DDDDDDUU UUUUFFFF | 
+| 0700: | FFFFFFFF FFFFFFFF | FFFFFFFF FFFFFFFF | FFFFFFFF FFFFFFFF | FFFFFFFF FFFFXXXX | 
+| 0740: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0780: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 07c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0800: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0840: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0880: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 08c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0900: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0940: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0980: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 09c0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0a00: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0a40: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0a80: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0ac0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0b00: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXX.. ........ |                   | 
+
+* Sectors Used=  1078
+* Sectors Total= 1088 99% 
+
+**List INDIR File Contents: @PFAL0 0df800**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 06f0 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | fe | ffff | 00 | 0436   | @ 0436: to end | @ 0b26 |
+ 
+**Manual scan confirms FAL entry**
+
+## Allocation for Library ?
+Legend:
+* L => System Loader
+* F => FAL Freespace Allocation List
+* D => Directory
+* X => User file allocation
+* U => UAL Allocation List
+* . => Free space (unallocated)
+* <space> => Sector not allocated to this LIB
+	
+### Allocation for Library ?
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
+| ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
+| 0b00: |                   |                   |                   | DDDDDDDD UUUUUUUU |
+| 0b40: | FFFFXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0b80: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0bc0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0c00: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0c40: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0c80: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0cc0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0d00: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0d40: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0d80: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX |
+| 0dc0: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0e00: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 0e40: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXX.... |                   |                   | 
+
+* Sectors Used=  812
+* Sectors Total= 816 99% 
+
+**List INDIR File Contents: @PFAL0 168000**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 0b30 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000006: | fe | ffff | 00 | 032c   | @ 032c: to end | @ 0e5c |
+
+**Manual scan confirms FAL entry**
+
+## Allocation for Library PC
+Legend:
+* L => System Loader
+* F => FAL Freespace Allocation List
+* D => Directory
+* X => User file allocation
+* U => UAL Allocation List
+* . => Free space (unallocated)
+* <space> => Sector not allocated to this LIB
+	
+### Allocation for Library PC
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
+| ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
+| 1140: |                   |               DDD | DDDDDUUU UUUUUFFF | FFFFFXXX XXXXXXXX | 
+| 1180: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXX..... | 
+| 11c0: | ........ ........ | ........ ........ | ........ .....XXX | XXXXXXXX XXXXXXXX | 
+| 1200: | XXXXXXXX XXXXXXXX | XXXXXXXX XXX..XXX | XXXXXXXX XXXXXXXX | XXXXXXXX X....... | 
+| 1240: | ........ ........ | ........ .....    |                   |                   | 
+
+* Sectors Used=  168
+* Sectors Total= 256 65% 
+
+**List INDIR File Contents: @PFAL0 22da00**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 115d |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | 00 | 0032 | 00 | 005e   | @ 005e:   50 S | @ 11bb | 
+| 000006: | 00 | 0002 | 00 | 00be   | @ 00be:    2 S | @ 121b | 
+| 00000c: | fe | ffff | 00 | 00dc   | @ 00dc: to end | @ 1239 | 
+
+**Manual scan confirms FAL entry**
+
+## Allocation for Library USAGI
+Legend:
+* L => System Loader
+* F => FAL Freespace Allocation List
+* D => Directory
+* X => User file allocation
+* U => UAL Allocation List
+* . => Free space (unallocated)
+* <space> => Sector not allocated to this LIB
+	
+### Allocation for Library USAGI
+| Sector | +00............0f | +10............1f  | +20............2f  | +30............3f |
+| ------ | ----------------- | ----------------- | ----------------- | ----------------- | 
+| 0fc0: |                   |                   |      DDD DDDDDUUU | UUUUUFFF FFFFFXXX | 
+| 1000: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 1040: | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | XXXXXXXX XXXXXXXX | 
+| 1080: | XXXXXXXX XXXXXXXX | XXXXXXXX XX...... | .....XXX XXXXXXXX | XXXXX... ........ | 
+| 10c0: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1100: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1140: | .....             |                   |                   |                   | 
+| 1240: |                   |               ... | ........ ........ | ........ ........ | 
+| 1280: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 12c0: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1300: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1340: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1380: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 13c0: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1400: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1440: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1480: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 14c0: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1500: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1540: | ........ ........ | ........ ........ | ........ ........ | ........ ........ | 
+| 1580: | ........ ........ | ........ ........ | ........ .....    |                   | 
+
+* Sectors Used=  197
+* Sectors Total= 1200 16% 
+
+
+**List INDIR File Contents: @PFAL0 1fea00**
+| FAL | Type | Len | xx | Start  | Free Sectors | +offset 0fe5 |
+| ------- | -- | ---- | -- | ----   | -------------- | ------ |
+| 000000: | 00 | 000b | 00 | 00b5   | @ 00b5:   11 S | @ 109a | 
+| 000006: | fe | ffff | 00 | 00d0   | @ 00d0: to end | @ 10b5 | 
+
 **Manual scan confirms FAL entry**
 
