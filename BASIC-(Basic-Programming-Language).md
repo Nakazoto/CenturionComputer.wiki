@@ -64,38 +64,38 @@ There are 32 functions available in the language. Not all of them are implemente
 
 | Function| Usage | Notes |
 | ----------- | ----------- | ----------- | 
-| ABS | ABS (arg) | Absolute Value |
-| ADDR | ADDR (arg) | Not implemented |
-| ASCII | ASCII (arg) | The ascii code for the first character of a string |
-| CHR | CHR (arg) | The character (string) from the ascii code |
+| ABS | ABS(arg) | Absolute Value |
+| ADDR | ADDR(arg) | Not implemented |
+| ASCII | ASCII(arg) | The ascii code for the first character of a string |
+| CHR | CHR(arg) | The character (string) from the ascii code |
 | DATE | DATE | |
-| END  | END (arg) | |
-| ERR  | ERR (arg) | |
-| EXP  | EXP (arg) | The natural exponential function |
+| END  | END(arg) | |
+| ERR  | ERR(arg) | |
+| EXP  | EXP(arg) | The natural exponential function |
 | FALSE | FALSE | The logical false value |
-| FILEID | FILEID (arg) | |
-| INT | INT (arg) | The integer value of arg |
-| JP | JP (arg) | |
-| KEYX | KEYX (arg) | Not implemented |
-| LC | LC (arg) | The lower case representation of arg |
-| LEN | LEN (arg) | The string length of arg |
-| LOG | LOG (arg) | The natural logarithm of arg |
-| PEEK | PEEK (arg, arg) | The contents of memory |
-| POKE | POKE (arg, arg, arg) | Not implemented |
+| FILEID | FILEID(arg) | |
+| INT | INT(arg) | The integer value of arg |
+| JP | JP(arg) | See FILEID |
+| KEYX | KEYX(arg) | Not implemented |
+| LC | LC(arg) | The lower case representation of arg |
+| LEN | LEN(arg) | The string length of arg |
+| LOG | LOG(arg) | The natural logarithm of arg |
+| PEEK | PEEK(H$, N$) | Find the first occurence of N$ in H$. Zero indexed. Returns -1 if not found |
+| POKE | POKE(arg, arg, arg) | Not implemented |
 | RECLEN | RECLEN | |
-| REP | REP (arg, arg) | |
-| RND | RND (arg) | |
-| SGN | SGN (arg) | |
-| SHL | SHL (arg, arg) | Not implemented |
-| SHR | SHR (arg, arg) | Not implemented |
-| SSTR | SSTR (arg, arg, arg) | |
-| SSW | SSW (arg) ||
+| REP | REP(arg, arg) | |
+| RND | RND(arg) | |
+| SGN | SGN(arg) | |
+| SHL | SHL(arg, arg) | Not implemented |
+| SHR | SHR(arg, arg) | Not implemented |
+| SSTR | SSTR(S$, I%, L%) | The substring of with length L% starting from position I% (zero indexed) |
+| SSW | SSW(S%) | Returns TRUE if the sense switch S% is set, FALSE otherwise |
 | STATUS | STATUS ||
-| TAB | TAB (arg) ||
-| TRACE | TRACE (arg) ||
+| TAB | TAB(arg) ||
+| TRACE | TRACE(arg) ||
 | TRUE | TRUE | The logical true value |
-| UC | UC (arg) | The upper case representation of arg |
-| UPSI | UPSI (arg) ||
+| UC | UC(S$) | The upper case representation of S$ |
+| UPSI | UPSI(arg) ||
 
 ## Expressions
 
@@ -149,6 +149,7 @@ Note:
 * Exponentiation has the wrong associativity, it should be right associative.
 * Operands are converted to the correct type if possible at runtime.
 * Unary Plus and Minus when applied to literals are a separate operation. To create a negative numeric literal, then a string representation is required, such as `"-1234"` which will be converted to a negative number at runtime.
+* The grammar does not support Unary Plus and Minus very well.
 
 ## Statements
 
@@ -163,7 +164,7 @@ Note:
 | DEF |||
 | DIM |||
 | DLTKEY |||
-| END | END | Indicates the end of the program source. Any source following the END statement is ignored. The compiler will insert and END statement if none is present in the source |
+| END | END | Indicates the end of the program source. Any source following the END statement is ignored. The compiler will insert an END statement if none is present in the source |
 | ELSE | | The negative branch of an IF statement |
 | FILE | | |
 | FNEND | | |
