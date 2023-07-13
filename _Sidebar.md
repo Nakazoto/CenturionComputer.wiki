@@ -71,7 +71,7 @@
 * [Msiddalingaiah's HDL Simulation](https://github.com/Nakazoto/CenturionComputer/wiki/Msiddalingaiah's-HDL-Simulation)
 
 **[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
-* [Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
+* [Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)
 * [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
 * [Software Package Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Software-Brochures)
 * [Promo Photos](https://github.com/Nakazoto/CenturionComputer/wiki/Promo-Photos)
