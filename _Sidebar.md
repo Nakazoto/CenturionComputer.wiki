@@ -48,6 +48,7 @@
     * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
 * [General Ledger](https://github.com/Nakazoto/CenturionComputer/wiki/General-Ledger)
+* [Format on Disk](https://github.com/Nakazoto/CenturionComputer/wiki/Format-on-Disk)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 
 **[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
