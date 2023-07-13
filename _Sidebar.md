@@ -48,7 +48,6 @@
     * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
 * [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
 * [General Ledger](https://github.com/Nakazoto/CenturionComputer/wiki/General-Ledger)
-* [Format on Disk](https://github.com/Nakazoto/CenturionComputer/wiki/Format-on-Disk)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
 
 **[Emulators and Simulations](https://github.com/Nakazoto/CenturionComputer/wiki/Emulators-and-Simulations)**
@@ -58,14 +57,18 @@
 
 **[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
 
-**[Peripherals](https://github.com/Nakazoto/CenturionComputer/wiki/Peripherals)**
-* [ADDS Regent 100 Terminal](https://github.com/Nakazoto/CenturionComputer/wiki/ADDS-Regent-100-Terminal)
+**[Storage](https://github.com/Nakazoto/CenturionComputer/wiki/Storage)**
+* [Format on Disk](https://github.com/Nakazoto/CenturionComputer/wiki/Format-on-Disk)
 * [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
 * [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive)
 * [CDC Falcon Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Falcon-Drive)
 * [CDC Phoenix Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Phoenix-Drive)
 * [CDC Finch Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Finch-Drive)
 * [CDC Floppy Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Floppy-Drive)
+
+**[Terminals and Printers](https://github.com/Nakazoto/CenturionComputer/wiki/Terminals-and-Printers)**
+* [ADDS Regent 40 Terminal](https://github.com/Nakazoto/CenturionComputer/wiki/ADDS-Regent-40-Terminal)
+* [ADDS Regent 100 Terminal](https://github.com/Nakazoto/CenturionComputer/wiki/ADDS-Regent-100-Terminal)
 * [ODEC Line Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer)
 * [TI-810 Serial Printer](https://github.com/Nakazoto/CenturionComputer/wiki/TI-810-Serial-Printer)
 
