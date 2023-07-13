@@ -55,8 +55,6 @@
 * [Draco's Web Based Emulator](https://github.com/Nakazoto/CenturionComputer/wiki/Draco's-Web-Based-Emulator)
 * [Msiddalingaiah's HDL Simulation](https://github.com/Nakazoto/CenturionComputer/wiki/Msiddalingaiah's-HDL-Simulation)
 
-**[Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
-
 **[Storage](https://github.com/Nakazoto/CenturionComputer/wiki/Storage)**
 * [Format on Disk](https://github.com/Nakazoto/CenturionComputer/wiki/Format-on-Disk)
 * [Sykes Tape Drive](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive)
@@ -73,6 +71,7 @@
 * [TI-810 Serial Printer](https://github.com/Nakazoto/CenturionComputer/wiki/TI-810-Serial-Printer)
 
 **[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
+* [Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)**
 * [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
 * [Software Package Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Software-Brochures)
 * [Promo Photos](https://github.com/Nakazoto/CenturionComputer/wiki/Promo-Photos)
