@@ -3,7 +3,7 @@ Warrex / Centurion had a very interesting business model backed by pretty capabl
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Reference/Ken%20Pics/Terry-Henry-Bud-John.jpg)
 
-However, one of Centurion's strongest traits was it's dealer network. While Centurion Headquarters sold and maintained systems directly, they also had an extensive dealer network that would sell systems, build custom tailored application packages and maintain customer systems. Centurion's minicomputer systems were also often sold without monthly payment schedules, unlike other minicomputer manufacturers of the time. On top of all of that, the software was priced so competitively that it was often likened to being given away. As a result, the company was often just on the verge of bankruptcy several times throughout it's short tenure.
+However, one of Centurion's strongest traits was its dealer network. While Centurion Headquarters sold and maintained systems directly, they also had an extensive dealer network that would sell systems, build custom tailored application packages and maintain customer systems. Centurion's minicomputer systems were also often sold without monthly payment schedules, unlike other minicomputer manufacturers of the time. On top of all of that, the software was priced so competitively that it was often likened to being given away. As a result, the company was often just on the verge of bankruptcy several times throughout it's short tenure.
 
 Eventually Centurion got bought out by Ross Perot and EDS whereupon they continued to make Minicomputers as well as other machines at the behest of EDS. Unfortunately, a myriad of problems, including bad blood between Ross Perot and Bud Smith as well as a counterfeiting scandal, led to Centurion being sold off and eventually going bankrupt.
 
@@ -40,7 +40,7 @@ Below is a list of all the headquarter locations throughout Centurion's history.
 **1986 - Present** -> Cruze Computers (near) Knoxville Tennessee
 
 # Known Dealers
-Centurion used an interesting sales model. Similar to an automotive manufacturer model, Centurion would build the computers and sell them to dealers with a standard application suite. The dealers would then create additional, tailor made applications or modifications to fit their customer's needs, and then sell the machines with service packages. Unlike the automotive world, Centurion headquarters could still sell and service machines though. This did however create an environment that was difficult on Centurion monetarily. 
+Centurion used an interesting sales model. Similar to an automotive manufacturer model, Centurion would build the computers and sell them to dealers with a standard application suite. The dealers would then create additional, tailor-made applications or modifications to fit their customer's needs, and then sell the machines with service packages. Unlike the automotive world, Centurion headquarters could still sell and service machines though. This did however create an environment that was difficult on Centurion monetarily. 
 
 The following is a list of known dealer locations, however this may not include all dealer locations. If you know of a dealer location that is not on this list, please contact me and I will update the list.
 * San Antonio, Texas (A sister office of Warrex in the very early days, then became a Centurion Dealer)
