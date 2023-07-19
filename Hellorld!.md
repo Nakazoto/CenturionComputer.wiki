@@ -1,4 +1,9 @@
-# Hellorld!
+# The "Hellorld!" saga
+
+In May 2021, David Lovett of the [Usagi Electric](https://www.youtube.com/@UsagiElectric) YouTube channel began restoring a Centurion minicomputer.  A typo during his testing took on a life of its own and propagated across several YouTube channels related to retorcomoputing and homebrewing.  The rest of this page is the story as David tells it, in first person.
+
+# "Hellorld!" on the Centurion
+
 The very first code written for the Centurion in probably 30 years was a simple "Hello World!" program that phire wrote in pure hexadecimal for me to type directly in using the Test Operating System. Unfortunately, when I was typing in the program, I got the location of my "o" confused, and after I typed in the first "o" from "Hello," I picked up starting after the second "o" in "World!" The result was "Hellorld!"
 
 I think it's simultaneously beautiful and hilarious that the first code written for the Centurion in so long had a bug in it. But, I love it all the same and "Hellorld!" is the new gold standard in my book!
