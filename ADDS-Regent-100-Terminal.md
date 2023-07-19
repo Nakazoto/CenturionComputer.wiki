@@ -8,6 +8,10 @@ One problem that we ran into very early on is that this terminal does not have a
 
 ![](https://github.com/Nakazoto/CenturionComputer/blob/main/Terminals/Manuals/SpecialCodes.png)
 
+# Other capabilities
+
+The ADDS 100 is a pre-ANSI terminal, released in 1977. It is cursor-addressable and can display a subset of the VT100's highlight modes and special characters, though it is not clear the Centurion software ever used these capabilities. Its special control sequences can be investigated by typing "infocmp adds200" at the shell prompt of any Unix system.
+
 # Main Board
 The next time the terminal is opened up, I will grab high resolution pictures of the main board.
 
