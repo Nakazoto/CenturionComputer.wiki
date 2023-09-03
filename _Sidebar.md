@@ -46,6 +46,7 @@
     * [BASICED (BASIC Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/BASICED)
     * [CAT (Centurion ConCATenate)](https://github.com/Nakazoto/CenturionComputer/wiki/CAT)
     * [CCDP - Centurion Computer Diagnostic Package](https://github.com/Nakazoto/CenturionComputer/wiki/CCDP)
+* [Found Source Code](https://github.com/Nakazoto/CenturionComputer/wiki/Found-Source)
 * [TXT and KOMPOZ](https://github.com/Nakazoto/CenturionComputer/wiki/TXT-and-KOMPOZ)
 * [General Ledger](https://github.com/Nakazoto/CenturionComputer/wiki/General-Ledger)
 * [ROM Backups](https://github.com/Nakazoto/CenturionComputer/wiki/ROM-Backups)
