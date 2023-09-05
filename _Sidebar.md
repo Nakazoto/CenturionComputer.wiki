@@ -33,7 +33,6 @@
 
 **[Software](https://github.com/Nakazoto/CenturionComputer/wiki/Software)**
 * [WIPL and LOAD](https://github.com/Nakazoto/CenturionComputer/wiki/WIPL-and-LOAD)
-* [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
 * [Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Operating-System)
     * [Decompiled Source](https://github.com/Nakazoto/CenturionComputer/wiki/Decompiled-Source)
     * [File Allocation Analysis](https://github.com/Nakazoto/CenturionComputer/wiki/File-Allocation-Table-(CPU6))
@@ -41,6 +40,9 @@
     * [BASIC (Basic Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/BASIC-(Basic-Programming-Language))
     * [CPL (Centurion Prog. Language)](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language))
     * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
+* [DIAG Programs](https://github.com/Nakazoto/CenturionComputer/wiki/Diag-Programs)
+    * [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
+    * [? Tests](https://github.com/Nakazoto/CenturionComputer/wiki/?-Tests)
 * [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
     * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
     * [BASICED (BASIC Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/BASICED)
