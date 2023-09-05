@@ -42,7 +42,7 @@
     * [JCL (Job Control Language)](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language))
 * [DIAG Programs](https://github.com/Nakazoto/CenturionComputer/wiki/Diag-Programs)
     * [TOS - Test Operating System](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System)
-    * [? Tests](https://github.com/Nakazoto/CenturionComputer/wiki/?-Tests)
+    * [? Tests](https://github.com/Nakazoto/CenturionComputer/wiki/Question-Mark-Tests)
 * [New Software](https://github.com/Nakazoto/CenturionComputer/wiki/New-Software)
     * [CED (Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/CED)
     * [BASICED (BASIC Centurion EDitor)](https://github.com/Nakazoto/CenturionComputer/wiki/BASICED)
