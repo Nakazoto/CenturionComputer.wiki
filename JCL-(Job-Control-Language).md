@@ -337,7 +337,7 @@ Examples:
 .JOB MYJOB ABORT=CANCEL
 ```
 
-##.LOAD
+## .LOAD
 Loads a module in to the current partition.
 ```
 .LOAD <module>
