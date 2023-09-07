@@ -1,4 +1,5 @@
 # Microcode
+Additional Microcode information at [this link.](https://github.com/sjsoftware/centurion-cpu6/wiki/Microcode)
 
 The microcode is a 56 bit mainly horizontal microcode controlled by AM2909 and AM2911 sequencers. Vertical aspects of the microcode are:
 
