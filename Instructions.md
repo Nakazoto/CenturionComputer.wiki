@@ -93,10 +93,10 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 78 | DIV |  | 79 | JSR |  | 7A | JSR |  | 7B | JSR |
 | 7C | JSR |  | 7D | JSR |  | 7E | STK |  | 7F | POP |
 | | | | | | | | | | | |
-| 80 | LDAB |  | 81 | LDAB |  | 82 | LDAB |  | 83 | LDAB |
-| 84 | LDAB |  | 85 | LDAB |  | 86 | DPE |  | 87 | Illegal |
-| 88 | LDAB |  | 89 | LDAB |  | 8A | LDAB |  | 8B | LDAB |
-| 8C | LDAB |  | 8D | LDAB |  | 8E | LDAB |  | 8F | LDAB |
+| 80 | LDAB= |  | 81 | LDAB/ |  | 82 | LDAB$ |  | 83 | LDAB |
+| 84 | LDAB* |  | 85 | LDAB+/- |  | 86 | DPE |  | 87 | Illegal |
+| 88 | LDAB+ A |  | 89 | LDAB+ B |  | 8A | LDAB+ X |  | 8B | LDAB+ Y |
+| 8C | LDAB+ Z |  | 8D | LDAB+ S |  | 8E | LDAB+ C |  | 8F | LDAB+ P |
 | | | | | | | | | | | |
 | 90 | LDA |  | 91 | LDA |  | 92 | LDA |  | 93 | LDA |
 | 94 | LDA |  | 95 | LDA |  | 96 | SOP |  | 97 | Illegal |
