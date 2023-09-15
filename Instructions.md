@@ -83,10 +83,10 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 58 | AAB |  | 59 | SAB |  | 5A | NAB |  | 5B | XAX |
 | 5C | XAY |  | 5D | XAB |  | 5E | XAZ |  | 5F | XAS |
 | | | | | | | | | | | |
-| 60 | LDX |  | 61 | LDX |  | 62 | LDX |  | 63 | LDX |
-| 64 | LDX |  | 65 | LDX |  | 66 | SVC |  | 67 | MemBlock |
-| 68 | STX |  | 69 | STX |  | 6A | STX |  | 6B | STX |
-| 6C | STX |  | 6D | STX |  | 6E | LST |  | 6F | SST |
+| 60 | LDX= |  | 61 | LDX/ |  | 62 | LDX$ |  | 63 | LDX |
+| 64 | LDX* |  | 65 | LDX+/- |  | 66 | SVC |  | 67 | MemBlock |
+| 68 | STX+ A |  | 69 | STX+ B |  | 6A | STX+ X |  | 6B | STX+ Y |
+| 6C | STX+ Z |  | 6D | STX+ S |  | 6E | LST |  | 6F | SST |
 | | | | | | | | | | | |
 | 70 | Illegal |  | 71 | JMP |  | 72 | JMP |  | 73 | JMP |
 | 74 | JMP |  | 75 | JMP |  | 76 | EPE |  | 77 | MUL |
@@ -98,40 +98,40 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 88 | LDAB+ A |  | 89 | LDAB+ B |  | 8A | LDAB+ X |  | 8B | LDAB+ Y |
 | 8C | LDAB+ Z |  | 8D | LDAB+ S |  | 8E | LDAB+ C |  | 8F | LDAB+ P |
 | | | | | | | | | | | |
-| 90 | LDA |  | 91 | LDA |  | 92 | LDA |  | 93 | LDA |
-| 94 | LDA |  | 95 | LDA |  | 96 | SOP |  | 97 | Illegal |
-| 98 | LDA |  | 99 | LDA |  | 9A | LDA |  | 9B | LDA |
-| 9C | LDA |  | 9D | LDA |  | 9E | LDA |  | 9F | LDA |
+| 90 | LDA= |  | 91 | LDA/ |  | 92 | LDA$ |  | 93 | LDA |
+| 94 | LDA* |  | 95 | LDA+/- |  | 96 | SOP |  | 97 | Illegal |
+| 98 | LDA+ A |  | 99 | LDA+ B |  | 9A | LDA+ X |  | 9B | LDA+ Y |
+| 9C | LDA+ Z |  | 9D | LDA+ S |  | 9E | LDA+ C |  | 9F | LDA+ P |
 | | | | | | | | | | | |
-| A0 | STAB |  | A1 | STAB |  | A2 | STAB |  | A3 | STAB |
-| A4 | STAB |  | A5 | STAB |  | A6 | SEP |  | A7 | Illegal |
-| A8 | STAB |  | A9 | STAB |  | AA | STAB |  | AB | STAB |
-| AC | STAB |  | AD | STAB |  | AE | STAB |  | AF | STAB |
+| A0 | STAB= |  | A1 | STAB/ |  | A2 | STAB$ |  | A3 | STAB |
+| A4 | STAB* |  | A5 | STAB+/- |  | A6 | SEP |  | A7 | Illegal |
+| A8 | STAB+ A |  | A9 | STAB+ B |  | AA | STAB+ X |  | AB | STAB+ Y |
+| AC | STAB+ Z |  | AD | STAB+ S |  | AE | STAB+ C |  | AF | STAB+ P |
 | | | | | | | | | | | |
-| B0 | STA |  | B1 | STA |  | B2 | STA |  | B3 | STA |
-| B4 | STA |  | B5 | STA |  | B6 | ECK |  | B7 | Illegal |
-| B8 | STA |  | B9 | STA |  | BA | STA |  | BB | STA |
-| BC | STA |  | BD | STA |  | BE | STA |  | BF | STA |
+| B0 | STA= |  | B1 | STA/ |  | B2 | STA$ |  | B3 | STA |
+| B4 | STA* |  | B5 | STA+/- |  | B6 | ECK |  | B7 | Illegal |
+| B8 | STA+ A |  | B9 | STA+ B |  | BA | STA+ X |  | BB | STA+ Y |
+| BC | STA+ Z |  | BD | STA+ S |  | BE | STA+ C |  | BF | STA+ P |
 | | | | | | | | | | | |
-| C0 | LDBB |  | C1 | LDBB |  | C2 | LDBB |  | C3 | LDBB |
-| C4 | LDBB |  | C5 | LDBB |  | C6 | DCK |  | C7 | Illegal  |
-| C8 | LDBB |  | C9 | LDBB |  | CA | LDBB |  | CB | LDBB |
-| CC | LDBB |  | CD | LDBB |  | CE | LDBB |  | CF | LDBB |
+| C0 | LDBB= |  | C1 | LDBB/ |  | C2 | LDBB$ |  | C3 | LDBB |
+| C4 | LDBB* |  | C5 | LDBB+/- |  | C6 | DCK |  | C7 | Illegal  |
+| C8 | LDBB+ A |  | C9 | LDBB+ B |  | CA | LDBB+ X |  | CB | LDBB+ Y |
+| CC | LDBB+ Z |  | CD | LDBB+ S |  | CE | LDBB+ C |  | CF | LDBB+ P |
 | | | | | | | | | | | |
-| D0 | LDB |  | D1 | LDB |  | D2 | LDB |  | D3 | LDB |
-| D4 | LDB |  | D5 | LDB |  | D6 | STR |  | D7 | SAR |
-| D8 | LDB |  | D9 | LDB |  | DA | LDB |  | DB | LDB |
-| DC | LDB |  | DD | LDB |  | DE | LDB |  | DF | LDB |
+| D0 | LDB= |  | D1 | LDB/ |  | D2 | LDB$ |  | D3 | LDB |
+| D4 | LDB* |  | D5 | LDB+/- |  | D6 | STR |  | D7 | SAR |
+| D8 | LDB+ A |  | D9 | LDB+ B |  | DA | LDB+ X |  | DB | LDB+ Y |
+| DC | LDB+ Z |  | DD | LDB+ S |  | DE | LDB+ C |  | DF | LDB+ P |
 | | | | | | | | | | | |
-| E0 | STBB |  | E1 | STBB |  | E2 | STBB |  | E3 | STBB |
-| E4 | STBB |  | E5 | STBB |  | E6 | LAR |  | E7 | Illegal  |
-| E8 | STBB |  | E9 | STBB |  | EA | STBB |  | EB | STBB |
-| EC | STBB |  | ED | STBB |  | EE | STBB |  | EF | STBB |
+| E0 | STBB= |  | E1 | STBB/ |  | E2 | STBB$ |  | E3 | STBB |
+| E4 | STBB* |  | E5 | STBB+/- |  | E6 | LAR |  | E7 | Illegal  |
+| E8 | STBB+ A |  | E9 | STBB+ B |  | EA | STBB+ X |  | EB | STBB+ Y |
+| EC | STBB+ Z |  | ED | STBB+ S |  | EE | STBB+ C |  | EF | STBB+ P |
 | | | | | | | | | | | |
-| F0 | STB |  | F1 | STB |  | F2 | STB |  | F3 | STB |
-| F4 | STB |  | F5 | STB |  | F6 | LIO/SIO |  | F7 | MVL |
-| F8 | STB |  | F9 | STB |  | FA | STB |  | FB | STB |
-| FC | STB |  | FD | STB |  | FE | STB |  | FF | STB |
+| F0 | STB= |  | F1 | STB/ |  | F2 | STB$ |  | F3 | STB |
+| F4 | STB* |  | F5 | STB+/- |  | F6 | LIO/SIO |  | F7 | MVL |
+| F8 | STB+ A |  | F9 | STB+ B |  | FA | STB+ X |  | FB | STB+ Y |
+| FC | STB+ Z |  | FD | STB+ S |  | FE | STB+ C |  | FF | STB+ P |
 
 # OpCode Breakdown
 This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM. The list is broken up into individual pages for collections of 16 OpCodes. Click the links for the OpCode you're looking for to find more information and examples of use.
