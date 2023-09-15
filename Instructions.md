@@ -88,10 +88,10 @@ This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, t
 | 68 | STX+ A |  | 69 | STX+ B |  | 6A | STX+ X |  | 6B | STX+ Y |
 | 6C | STX+ Z |  | 6D | STX+ S |  | 6E | LST |  | 6F | SST |
 | | | | | | | | | | | |
-| 70 | Illegal |  | 71 | JMP |  | 72 | JMP |  | 73 | JMP |
-| 74 | JMP |  | 75 | JMP |  | 76 | EPE |  | 77 | MUL |
-| 78 | DIV |  | 79 | JSR |  | 7A | JSR |  | 7B | JSR |
-| 7C | JSR |  | 7D | JSR |  | 7E | STK |  | 7F | POP |
+| 70 | Illegal |  | 71 | JMP/ |  | 72 | JMP$ |  | 73 | JMP |
+| 74 | JMP* |  | 75 | JMP+/- |  | 76 | EPE |  | 77 | MUL |
+| 78 | DIV |  | 79 | JSR/ |  | 7A | JSR$ |  | 7B | JSR |
+| 7C | JSR* |  | 7D | JSR+/- |  | 7E | STK |  | 7F | POP |
 | | | | | | | | | | | |
 | 80 | LDAB= |  | 81 | LDAB/ |  | 82 | LDAB$ |  | 83 | LDAB |
 | 84 | LDAB* |  | 85 | LDAB+/- |  | 86 | DPE |  | 87 | Illegal |
