@@ -34,13 +34,13 @@ These instructions are mainly concerning DMA. There are ten DMA instructions. Th
 
 | Selector | Opcode  | Description |
 |----------|---------|-------------|
-| 0        | LDDMAA  | Load DMA Address from word register |
-| 1        | STDMAA  | Store DMA Address to word register  |
-| 2        | LDDMAC  | Load DMA Count from word register   |
-| 3        | STDMAC  | Store DMA Count to word register    |
-| 4        | SETDMAM | Set DMA mode. Mode is constant in register nibble |
-| 5        | SETDMAMR | Set DMA mode. Mode is read from register in register nibble. Will always use the low byte even if a high byte register is provided |
-| 6        | EDMA     | Enable DMA |
-| 7        | DDMA     | Disable DMA |
-| 8        | LDDMAMAP | Load low three bits of Internal Status Register from register. Will always use the low byte even if a high byte register is provided |
-| 9        | STDMAMAP | Store Internal Status Register to register. This instruction is buggy and will only store some of the bits depending on the register provided (the status register is masked on the inverse of the register number). Best results will be with AH. Will always use the low byte even if a high byte register is provided |
+| 0        | SAD  | Load DMA Address from word register |
+| 1        | RAD  | Store DMA Address to word register  |
+| 2        | SCT  | Load DMA Count from word register   |
+| 3        | RCT  | Store DMA Count to word register    |
+| 4        | SDV | Set DMA mode. Mode is constant in register nibble |
+| 5        | RDV | Set DMA mode. Mode is read from register in register nibble. Will always use the low byte even if a high byte register is provided |
+| 6        | EAB     | Enable DMA |
+| 7        | DAB     | Disable DMA |
+| 8        | SMN | Load low three bits of Internal Status Register from register. Will always use the low byte even if a high byte register is provided |
+| 9        | RMN | Store Internal Status Register to register. This instruction is buggy and will only store some of the bits depending on the register provided (the status register is masked on the inverse of the register number). Best results will be with AH. Will always use the low byte even if a high byte register is provided |
