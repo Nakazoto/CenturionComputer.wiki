@@ -76,6 +76,7 @@
 
 **[Reference](https://github.com/Nakazoto/CenturionComputer/wiki/Reference)**
 * [Hellorld!](https://github.com/Nakazoto/CenturionComputer/wiki/Hellorld!)
+* [Centurion 1984 Overview](https://github.com/Nakazoto/CenturionComputer/wiki/Centurion-1984-Overview)
 * [Original Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Original-Brochures)
 * [Software Package Brochures](https://github.com/Nakazoto/CenturionComputer/wiki/Software-Brochures)
 * [Promo Photos](https://github.com/Nakazoto/CenturionComputer/wiki/Promo-Photos)
