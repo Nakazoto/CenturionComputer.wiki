@@ -1,5 +1,13 @@
 # OpCodes 0x00 ~ 0x0F
 
+## Quick Jump Table
+|                     |                    |                        |                    |
+| ------------------- | ------------------ | ---------------------- | ------------------ |
+| [X'00' HLT = Halt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F/_edit#0x00-hlt) | X'01' NOP = No operation | X'02' SF = Set fault | X'03' RF = Reset fault |
+| X'04' EI = Enable interrupt | X'05' DI = Disable interrupt | X'06' SL = Set link/carry | X'07' RL = Reset link/carry |
+| X'08' CL = Complement/invert link/carry | X'09' RSR = Return from subroutine | X'0A' RI = Return from interrupt | X'0B' Illegal |
+| X'0C' SYN = | X'0D' PCX = Transfer PC to X | DLY = 4.55 ms delay | X'0F' RSV = Return from SVC |
+
 ## 0x00: HLT
 **Halts the CPU6**
 
