@@ -111,7 +111,7 @@ This was a lone source code file in the root directory of one of the removable p
 
 | File | Notes | Link |
 | --------- | ---------- | --------- |
-| ZOR100 | Currently unsure of what this source code is for | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Found%20Source/ZOL/zor100.txt) |
+| ZOR100 | Currently unsure of what this source code is for | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Found%20Source/DATA6/zor100.txt) |
 
 ## General Ledger
 This is the full source code, JCL and CPL, for the General Ledger Application.
