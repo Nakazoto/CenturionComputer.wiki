@@ -29,8 +29,8 @@ To initiate a test, use the DIP switch to select the test, then press the button
 | 05 | MUX Receive Test | Echoes back whatever is typed and shows parity errors on hexadecimal display |
 | 06 | MUX Receive Interrupt Test | Same as Test 05 but utilizes daisy chain interrupt, card must be placed next to CPU card |
 | 07 | Hawk Drive Test | |
-| 08 | Hawk Drive Test | |
-| 09 | Hawk Drive Test | |
+| 08 | Hawk Drive Seek Test | Seeks up through the tracks in powers of 2 before doing an RTZ and repeating |
+| 09 | Hawk Drive Read Test | Seeks up through the tracks in powers of 2, reading and checking for errors |
 | 0A | TOS - Test Operating System | [Click here for more details](https://github.com/Nakazoto/CenturionComputer/wiki/Test-Operating-System) |
 | 0B | Copy of Bootstrap ROM | Only includes support for Hawk and Finch drives |
 | 0C | DIAG Board Self Test | 1C if checksum fails, 2C if RAM fails, all LEDs on if passes |
