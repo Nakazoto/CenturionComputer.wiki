@@ -50,7 +50,7 @@
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
 * Warrex built a fake case that looked fancy and got a beautiful model (Jan Gibson) to pose with it at SMU ([this brochure specifically](https://raw.githubusercontent.com/Nakazoto/CenturionComputer/main/Reference/Original%20Brochure/WARREX.jpg))
   * This photo and brochure was used as a bargaining tool to build a line of credit with CDC for Hawk Drives
-* CDC gave Warrex a $200,000 line of credit
+* CDC gave Warrex a $200,000 line of credit (approx. $1.4 million in 2023 money)
 * Warrex started selling the first CPU4 systems
   * CPU: Modified EE200 CPU cards + DMA card
   * Memory: 4k core Fedder built 16k DRAM
