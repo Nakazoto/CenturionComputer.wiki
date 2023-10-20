@@ -5,7 +5,7 @@
 * Litton Industries decided to drop support for their systems and John saw an opportunity
 
 ## 1971:
-* Warrex Computers was created by Bud Smith and John Rex Warren using $4,400 (half Bud’s severance pay, half John’s money) in San Antonio, Texas
+* Warrex Computers was created by Bud Smith and John Rex Warren using $4,400 (half Bud’s severance pay, half John’s money - $33,438 in Oct 2023 money) in San Antonio, Texas
 * Warrex Computers was incorporated with John, Bud and Bud’s sister as the co-founders
   * John was a notoriously sketchy person however, often using company funds to buy himself fancy toys, or spending time with one of his many girlfriends
 ## 1972:
@@ -50,7 +50,7 @@
   * The CPU4 system was so named because it utilized four cards - three CPU cards and a DMA card
 * Warrex built a fake case that looked fancy and got a beautiful model (Jan Gibson) to pose with it at SMU ([this brochure specifically](https://raw.githubusercontent.com/Nakazoto/CenturionComputer/main/Reference/Original%20Brochure/WARREX.jpg))
   * This photo and brochure was used as a bargaining tool to build a line of credit with CDC for Hawk Drives
-* CDC gave Warrex a $200,000 line of credit (approx. $1.4 million in 2023 money)
+* CDC gave Warrex a $200,000 line of credit (approx. $1.4 million in Oct 2023 money)
 * Warrex started selling the first CPU4 systems
   * CPU: Modified EE200 CPU cards + DMA card
   * Memory: 4k core Fedder built 16k DRAM
@@ -271,10 +271,10 @@
   * War was waged with incessant legal battles over everything under the sun
   * EDS lawyers went to absolute town on Bud
   * As Bud tells it, this was intended to bleed Bud dry of time and money until ZTron went bust
-* During this time, Centurion found a group of Doctors out of Tulsa that put up 1M$ to help get some machines going
+* During this time, Centurion found a group of Doctors out of Tulsa that put up $1 million ($2.86 million in Oct 2023) to help get some machines going
   * This was also a tax thing, so the Doctors weren’t doing it out of the goodness of their heart
 ## 1986:
-* EDS found a way to withdraw the 1M$ for missed payments on the Centurion sale
+* EDS found a way to withdraw the $1 million for missed payments on the Centurion sale
 * This was the final nail in the coffin, and forced ZTron/Centurion into bankruptcy
   * ZTron had a whole line of computers and products planned, but in the end only sold around 100 CPU7 machines
 * The now bankrupt ZTron/Centurion was sold to Buddy Cruze of Cruze Computers 
