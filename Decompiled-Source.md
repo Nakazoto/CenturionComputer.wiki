@@ -78,6 +78,7 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | TX004 | OpSys transient file: get string date | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx004.asm) |
 | TX009 | OpSys transient file: load private library | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx009.asm) |
 | TX010 | OpSys transient file: get integer date | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx010.asm) |
+| TX011 | OpSys transient file: convert date in GRIN to INTEGER | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx011.asm) |
 | TX012 | OpSys transient file: gets the current date of a file into the A register | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx012.asm) |
 | TX013 | OpSys transient file: sets the date on a file from the A register | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx013.asm) |
 | TX014 | OpSys transient file: open file by name/disk | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/tx014.asm) |
@@ -89,6 +90,10 @@ This is a decompiled example of the executable "XSMCB." The "X" stands for "eXec
 | PD005 | OpSys predriver for MUX terminal | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/pd005.asm) |
 | PD006 | OpSys predriver for MUX terminal | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/pd006.asm) |
 
+### P Folder Assembler/Compiler Related
+| File | Notes | Link |
+| --------- | ---------- | --------- |
+| OSLIB6 | Implements a variety of CPL functions (LEN, MOD, MIN, MAX, etc.), as well as other useful functions | [Link](https://github.com/Nakazoto/CenturionComputer/blob/main/Software/Decompiled%20Assembly/oslib6.asm) |
 
 ### Executables
 | File | Notes | Link |
