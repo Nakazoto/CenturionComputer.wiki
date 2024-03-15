@@ -20,6 +20,7 @@ This is a list of currently all known cards, though we only have detailed inform
 | 01001 | [DSK/AUT](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) | Disk controller for [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive) |
 | 01002 | [DSK II](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards) | Disk controller for [CDC Hawk Drive](https://github.com/Nakazoto/CenturionComputer/wiki/CDC-Hawk-Drive) |
 | 01003 | [MEM](https://github.com/Nakazoto/CenturionComputer/wiki/MEM-Board) | 32K DRAM memory card |
+| 01004 | [MUX](https://github.com/Nakazoto/CenturionComputer/wiki/MUX-Board) | Four-port RS-232 only MUX card |
 | 01006 | [PRT](https://github.com/Nakazoto/CenturionComputer/wiki/PRT-Board)| Parallel printer controller card for [ODEC Line Printer](https://github.com/Nakazoto/CenturionComputer/wiki/Printer) |
 | 01022 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | TTL half of CPU5 processor card |
 | 01024 | [CPU5](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board) | AM2901 half of CPU5 processor card |
