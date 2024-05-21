@@ -3,8 +3,8 @@
 ## Quick Jump Table
 |                     |                    |                        |                    |
 | ------------------- | ------------------ | ---------------------- | ------------------ |
-| [X'00' HLT = Halt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F/_edit#0x00-hlt) | X'01' NOP = No operation | X'02' SF = Set fault | X'03' RF = Reset fault |
-| X'04' EI = Enable interrupt | X'05' DI = Disable interrupt | X'06' SL = Set link/carry | X'07' RL = Reset link/carry |
+| [X'00' HLT = Halt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F/_edit#0x00-hlt) | [X'01' NOP = No operation](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x01-nop) | [X'02' SF = Set fault](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x02-sf) | [X'03' RF = Reset fault](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x03-rf) |
+| [X'04' EI = Enable interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x04-ei) | [X'05' DI = Disable interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x05-di) | X'06' SL = Set link/carry | X'07' RL = Reset link/carry |
 | X'08' CL = Complement/invert link/carry | X'09' RSR = Return from subroutine | X'0A' RI = Return from interrupt | X'0B' Illegal |
 | X'0C' SYN = | X'0D' PCX = Transfer PC to X | DLY = 4.55 ms delay | X'0F' RSV = Return from SVC |
 
