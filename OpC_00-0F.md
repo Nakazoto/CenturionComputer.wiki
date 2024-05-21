@@ -8,6 +8,8 @@
 | [X'08' CL = Complement/invert link/carry](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x08-cl) | [X'09' RSR = Return from subroutine](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x09-rsr) | [X'0A' RI = Return from interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0a-ri) | [X'0B' Illegal](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0b-illegal-operation) |
 | [X'0C' SYN = Flash the abort light](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0c-syn) | [X'0D' PCX = Transfer PC to X](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0d-pcx) | [DLY = 4.55 ms delay](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0e-dly) | [X'0F' RSV = Return from SVC](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0f-rsv) |
 
+[Click here to return to Instructions page.](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+
 ## 0x00: HLT
 **Halts the CPU (CPU5/CPU6)**
 
