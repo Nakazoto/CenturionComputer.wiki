@@ -49,92 +49,24 @@ Either '+' or '-' suffix works. There are 12 sub-modes of this mode, controlled 
 There are of course exceptions to the addressing modes shown above, notably the BIGNUM and MemBlock instructions. Refer to each individual Operation in the full list below for more information.
 
 # OpCode List
-This is a list of all the OpCodes and the mnemonic they use in P.ASM. However, their actual usage is far more complex. Scroll further down more detailed explanations on each code.
+Each instruction (in each addressing mode if applicable) has an example snippet. The special instructions may not do anything sensible, so run at your own risk. The snippets do not necessarily show a meaningful normal way to use the instruction, though most attempt to. Some (especially the extended addressing modes in BIGNUM and MEMBLOCK) make almost no sense at all, like literal->literal, but the ISA allows it, and it is classic Centurion style with self-modifying code.
 
-| Hex | Code |  | Hex | Code | _ | Hex | Code | _ | Hex | Code |
-| --- | ---- | - | --- | ---- | - | --- | ---- | - | --- | ---- |
-| 00 | HLT |  | 01 | NOP |  | 02 | SF |  | 03 | RF|
-| 04 | EI |  | 05 | DI |  | 06 | SL |  | 07 | RL |
-| 08 | CL |  | 09 | RSR |  | 0A | RI |  | 0B | Illegal |
-| 0C | SYN |  | 0D | PCX |  | 0E | DLY |  | 0F | RSV |
-| | | | | | | | | | | |
-| 10 | BL |  | 11 | BNL |  | 12 | BF |  | 13 | BNF|
-| 14 | BZ |  | 15 | BNZ |  | 16 | BM |  | 17 | BP |
-| 18 | BGZ |  | 19 | BLE |  | 1A | BS1 |  | 1B | BS2 |
-| 1C | BS3 |  | 1D | BS4 |  | 1E | BI |  | 1F | BCK |
-| | | | | | | | | | | |
-| 20 | INRB |  | 21 | DCRB |  | 22 | CLRB |  | 23 | IVRB |
-| 24 | SRRB |  | 25 | SLRB |  | 26 | RRRB |  | 27 | RLRB |
-| 28 | INAB |  | 29 | DCAB |  | 2A | CLAB |  | 2B | IVAB |
-| 2C | SRAB |  | 2D | SLAB |  | 2E | PageTable |  | 2F | DMA |
-| | | | | | | | | | | |
-| 30 | INR/INC |  | 31 | DCR/DEC |  | 32 | CLR/CAD |  | 33 | IVR/IAD |
-| 34 | SRR/SHR |  | 35 | SLR/SHL |  | 36 | RRR/RTR |  | 37 | RLR/RTL |
-| 38 | INA |  | 39 | DCA |  | 3A | CLA  |  | 3B | IVA |
-| 3C | SRA |  | 3D | SLA |  | 3E | INX |  | 3F | DCX |
-| | | | | | | | | | | |
-| 40 | ADDB |  | 41 | SUBB |  | 42 | ANDB |  | 43 | ORIB |
-| 44 | OREB |  | 45 | XFRB |  | 46 | BIGNUM |  | 47 | MemBlock |
-| 48 | AABB |  | 49 | SABB |  | 4A | NABB |  | 4B | XAXB |
-| 4C | XAYB |  | 4D | XABB |  | 4E | XAZB |  | 4F | XASB |
-| | | | | | | | | | | |
-| 50 | ADD |  | 51 | SUB |  | 52 | AND |  | 53 | ORI |
-| 54 | ORE |  | 55 | XFR |  | 56 | EAO |  | 57 | DAO |
-| 58 | AAB |  | 59 | SAB |  | 5A | NAB |  | 5B | XAX |
-| 5C | XAY |  | 5D | XAB |  | 5E | XAZ |  | 5F | XAS |
-| | | | | | | | | | | |
-| 60 | LDX= |  | 61 | LDX/ |  | 62 | LDX$ |  | 63 | LDX |
-| 64 | LDX* |  | 65 | LDX+/- |  | 66 | SVC |  | 67 | MemBlock |
-| 68 | STX+ A |  | 69 | STX+ B |  | 6A | STX+ X |  | 6B | STX+ Y |
-| 6C | STX+ Z |  | 6D | STX+ S |  | 6E | LST |  | 6F | SST |
-| | | | | | | | | | | |
-| 70 | Illegal |  | 71 | JMP/ |  | 72 | JMP$ |  | 73 | JMP |
-| 74 | JMP* |  | 75 | JMP+/- |  | 76 | EPE |  | 77 | MUL |
-| 78 | DIV |  | 79 | JSR/ |  | 7A | JSR$ |  | 7B | JSR |
-| 7C | JSR* |  | 7D | JSR+/- |  | 7E | STK |  | 7F | POP |
-| | | | | | | | | | | |
-| 80 | LDAB= |  | 81 | LDAB/ |  | 82 | LDAB$ |  | 83 | LDAB |
-| 84 | LDAB* |  | 85 | LDAB+/- |  | 86 | DPE |  | 87 | Illegal |
-| 88 | LDAB+ A |  | 89 | LDAB+ B |  | 8A | LDAB+ X |  | 8B | LDAB+ Y |
-| 8C | LDAB+ Z |  | 8D | LDAB+ S |  | 8E | LDAB+ C |  | 8F | LDAB+ P |
-| | | | | | | | | | | |
-| 90 | LDA= |  | 91 | LDA/ |  | 92 | LDA$ |  | 93 | LDA |
-| 94 | LDA* |  | 95 | LDA+/- |  | 96 | SOP |  | 97 | Illegal |
-| 98 | LDA+ A |  | 99 | LDA+ B |  | 9A | LDA+ X |  | 9B | LDA+ Y |
-| 9C | LDA+ Z |  | 9D | LDA+ S |  | 9E | LDA+ C |  | 9F | LDA+ P |
-| | | | | | | | | | | |
-| A0 | STAB= |  | A1 | STAB/ |  | A2 | STAB$ |  | A3 | STAB |
-| A4 | STAB* |  | A5 | STAB+/- |  | A6 | SEP |  | A7 | Illegal |
-| A8 | STAB+ A |  | A9 | STAB+ B |  | AA | STAB+ X |  | AB | STAB+ Y |
-| AC | STAB+ Z |  | AD | STAB+ S |  | AE | STAB+ C |  | AF | STAB+ P |
-| | | | | | | | | | | |
-| B0 | STA= |  | B1 | STA/ |  | B2 | STA$ |  | B3 | STA |
-| B4 | STA* |  | B5 | STA+/- |  | B6 | ECK |  | B7 | Illegal |
-| B8 | STA+ A |  | B9 | STA+ B |  | BA | STA+ X |  | BB | STA+ Y |
-| BC | STA+ Z |  | BD | STA+ S |  | BE | STA+ C |  | BF | STA+ P |
-| | | | | | | | | | | |
-| C0 | LDBB= |  | C1 | LDBB/ |  | C2 | LDBB$ |  | C3 | LDBB |
-| C4 | LDBB* |  | C5 | LDBB+/- |  | C6 | DCK |  | C7 | Illegal  |
-| C8 | LDBB+ A |  | C9 | LDBB+ B |  | CA | LDBB+ X |  | CB | LDBB+ Y |
-| CC | LDBB+ Z |  | CD | LDBB+ S |  | CE | LDBB+ C |  | CF | LDBB+ P |
-| | | | | | | | | | | |
-| D0 | LDB= |  | D1 | LDB/ |  | D2 | LDB$ |  | D3 | LDB |
-| D4 | LDB* |  | D5 | LDB+/- |  | D6 | STR |  | D7 | SAR |
-| D8 | LDB+ A |  | D9 | LDB+ B |  | DA | LDB+ X |  | DB | LDB+ Y |
-| DC | LDB+ Z |  | DD | LDB+ S |  | DE | LDB+ C |  | DF | LDB+ P |
-| | | | | | | | | | | |
-| E0 | STBB= |  | E1 | STBB/ |  | E2 | STBB$ |  | E3 | STBB |
-| E4 | STBB* |  | E5 | STBB+/- |  | E6 | LAR |  | E7 | Illegal  |
-| E8 | STBB+ A |  | E9 | STBB+ B |  | EA | STBB+ X |  | EB | STBB+ Y |
-| EC | STBB+ Z |  | ED | STBB+ S |  | EE | STBB+ C |  | EF | STBB+ P |
-| | | | | | | | | | | |
-| F0 | STB= |  | F1 | STB/ |  | F2 | STB$ |  | F3 | STB |
-| F4 | STB* |  | F5 | STB+/- |  | F6 | LIO/SIO |  | F7 | MVL |
-| F8 | STB+ A |  | F9 | STB+ B |  | FA | STB+ X |  | FB | STB+ Y |
-| FC | STB+ Z |  | FD | STB+ S |  | FE | STB+ C |  | FF | STB+ P |
+Notation in comments uses * instead of () to dereference to avoid confusion with parentheses used for grouping. This notation is also somewhat used in the assembly for indirect addressing. So "*WORD3" means the value found at the address labeled "WORD3". "*B" means the value found at the address held in the B register. "*(B+3)" means the value found at three plus the address held in the B register. "**B" means the value found at the address found at the address held in the B register. And so on - there are a lot of modes.
 
-# OpCode Breakdown
-This is a breakdown of each OpCode, how it can be used and the appropriate syntax to use to ensure the assembly is compatible with P.ASM. The list is broken up into individual pages for collections of 16 OpCodes. Click the links for the OpCode you're looking for to find more information and examples of use.
+Note that the term "string" in any comments does not mean ASCII strings that are human readable unless noted. It generally means any array of bytes.
+
+The CPU6-only instructions are noted when you see "CPU5 illegal start" and "CPU5 illegal end". Removing the instructions between those pairs will allow assembly with P.ASM5 (or S.ASM on a CPU5). In some cases the "CPU5 illegal start" includes a "JMP/ TESTILL", in which case the lines between the start/end should be replaced with that instruction instead for proper operation. All of the support code before and after the instruction snippets is CPU5-compatible. Thus, it is not necessarily the best way to do the same functionality on a CPU6 and should not be used as such.
+
+You will generally need to read the test code and then review the output after running the test to see what is happening as the output is generally terse - usually just the flags, registers, and/or memory after the operation. Note that the display of the P register is missing for most tests because it takes extra work to capture it. Wherever its value is important, it is being printed properly. On CPU5 it is not possible to capture it without changing flags, so it is not done there at all. See PRINTREGS for details.
+
+Instruction count notes:
+
+1. Encodings that differ only in arguments beyond the opcode itself are not counted as separate instructions. Most Centurion instructions are almost perfectly orthogonal, so any register can be used with them, so it does not make sense to count each one as a separate instruction.
+2. Each addressing mode is counted as a separate instruction. This is in line with ARM.
+3. A CPU6 extension that does not add an addressing mode does not count as a separate instruction. E.g., INRB added the ability to increment by 1-16 instead of just by 1. That is a single functionality still.
+4. Conversely, adding addressing modes does count as separate instructions. E.g., XFR added three addressing modes to the previous functionality of register-to-register transfers, so it counts as four instructions.
+5. Encodings that the assembler will never generate are still counted as separate instructions. E.g., the indirect addressing mode with no offset will always be encoded using the implicit register opcode, which is shorter, instead of the indexed direct encoding.
+6. Instruction encodings that assemble but do not actually work are noted in comments but are not counted.
 
 ## 0x00 ~ 0x0F
 [HLT, NOP, SF, RF, EI, DI, SL, RL, CL, RSR, RI, SYN, PCX, DLY, RSV](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F)
