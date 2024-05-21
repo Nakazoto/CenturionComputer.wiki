@@ -7,7 +7,10 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | | Expanded Memory | |
 | 1 0000 | Expanded Memory | |
 | | | |
-| FFFF | FFFF - FFF0 > CPU4 DMA Related MMIO | |
+| FFFF | | |
+| | FFFF > CPU4 disarm interrupt | |
+
+
 | | FDFF - FC00 > [Bootstrap ROM](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | CPU6 |
 | | F809 - F808 > [CMD Registers](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | |
 | | F801 - F800 > [FFC Registers](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | |
