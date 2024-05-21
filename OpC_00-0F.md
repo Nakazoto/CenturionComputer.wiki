@@ -133,42 +133,44 @@ SELDONE   STA-      S-        ; Push A to the stack.
 This is a large selection of code from the CPU5 version of Cnake. It waits for the current MUX to have input pending up to the the given timeout (in AL) in 1/60ths of a second (US, max 0x7F = ~2.1 sec) or 1/50ths of a second (non-US, max 0x7F = ~2.5 sec). Returns the character pressed (without high bit set) in AL unless the timeout was hit, in which case 0 is returned in AL. All pending key presses from all CRTs are cleared regardless of the return.
 
 ## 0x06: SL
-**Set Link/carry**
+**Set the Link/Carry flag (CPU5/CPU6)**
 
-MORE EXPLANATION.
+Other flags are unaffected. Otherwise, pretty much does what it says on the tin.
 
 Example:
 ```
-Text
+     SL                  ; Set the link flag.
 ```
-EXPLANATION OF EXAMPLE CODE
+It literally just sets the link flag, there is not much else that can be explained here...
 
 ## 0x07: RL
-**Reset Link/carry**
+**Reset the Link/Carry flag to zero (CPU5/CPU6)**
 
-MORE EXPLANATION.
+Other flags are unaffected. Otherwise, pretty much does what it says on the tin.
 
 Example:
 ```
-Text
+     RL                  ; Reset the link flag.
 ```
-EXPLANATION OF EXAMPLE CODE
+It literally just resets the link flag, there is not much else that can be explained here...
 
 ## 0x08: CL
-**Complement/invert link/carry**
+**Complement/invert link/carry (CPU5/CPU6)**
 
-MORE EXPLANATION.
+Sets or resets the link/carry flag to the opposite of its current value. If the link is set, it will reset, if it is reset, it will set.
 
 Example:
 ```
-Text
+     CL                  ; Complement the link flag.
 ```
-EXPLANATION OF EXAMPLE CODE
+It literally just inverts the link flag, there is not much else that can be explained here...
 
 ## 0x09: RSR
-**Return from SubRoutine**
+**Return from SubRoutine (CPU5/CPU6)**
 
 When a Jump SubRoutine instruction is run, the X register is pushed to the stack to save its current value, the PC is copied to X, and the effective address (EA) is then copied to the PC. When the program hits the Return from SubRoutine instruction, X is copied into the PC and then X is popped from the stack to restore it's original value.
+* Sets PC to X.
+* Pops X from the stack.
 
 There is a lot more going on behind the scenes, but from a programmer's perspective, this can be thought of as mostly standard subroutine control behavior.
 
@@ -187,41 +189,57 @@ DELY  DLY                   ; 4.55ms delay
 This is a short loop that initially sets the Y register to 0 and then loops forever. Each iteration the Y register increments, meaning the `DELY` subroutine loops and delays for longer and longer each time. The `RSR` instruction at the end tells the subroutine to return to the instruction after `JSR` that sent it to the subroutine initially and to continue along.
 
 ## 0x0A: RI
-**Return from interrupt**
+**Return from Interrupt (CPU5/CPU6)**
 
-MORE EXPLANATION.
+Returns from an interrupt. Performs the following actions to unwind an interrupt and return execution to the instruction that would have executed next if not for the interrupt:
+* Sets P to PC (in the interrupt level).
+* Captures C to get previous interrupt level).
+* Sets C to context (in the interrupt level).
+* Switches to the previous interrupt level.
+* Restores the previous interrupt level context from C.
+* Restores the previous interrupt level PC from P.
 
 Example:
 ```
-Text
+TIMERLVL  EQU       10        ; Interrupt level of the timer interrupt.
+RSTTIMER  CLRB      ZL        ; 0 -> ZL.
+          RI                  ; Return from interrupt.
+TIMERINT  INR       Y         ; Increment Y.
+          BNZ       RSTTIMER  ; Branch if no overflow.
+          INR       X         ; Increment X.
+          JMP       RSTTIMER  ; Jump to the return.
 ```
-EXPLANATION OF EXAMPLE CODE
+This is a default timer interrupt handler to increment X and Y as fast as possible.
 
 ## 0x0B: Illegal Operation
 Illegal instructions will trigger an abort trap. The instruction 0B has a different initial instruction decoding from the rest of the illegal instructions. On the EE200 this is an RIM instruction. It's possible that this instruction was never used by Centurion and was replaced by a user mode instruction on the CPU5. Possibly it was removed from the CPU6 as it was replaced by another instruction.
 
 ## 0x0C: SYN
-**TEXT**
+**Flash the abort light (CPU6)**
 
-MORE EXPLANATION.
+There are a collection of lights on the front panel of CPU6 equipped machines. The MAP column is labelled 1, 2, 3, ABT from bottom to top. The SYN instruction illuminates the ABT light for 200 nanoseconds, or one clock cycle.
 
 Example:
 ```
-Text
+     SYN                 ; Flash abort.
 ```
-EXPLANATION OF EXAMPLE CODE
+We haven't particularly come across any source code that utilizes this feature, and so are unclear as to which situation it would be most useful in, or why it was added for CPU6 specifically.
  
 ## 0x0D: PCX
-**Transfer PC to X**
+**Transfer PC to X (CPU5/CPU6)**
+
+The PC, or Program Counter, will be copied over to the X register. The PC and X registers are intrinsically linked as the X register is where the return vector is stored when doing Jumps to Subroutines. Interestingly, when performing an RSR, the first action is takes is to copy the value of X back into the PC, essentially the opposite of this instruction.
 
 Example:
 ```
-Text
+     PCX                 ; PC -> X.
 ```
-EXPLANATION OF EXAMPLE CODE
+We have yet to come across an example section of code utilizing this instruction, so, uh, you know, you'll have to use your programming prowess to figure out the best use case scenario for it.
 
 ## 0x0E: DLY
-**4.55 ms delay**
+**4.55 ms delay (CPU5/CPU6)**
+
+This instruction literally just delays for 4.55 milliseconds. As I understand it, this actually causes the CPU itself to cease all operations for 4.55ms, which can cause problems if the programmer does not take into account certain things, like the rotational speed of the disk. However, we believe this operation was particularly useful for bit-banging teletypes that have a particularly slow baud rate that may have been initially difficult to generate on the MUX card.
 
 Example:
 ```
@@ -233,10 +251,18 @@ DELY  DLY                   ; 4.55ms delay
 This is short delay subroutine that counts down the Y value and loops back to the label `DELY` until the Y value reaches 0, at which point it returns from the subroutine. Each time it loops back to the label, it executes the `DLY` instruction, which cause the CPU to delay for 4.55ms. If the Y value is 0x0F, the subroutine will loop 16 times, resulting in a delay of 72.8ms.
 
 ## 0x0F: RSV
-**Return from SVC**
+**Return from SVC (CPU6)**
+
+Return from service call. Performs the following actions to unwind a service call and return execution to the next instruction after the SVC:
+* Set P to PC.
+* Increments the stack pointer to skip the SVC argument pushed there.
+* Sets PC to X.
+* Pops X from the stack.
+* Pops the context from the stack.
+See SVC.
 
 Example:
 ```
-Text
+To be added.
 ```
-EXPLANATION OF EXAMPLE CODE
+Unfortunately, I have not found a good example of an RSV operation within actual code. SVC and RSV are very tightly linked to running within the OpSys, and therefore we need more disassembly and combing through OpSys level programs to find good examples.
