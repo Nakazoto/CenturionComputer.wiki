@@ -8,9 +8,15 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | 1 0000 | Expanded Memory | |
 | | | |
 | FFFF | | |
-| | FFFF > CPU4 disarm interrupt | |
-
-
+| | FFFF > Disarm interrupt | CPU4 DMA |
+| | FFFE > Enable interrupt | CPU4 DMA |
+| | FFFD > Disable interrupt | CPU4 DMA |
+| | FFFC > Stimulate interrupt | CPU4 DMA |
+| | FFF7 > Device enable | CPU4 DMA |
+| | FFF5 - FFF6 > Interrupt level register | CPU4 DMA |
+| | FFF4 > Device select register | CPU4 DMA |
+| | FFF2 - FFF3 > Count register | CPU4 DMA |
+| | FFF0 - FFF1 > Memory address register | CPU4 DMA |
 | | FDFF - FC00 > [Bootstrap ROM](https://github.com/Nakazoto/CenturionComputer/wiki/Backplane) | CPU6 |
 | | F809 - F808 > [CMD Registers](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board) | |
 | | F801 - F800 > [FFC Registers](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board) | |
