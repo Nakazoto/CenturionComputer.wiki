@@ -4,9 +4,9 @@
 |                     |                    |                        |                    |
 | ------------------- | ------------------ | ---------------------- | ------------------ |
 | [X'00' HLT = Halt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x00-hlt) | [X'01' NOP = No operation](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x01-nop) | [X'02' SF = Set fault](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x02-sf) | [X'03' RF = Reset fault](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x03-rf) |
-| [X'04' EI = Enable interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x04-ei) | [X'05' DI = Disable interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x05-di) | X'06' SL = Set link/carry | X'07' RL = Reset link/carry |
-| X'08' CL = Complement/invert link/carry | X'09' RSR = Return from subroutine | X'0A' RI = Return from interrupt | X'0B' Illegal |
-| X'0C' SYN = | X'0D' PCX = Transfer PC to X | DLY = 4.55 ms delay | X'0F' RSV = Return from SVC |
+| [X'04' EI = Enable interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x04-ei) | [X'05' DI = Disable interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x05-di) | [X'06' SL = Set link/carry](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x06-sl) | [X'07' RL = Reset link/carry](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x07-rl) |
+| [X'08' CL = Complement/invert link/carry](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x08-cl) | [X'09' RSR = Return from subroutine](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x09-rsr) | [X'0A' RI = Return from interrupt](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0a-ri) | [X'0B' Illegal](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0b-illegal-operation) |
+| [X'0C' SYN = ](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0c-syn) | [X'0D' PCX = Transfer PC to X](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0d-pcx) | [DLY = 4.55 ms delay](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0e-dly) | [X'0F' RSV = Return from SVC](https://github.com/Nakazoto/CenturionComputer/wiki/OpC_00-0F#0x0f-rsv) |
 
 ## 0x00: HLT
 **Halts the CPU (CPU5/CPU6)**
