@@ -9,7 +9,7 @@
 | X'0C' SYN = | X'0D' PCX = Transfer PC to X | DLY = 4.55 ms delay | X'0F' RSV = Return from SVC |
 
 ## 0x00: HLT
-**Halts the CPU6**
+**Halts the CPU (CPU5/CPU6)**
 
 The HLT instruction will check the current interrupt level. If the interrupt level is 15, then the CPU6 enters the Halt state which can be exited with a backplane interrupt or DMA interrupt, or by toggling the R or I dip switches. If the interrupt level is not 15, then HLT will trigger an [abort trap](https://github.com/sjsoftware/centurion-cpu6/wiki/Abort-Trap) with value 1.
 
@@ -26,7 +26,7 @@ TOP   INR      X            ; Increment X reg. by one
 This is a simple loop that initially sets Z to a value of `0x00FF` and clears the X register to 0. It then copies X to Y and subtracts Y from. It then tests if the result is 0, and if it is not zero (ie. Z is not equal to Y), it jumps back to `TOP`, increments X and tests again. If the result is zero, it skips to `HLT` which will Halt the CPU. This illuminate the HALT LED on the front panel and the system must be restarted from there.
 
 ## 0x01: NOP
-**No operation**
+**No operation (CPU5/CPU6)**
 
 NOP does not have any microcode, the initial instruction decoding provides the microcode address for the start of the instruction loop.
 
@@ -34,48 +34,103 @@ Example:
 `NOP`
 
 ## 0x02: SF
-**Set the fault flag**
+**Set the fault flag (CPU5/CPU6)**
 
-Other flags are unaffected. MORE EXPLANATION.
+Other flags are unaffected. Otherwise, pretty much does what it says on the tin.
 
 Example:
 ```
-Text
+     SF                  ; Set the fault flag.
 ```
-EXPLANATION OF EXAMPLE CODE
+It literally just sets the fault flag, there is not much else that can be explained here...
 
 ## 0x03: RF
 **Reset the Fault flag to zero**
 
-Other flags are unaffected. MORE EXPLANATION.
+Other flags are unaffected. Otherwise, pretty much does what it says on the tin.
 
 Example:
 ```
-Text
+     RF                  ; Reset the fault flag.
 ```
-EXPLANATION OF EXAMPLE CODE
+It literally just resets the fault flag, there is not much else that can be explained here...
 
 ## 0x04: EI
-**Enable Interrupt**
+**Enable Interrupt (CPU5/CPU6)**
 
-MORE EXPLANATION.
+Enables the interrupt system. This is vital for handling things like MUX or DSK interrupts.
 
 Example:
 ```
-Text
+INITINT   STX-      S-        ; Push X to the stack.
+          LDB=      DEFINT    ; B = address of default interrupt handler.
+          LDX=      X'001C'   ; X = interrupt level 1 C register.
+          LDA=      X'010C'   ; A = one set of registers past the end.
+          XAY                 ; A -> Y.
+          CLA                 ; A = 0 (page map 0).
+II1       STA+      X+        ; Store A to C register, move X to P register.
+          STB+      X+        ; Store B to P register, move X to next level A.
+          INR       X,12      ; Move X to C register.
+          XFR       X,Z       ; X -> Z.
+          SUB       Y,Z       ; Z = Y - Z.
+          BNZ       II1       ; Loop if not equal.
+          LDA=      MUXINT    ; A = address of MUX interrupt handler.
+          STA/      (MUXLVL*16)+14 ; A -> MUX level P register.
+          LDA=      MUXLVL    ; A = MUX interrupt level.
+          STAB/     X'F20A'   ; Set interrupt level in MUX0.
+          STAB/     X'F21A'   ; Set interrupt level in MUX1.
+          STAB/     X'F20E'   ; Enable MUX0 interrupts (value of AL irrelevant).
+          STAB/     X'F21E'   ; Enable MUX1 interrupts (value of AL irrelevant).
+          LDA=      TIMERINT  ; A = address of timer interrupt handler.
+          STA/      (TIMERLVL*16)+14 ; A -> timer level P register.
+          LDA=      ABORTINT  ; A = address of abort interrupt handler.
+          STA/      (ABORTLVL*16)+14 ; A -> abort level P register.
+          LDX+      S+        ; Pop X from the stack.
+          ECK                 ; Enable clock.
+          EI                  ; Enable interrupts.
+          RSR                 ; Return.
 ```
-EXPLANATION OF EXAMPLE CODE
+This is a large selection of code from the CPU5 version of Cnake which enables interrupts. The code is well documented, but makes use of many other operations as well.
 
 ## 0x05: DI
-**Disable Interrupt**
+**Disable Interrupt (CPU5/CPU6)**
 
-MORE EXPLANATION.
+Disables the interrupt system. This will prevent things like the MUX or DSK from interrupting the CPU for whatever reason.
 
 Example:
 ```
-Text
+SELECT    STB-      S-        ; Push B to the stack.
+          DI                  ; Disable interrupts.
+          DCK                 ; Disable clock.
+          STA/ (TIMERLVL*16)+8 ; A -> timer level Z (the time until interrupt).
+          LDA=      SELTIMINT ; A = timer interrupt handler.
+          STA/ (TIMERLVL*16)+14 ; A -> timer level P register.
+          STA/ (TIMERLVL*16)+0 ; A -> timer level A (some non-0 value).
+          ECK                 ; Enable clock.
+          EI                  ; Enable interrupts.
+          LDA=      MUXBUFF   ; A = MUX buffer.
+          LDB       CURRCRT   ; B = Current CRT#.
+          AAB                 ; B = A + B. B = address of curr CRT MUX buffer.
+SELLOOP   LDAB+     B         ; AL = curr CRT character.
+          BNZ       SELCHAR   ; If not 0, there is a character pending.
+          LDA/      (TIMERLVL*16)+0 ; Timer level A -> A.
+          XFR       A,A       ; A -> A.
+          BNZ       SELLOOP   ; Loop if timer not expired.
+          JMP       SELDONE   ; If expired, A = 0 and we are done.
+SELCHAR   XFRB      AL,AU     ; AL -> AU.
+          CLAB                ; AL = 0.
+          STAB/     (TIMERLVL*16)+9 ; Zero the timer level ZL - back to normal.
+          XFRB      AU,AL     ; AU -> AL.
+SELDONE   STA-      S-        ; Push A to the stack.
+          LDA=      MAXCRTS   ; A = length of buffer.
+          LDB=      MUXBUFF   ; B = buffer.
+          JSR/      MVSSF     ; Fill buffer
+          DB        0         ; with zeros.
+          LDA+      S+        ; Pop A from the stack.
+          LDB+      S+        ; Pop B from the stack.
+          RSR                 ; Return.
 ```
-EXPLANATION OF EXAMPLE CODE
+This is a large selection of code from the CPU5 version of Cnake. It waits for the current MUX to have input pending up to the the given timeout (in AL) in 1/60ths of a second (US, max 0x7F = ~2.1 sec) or 1/50ths of a second (non-US, max 0x7F = ~2.5 sec). Returns the character pressed (without high bit set) in AL unless the timeout was hit, in which case 0 is returned in AL. All pending key presses from all CRTs are cleared regardless of the return.
 
 ## 0x06: SL
 **Set Link/carry**
