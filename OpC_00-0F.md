@@ -31,7 +31,10 @@ This is a simple loop that initially sets Z to a value of `0x00FF` and clears th
 NOP does not have any microcode, the initial instruction decoding provides the microcode address for the start of the instruction loop.
 
 Example:
-`NOP`
+```
+     NOP
+```
+It's just a no operation, about the most common assembly instruction out there.
 
 ## 0x02: SF
 **Set the fault flag (CPU5/CPU6)**
