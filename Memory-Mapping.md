@@ -18,6 +18,7 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | F000 | F0CF - F0A0 > [Sykes Tape MMIO](https://github.com/Nakazoto/CenturionComputer/wiki/Sykes-Tape-Drive) | Maybe? |
 | | | |
 | EFFF | Last byte of program memory | 60k addressable, bank switching for up to 240k |
+| | EC00 > Loader ROM address? (CPU4 related?) | | 
 | | CFFF - C000 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) unpopulated sockets | |
 | | BFFF - B800 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) 1k of SRAM | |
 | | B7FF - A000 > [DIAG](https://github.com/Nakazoto/CenturionComputer/wiki/Diagnostic-Board) unpopulated sockets | |
