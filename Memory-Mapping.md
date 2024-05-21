@@ -7,8 +7,7 @@ The Centurion system uses a 16-bit address to access memory. Some of this addres
 | | Expanded Memory | |
 | 1 0000 | Expanded Memory | |
 | | | |
-| FFFF | | |
-| | FFFF > Disarm interrupt | CPU4 DMA |
+| FFFF | FFFF > Disarm interrupt | CPU4 DMA |
 | | FFFE > Enable interrupt | CPU4 DMA |
 | | FFFD > Disable interrupt | CPU4 DMA |
 | | FFFC > Stimulate interrupt | CPU4 DMA |
