@@ -5,11 +5,8 @@
 
 **[Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Hardware)**
 * [CPU6 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Board)
-    * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
-    * [Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Registers)
     * [Reconstructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Reconstructions)
 * [CPU5 Board](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Board)
-    * [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/CPU5-Instructions)
 * [DSK/AUT and DSKII Boards](https://github.com/Nakazoto/CenturionComputer/wiki/DSK-AUT-and-DSK-II-Boards)
 * [CMD Board](https://github.com/Nakazoto/CenturionComputer/wiki/CMD-Board)
 * [FFC Board](https://github.com/Nakazoto/CenturionComputer/wiki/FFC-Board)
@@ -26,6 +23,10 @@
 **[CPU6 Micro-architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)**
 * [Internal Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Internal-Registers)
 * [Microcode](https://github.com/Nakazoto/CenturionComputer/wiki/Microcode)
+
+**[Instruction Set Architecture](https://github.com/Nakazoto/CenturionComputer/wiki/CPU6-Micro-architecture)**
+* [Instructions](https://github.com/Nakazoto/CenturionComputer/wiki/Instructions)
+* [Registers](https://github.com/Nakazoto/CenturionComputer/wiki/Registers)
 
 **[Other Centurion Hardware](https://github.com/Nakazoto/CenturionComputer/wiki/Other-Centurion-Hardware)**
 * [Micro Plus and PC](https://github.com/Nakazoto/CenturionComputer/wiki/MicroPlus-and-PC)
