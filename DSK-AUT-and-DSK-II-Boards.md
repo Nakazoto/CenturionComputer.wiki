@@ -108,12 +108,12 @@ The Hawk drive can be controlled via direct Memory Mapped Input Output (MMIO) ad
 * **F140 -> Unit select register (will read with "F" in high byte)**
   * 0000 0000 = Drive 1, Platter 0
   * 0000 0001 = Drive 1, Platter 1
-  * 0000 0011 = Drive 2, Platter 0
-  * 0000 0100 = Drive 2, Platter 1
-  * 0000 0101 = Drive 3, Platter 0
-  * 0000 0110 = Drive 3, Platter 1
-  * 0000 0111 = Drive 4, Platter 0
-  * 0000 1000 = Drive 4, Platter 1
+  * 0000 0010 = Drive 2, Platter 0
+  * 0000 0011 = Drive 2, Platter 1
+  * 0000 0100 = Drive 3, Platter 0
+  * 0000 0101 = Drive 3, Platter 1
+  * 0000 0110 = Drive 4, Platter 0
+  * 0000 0100 = Drive 4, Platter 1
 
 # Schematics
 Meisaka has once again done some staggeringly good reverse engineering work on the FFC cards. We believe the schematic is 99% done with only minor things left to verify. The quality of the PNG created for display here is lacking, [so click this link here to view the full SVG file.](https://github.com/Meisaka/CenMiniCom/tree/main/DSK)
