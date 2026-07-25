@@ -25,7 +25,7 @@ To actually compile this program, it must first be typed up in an ASCII file. Fo
 4. P.BASIC HELLO 1 CRT0 X
 5. .LOAD BASIC
    * Must be run once to load the basic monitor.
-5. .RUN XHELLO
+6. .RUN XHELLO
 
 
 The compiler is a single pass translator which produces a Centurion executable consisting of a stub to call the BASIC runtime engine followed by the program logic converted to [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) bytecode. The BASIC runtime engine executes the bytecode which follows the stub.
@@ -36,14 +36,16 @@ This was reverse engineered using Ren's excellent disassembler.
 
 ## Line format
 
-Lines must start with a line number greater than zero and less then 32768. Lines must be in sequential order in the source file.
+Lines must start with a line number greater than zero and less then 32768 (or less than 32767 if the source file does not include an `END` statement). Lines must be in sequential order in the source file.
+
+Multiple statements can be included on a source line, separated by `:`
 
 Comments are indicated by `!` which will result in the compiler ignoring the rest of the line, or `*` which will result in the compiler skipping to the next statement indicated by `:` or the end of the line.
 
 ## Types
 
 There are three main types:
-* Integer - 16 bit 2's complement integers.
+* Integer - 16 bit 2s complement integers.
 * Real    - 48 bit fixed point 6 decimal place real numbers.
 * Strings - Any character between pairs of `'` or `"` characters.
 
@@ -56,7 +58,9 @@ The default type for variables and numeric literals is Real.
 
 ## Variables
 
+Variables are any combination of alphanumeric characters starting with a letter and optionally including a type specifier. The identifier including the type specifier uniquely identifies the variable. Variables can't have the same identifier (excluding type specifier) as a function.
 
+Variables can be declared as an array with the `DIM` statement. Up to two dimension arrays are permitted. The array size indicates the number of elements which is zero indexed, similar to C style arrays. Dimensioned arrays are determined at compile time so must have fixed sizes. The same identifier (including type specifier) cannot be used for both dimensioned and non-dimensioned variables.
 
 ## Functions
 
@@ -64,11 +68,11 @@ There are 32 functions available in the language. Not all of them are implemente
 
 | Function| Usage | Notes |
 | ----------- | ----------- | ----------- | 
-| ABS | ABS(arg) | Absolute Value |
+| ABS | ABS(arg) | Absolute value |
 | ADDR | ADDR(arg) | Not implemented |
 | ASCII | ASCII(arg) | The ascii code for the first character of a string |
 | CHR | CHR(arg) | The character (string) from the ascii code |
-| DATE | DATE | |
+| DATE/DATE$ | DATE | |
 | END  | END(arg) | |
 | ERR  | ERR(arg) | |
 | EXP  | EXP(arg) | The natural exponential function |
@@ -84,15 +88,15 @@ There are 32 functions available in the language. Not all of them are implemente
 | POKE | POKE(arg, arg, arg) | Not implemented |
 | RECLEN | RECLEN | |
 | REP | REP(arg, arg) | |
-| RND | RND(arg) | |
-| SGN | SGN(arg) | |
+| RND | RND(arg) | Returns a pseudorandom number between 0 and 1. The argument is ignored|
+| SGN | SGN(arg) | Returns the sign multiplied by one of its argument |
 | SHL | SHL(arg, arg) | Not implemented |
 | SHR | SHR(arg, arg) | Not implemented |
 | SSTR | SSTR(S$, I%, L%) | The substring of with length L% starting from position I% (zero indexed) |
 | SSW | SSW(S%) | Returns TRUE if the sense switch S% is set, FALSE otherwise |
 | STATUS | STATUS ||
-| TAB | TAB(arg) ||
-| TRACE | TRACE(arg) ||
+| TAB | TAB(arg) |Sets the position of the print buffer to its argument. Returns an empty string|
+| TRACE | TRACE(arg) | Non zero argument initiates program tracing. Returns the previous state|
 | TRUE | TRUE | The logical true value |
 | UC | UC(S$) | The upper case representation of S$ |
 | UPSI | UPSI(arg) ||
@@ -144,12 +148,11 @@ function  = fnident ["(" expr [{"," expr}] ")" ].
 dimvar    = dimident "(" expr ["," expr] ")".
 ```
 
-Note:
+Notes:
 
-* Exponentiation has the wrong associativity, it should be right associative.
+* Exponentiation has the wrong associativity, it should be right associative (this is consistent with original Dartmouth BASIC).
 * Operands are converted to the correct type if possible at runtime.
 * Unary Plus and Minus when applied to literals are a separate operation. To create a negative numeric literal, then a string representation is required, such as `"-1234"` which will be converted to a negative number at runtime.
-* The grammar does not support Unary Plus and Minus very well.
 
 ## Statements
 
@@ -202,4 +205,7 @@ Note:
 | STOP | | |
 | WRITE | | |
 
+## Files
+
+# Function and Statement Reference
 
