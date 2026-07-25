@@ -92,7 +92,7 @@ There are 32 functions available in the language. Not all of them are implemente
 | SGN | SGN(arg) | Returns the sign multiplied by one of its argument |
 | SHL | SHL(arg, arg) | Not implemented |
 | SHR | SHR(arg, arg) | Not implemented |
-| SSTR | SSTR(S$, I%, L%) | The substring of with length L% starting from position I% (zero indexed) |
+| SSTR | SSTR(S$, I%, L%) | The substring with length L% starting from position I% (zero indexed) |
 | SSW | SSW(S%) | Returns TRUE if the sense switch S% is set, FALSE otherwise |
 | STATUS | STATUS ||
 | TAB | TAB(arg) |Sets the position of the print buffer to its argument. Returns an empty string|
