@@ -1,5 +1,5 @@
 # BASIC
-Surprisingly, Centurion did include BASIC in some form on the OS. However, it is not like the typical BASIC we think about. It is instead compiled into an executable, but that executable can only be run if the Basic Monitor has been loaded. Other than that, the BASIC language does behave like fairly typical [Integer BASIC](https://en.wikipedia.org/wiki/Integer_BASIC). It is interesting to note that Centurion BASIC does support UPSI and PUPSI, meaning it has the ability to pass values back and forth with [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) scripts. This really elevates the usefulness of BASIC on the Centurion.
+Surprisingly, Centurion did include BASIC in some form on the OS. However, it is not like the interactive BASIC such as Microsoft BASIC provided with 1970s and 1980s microcomputers. It is instead compiled into an executable, but that executable can only be run if the Basic Monitor has been loaded. Other than that, the BASIC language does behave like fairly typical [Integer BASIC](https://en.wikipedia.org/wiki/Integer_BASIC), although heavily influenced by [CPL](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language)) and the Centurion batch file processing paradigm. It is interesting to note that Centurion BASIC does support UPSI and PUPSI, meaning it has the ability to pass values back and forth with [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) scripts. This really elevates the usefulness of BASIC on the Centurion.
 
 INSERT SCREENSHOT HERE
 
@@ -28,7 +28,68 @@ To actually compile this program, it must first be typed up in an ASCII file. Fo
 6. .RUN XHELLO
 
 
-The compiler is a single pass translator which produces a Centurion executable consisting of a stub to call the BASIC runtime engine followed by the program logic converted to [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) bytecode. The BASIC runtime engine executes the bytecode which follows the stub.
+The compiler is a single pass translator which produces a Centurion executable consisting of a stub to call the BASIC monitor followed by the program logic converted to [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) bytecode. The BASIC monitor executes the bytecode which follows the stub.
+
+## P.BASIC JCL script
+
+The easiest way of compiling BASIC is through the `P.BASIC` JCL script.
+
+Syntax: `P.BASIC` job disk output [`map`] [`lib`]
+
+job: the name of the source file without the `Z` prefix\
+disk: the disk number of the location of the source file\
+output: an output device (e.g., `CRT0`) or use `LST` to output to the file `@LSTn` where `n` is the partition (e.g., `@LST0`)\
+`MAP`: the compiled bytecode will be listed on the output device\
+`LIB`: a library filename will be requested and the preprocessor will be run.
+
+If `LST` is specified as the output device, if there are compile errors `S.SCAN` will be executed for review of the source code and errors.
+
+If `LIB` is specified the script will prompt for a library file and execute the preprocessor XBSPRP. This allows subroutine libraries to be provided and inserted into the source file before compilation.
+
+If there are compile errors `S.TXT` will execute to allow correction.
+
+### XBSPRP preprocessor
+
+If the `LIB` option is provided to `P.BASIC` then the preprocessor is executed. `P.BASIC` will prompt for a copy library to be used as the source file for copying subroutines into the original program.
+
+There is a reserved statement for the preprocessor of `COPY` which specifies the "book" in the library.
+
+The format of a book copy entry is as follows:
+
+* `(` as the first character of the line followed by the book name of up to six characters. The rest of the line is ignored.
+* One or more lines of the code to be copied.
+ * If the line starts with a `\` followed by a four digit number then it can be used as a label for a `GOSUB` or `GOTO` in the copied code. The `\` and number are optional.
+* The entry ends with the start of the next entry indicated by `(` or the end of file.
+
+An example of a book entry for printing `HELLORLD!` 10 times:
+```
+(HELLO PRINT HELLORLD
+\0001LET I = 0
+\0002PRINT "HELLORLD!"
+\0003LET I = I + 1
+\0004IF I < 10 THEN \0002
+```
+
+An example of a BASIC program which includes this code:
+```
+10 GOSUB 1000
+20 STOP
+1000 COPY HELLO
+1010 RETURN
+```
+
+The preprocessed source is saved in `@SCR0` to be used as input to the compiler. The original source file is untouched
+```
+10 GOSUB 1000
+20 STOP
+01000 REM $COPY HELLO
+01001 LET I = 0
+01002 PRINT "HELLORLD!"
+01003 LET I = I + 1
+01004 IF I < 10 THEN 01002
+1010 RETURN
+```
+
 
 # BASIC Language Reference
 
