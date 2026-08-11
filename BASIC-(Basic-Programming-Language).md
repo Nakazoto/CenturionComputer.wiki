@@ -1,5 +1,5 @@
 # BASIC
-Surprisingly, Centurion did include BASIC in some form on the OS. However, it is not like the interactive BASIC such as Microsoft BASIC provided with 1970s and 1980s microcomputers. It is instead compiled into an executable, but that executable can only be run if the Basic Monitor has been loaded. Other than that, the BASIC language does behave like fairly typical [Integer BASIC](https://en.wikipedia.org/wiki/Integer_BASIC), although heavily influenced by [CPL](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language)) and the Centurion batch file processing paradigm. It is interesting to note that Centurion BASIC does support UPSI and PUPSI, meaning it has the ability to pass values back and forth with [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) scripts. This really elevates the usefulness of BASIC on the Centurion.
+Surprisingly, Centurion did include BASIC in some form on the OS. However, it is not like the interactive BASIC such as [Microsoft BASIC](https://en.wikipedia.org/wiki/Microsoft_BASIC) provided with 1970s and 1980s microcomputers. It is instead compiled into an executable, but that executable can only be run if the Basic Monitor has been loaded. Other than that, the BASIC language does behave like fairly typical [Integer BASIC](https://en.wikipedia.org/wiki/Integer_BASIC), although heavily influenced by [CPL](https://github.com/Nakazoto/CenturionComputer/wiki/CPL-(Centurion-Programming-Language)) and the Centurion batch file processing paradigm. It is interesting to note that Centurion BASIC does support UPSI and PUPSI, meaning it has the ability to pass values back and forth with [JCL](https://github.com/Nakazoto/CenturionComputer/wiki/JCL-(Job-Control-Language)) scripts. This really elevates the usefulness of BASIC on the Centurion.
 
 INSERT SCREENSHOT HERE
 
@@ -270,3 +270,43 @@ Notes:
 
 # Function and Statement Reference
 
+## Functions
+
+## Statements
+
+### DEF - Define a user defined function
+
+`DEF` allows the user to define their own functions. There are two forms: a single line form where the function is calculated from an expression combining its arguments and a multi-line form where the function can be composed from multiple statements.
+
+Functions must be defined earlier in the source than their first use.
+
+Recursion is not permitted.
+
+`RETURN` can be used for an early return of the function, returning the value of the function variable at that point.
+
+`DEF` can be used to define subroutines (i.e., functions which do not return any values). Because the value of the function variable is always returned, subroutines can be invoked using `CALL` which will ignore any function result.
+
+`DEF` identifier [`(`identifier {[`,` identifier]}`)`] \
+statements \
+`FNEND`
+
+`DEF` identifier [`(`identifier {[`,` identifier]}`)`] `=` expression
+
+```
+10 DEF E=EXP(1)
+20 PRINT "THE MATHEMATICAL CONSTANT E IS EQUAL TO " E
+
+.run xdef
+07:44:56 .RUN XDEF
+THE MATHEMATICAL CONSTANT E IS EQUAL TO 2.718282
+```
+
+```
+10 DEF E
+20 LET E=EXP(1)
+30 FNEND
+40 PRINT "THE MATHEMATICAL CONSTANT E IS EQUAL TO " E
+
+.run xdef
+08:06:32 .RUN XDEF
+THE MATHEMATICAL CONSTANT E IS EQUAL TO 2.718282
