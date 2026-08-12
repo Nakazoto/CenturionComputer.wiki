@@ -168,45 +168,45 @@ The following operators are available, with their precedence (1 is highest):
 
 | Operator | Precedence | Notes |
 | -------- | ---------- | ----- |
-| `OR`     | 9 | Integer bitwise OR  |
-| `XOR`    | 9 | Integer bitwise XOR |
-| `&`, `AND` | 8 | Integer bitwise AND |
-| `NOT`    | 7 | Integer bitwise NOT |
+| `()`     | 1 | Parenthesis    |
+| `()`     | 1 | Array index    |
+| `()`     | 1 | Function application |
+| `**`, `^`  | 2 | Exponentiation |
+| `*`      | 3 | Multiplication |
+| `/`      | 3 | Division       |
+| `+`      | 4 | Addition |
+| `-`      | 4 | Subtraction |
+| `//`     | 5 | String Concatenation |
 | `<=`, `LE` | 6 | String or numeric comparison |
 | `<>`, `NE` | 6 | String or numeric comparison |
 | `<`, `LT`  | 6 | String or numeric comparison |
 | `=`, `EQ`  | 6 | String or numeric comparison |
 | `>=`, `GE` | 6 | String or numeric comparison |
 | `>`, `GT`  | 6 | String or numeric comparison |
-| `//`     | 5 | String Concatenation |
-| `+`      | 4 | Addition |
-| `-`      | 4 | Subtraction |
-| `*`      | 3 | Multiplication |
-| `/`      | 3 | Division       |
-| `**`, `^`  | 2 | Exponentiation |
-| `()`     | 1 | Parenthesis    |
-| `()`     | 1 | Array index    |
-| `()`     | 1 | Function application |
+| `NOT`    | 7 | Integer bitwise NOT |
+| `&`, `AND` | 8 | Integer bitwise AND |
+| `OR`     | 9 | Integer bitwise OR  |
+| `XOR`    | 9 | Integer bitwise XOR |
 
-The expression syntax in EBNF-like grammar.
+The expression syntax in EBNF-like grammar:
 
 ```
-expr      = andexpr [{("OR" | "XOR") andexpr}].
-andexpr   = notexpr [{("&" | "AND") notexpr}].
-notexpr   = ["NOT"] compexpr.
-compexpr  = slashexpr [("<=" | "<>" | "<" | "=" | ">=" | ">" | "EQ" | "GE" | "GT" | "LE" | "LT" | "NE") slashexpr].
-slashexpr = addexpr [{"//" addexpr}].
-addexpr   = [("-" | "+")] multexpr [{("+" | "-") multexpr}].
-multexpr  = expexpr [{("*" | "/") expexpr}].
-expexpr   = priexpr [{("**" | "^") priexpr}].
+expr      = andexpr [ { ( "OR" | "XOR" ) andexpr} ].
+andexpr   = notexpr [ { ( "&" | "AND" ) notexpr } ].
+notexpr   = [ "NOT" ] compexpr.
+compexpr  = catexpr [ ( "<=" | "<>" | "<" | "=" | ">=" | ">" | "EQ" | "GE" | "GT" | "LE" | "LT" | "NE" ) catexpr ].
+catexpr   = addexpr [ { "//" addexpr } ].
+addexpr   = [ ( "-" | "+" ) ] multexpr [ { ( "+" | "-" ) multexpr } ].
+multexpr  = expexpr [ { ( "*" | "/" ) expexpr } ].
+expexpr   = priexpr [ { ( "**" | "^" ) priexpr } ].
 priexpr   = "(" expr ")"
-          | numlit
-          | stringlit
+          | numliteral
+          | stringliteral
           | function
           | dimvar
           | ident.
-function  = fnident ["(" expr [{"," expr}] ")" ].
-dimvar    = dimident "(" expr ["," expr] ")".
+function  = fnident [ "(" expr [ { "," expr } ] ")" ].
+dimvar    = dimident "(" expr [ "," expr ] ")".
 ```
 
 Notes:
@@ -225,15 +225,15 @@ Notes:
 | CURSOR |||
 | DATA |||
 | DECLARE |||
-| DEF |||
-| DIM |||
+| DEF ||Define a user defined function|
+| DIM ||Define a dimensioned variable (array)|
 | DLTKEY |||
 | END | END | Indicates the end of the program source. Any source following the END statement is ignored. The compiler will insert an END statement if none is present in the source |
 | ELSE | | The negative branch of an IF statement |
 | FILE | | |
-| FNEND | | |
+| FNEND | |End the definition of a user defined function |
 | FORMAT | | |
-| FOR | | |
+| FOR | |The start of a `FOR` loop |
 | FREE | | |
 | GETKEY | | |
 | GOSUB | | |
@@ -247,7 +247,7 @@ Notes:
 | MOVE | | |
 | NEWKEY | | |
 | NEXTKEY | | |
-| NEXT | | |
+| NEXT | | The end of a `FOR` loop |
 | NOTE | | |
 | ON | | |
 | OPEN | | |
@@ -261,9 +261,9 @@ Notes:
 | RECORD | | |
 | REM | | |
 | RESTORE | | |
-| RETURN | | |
+| RETURN | |Return from a subroutine user defined function |
 | REWRITE | | |
-| STOP | | |
+| STOP | |Finish execution of the program |
 | WRITE | | |
 
 ## Files
@@ -271,6 +271,95 @@ Notes:
 # Function and Statement Reference
 
 ## Functions
+
+### ABS - return the absolute value of its argument
+
+`ABS` `(` expression `)`
+
+```
+10 INPUT "ENTER A NUMBER (0 TO QUIT): " A
+20 PRINT "THE ABSOLUTE VALUE OF " A " IS " ABS(A)
+30 IF A <> 0 THEN 10
+
+. RUN XABS
+08:53:25 .RUN XABS
+ENTER A NUMBER (0 TO QUIT): 5
+THE ABSOLUTE VALUE OF 5 IS 5
+ENTER A NUMBER (0 TO QUIT): -12.34
+THE ABSOLUTE VALUE OF 12.34- IS 12.34
+ENTER A NUMBER (0 TO QUIT): 12.34-
+THE ABSOLUTE VALUE OF 12.34- IS 12.34
+ENTER A NUMBER (0 TO QUIT): 0
+THE ABSOLUTE VALUE OF 0 IS 0
+```
+
+### DATE - return the system date
+
+`DATE`
+
+`DATE$`
+
+There are two versions of `DATE`, a numeric version which returns a five or six digit representation of the date as `MMDDYY` and a string version which returns a date string in the format `MM/DD/YY`
+
+```
+10 PRINT "DATE (NUMBER VERSION) IS " DATE
+20 PRINT "DATE (STRING VERSION) IS " DATE$
+
+.run xdate
+00:04:52 .RUN XDATE
+DATE (NUMBER VERSION) IS 22388
+DATE (STRING VERSION) IS 02/23/88
+```
+
+### INT - return the integer value of its argument
+
+`INT` `(` expression `)`
+
+`INT` returns a real number with the integer value which is the next closest to zero.
+
+```
+10 INPUT "ENTER A NUMBER (0 TO QUIT): " A
+20 PRINT "THE INTEGER VALUE OF " A " IS " INT(A)
+30 IF A <> 0 THEN 10
+
+.run xint
+00:57:05 .RUN XINT
+ENTER A NUMBER (0 TO QUIT): 1234.56
+THE INTEGER VALUE OF 1234.56 IS 1234
+ENTER A NUMBER (0 TO QUIT): -1234.56
+THE INTEGER VALUE OF 1234.56- IS 1234-
+ENTER A NUMBER (0 TO QUIT): 0
+THE INTEGER VALUE OF 0 IS 0
+```
+
+### SGN - return the sign of its argument
+
+`SGN` `(` expression `)`
+
+If expression is less than zero, return `-1`\
+If expression is greater the zero, return `1`\
+If expression is equal to zero, return `0`
+
+#### Bugs
+
+If the real value `0.000000` is used as the argument the result is incorrect.
+
+```
+10 INPUT "ENTER A NUMBER (0 TO QUIT): " A
+20 PRINT "THE SIGN OF " A " IS " SGN(A)
+30 IF A <> 0 THEN 10
+
+. run xsgn
+19: 12:07 .RUN XSGN
+ENTER A NUMBER (O TO QUIT): 5
+THE SIGN OF 5 IS 1
+ENTER A NUMBER (0 TO QUIT): -12.34
+THE SIGN OF 12.34- IS 1-
+ENTER A NUMBER (0 TO QUIT): 12.34-
+THE SIGN OF 12.34- IS 1-
+ENTER A NUMBER (0 TO QUIT): 0
+THE SIGN OF 0 IS 32256-
+```
 
 ## Statements
 
@@ -290,7 +379,7 @@ Recursion is not permitted.
 statements \
 `FNEND`
 
-`DEF` identifier [`(`identifier {[`,` identifier]}`)`] `=` expression
+`DEF` identifier [ `(` identifier [ {`,` identifier } ] `)` ] `=` expression
 
 ```
 10 DEF E=EXP(1)
@@ -310,3 +399,16 @@ THE MATHEMATICAL CONSTANT E IS EQUAL TO 2.718282
 .run xdef
 08:06:32 .RUN XDEF
 THE MATHEMATICAL CONSTANT E IS EQUAL TO 2.718282
+```
+
+### FOR - define a loop
+
+`FOR` identifier `=` expression `TO` expression [ `STEP` expression] [`WHILE` expression] \
+statements \
+`NEXT` identifier
+
+#### Bugs 
+
+Use of `WHILE` is valid syntax although the bytecode is incorrect and will result in runtime errors. Possibly because the programmer made a typo and wrote `13` instead of `23`.
+
+### IF - conditional program logic
